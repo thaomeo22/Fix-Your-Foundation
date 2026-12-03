@@ -8,7 +8,7 @@ Khung rút từ `style/video-mau.mp4` (57s, ~150 từ tiếng Anh ≈ 180–230 
 - Kiểm tra chủ đề đã làm (`projects/`, `BOARD.md`) để không trùng — so cả đoạn mở đầu transcript, không chỉ tiêu đề.
 
 ## Cấu trúc (45–60 giây) — chủ kênh chốt 03/12/2026
-Kịch bản viết **tiếng Anh** (kênh của Theresa, salon ở Toronto), giống các tập trên Notion "Thao - Content Media Calendar".
+Kịch bản viết **tiếng Anh** (kênh của Theresa, salon ở Toronto), giống các tập trong Google Sheet "Thao - Content Media Calendar" (https://docs.google.com/spreadsheets/d/1DBZCB5M5h6dIwKBGlTXWImjNb4IfZqKTlnZvx6eYL_E/edit — mỗi pillar 1 tab; từ 03/12/2026 thay Notion).
 | # | Nhịp | Giây | Mẫu câu |
 |---|---|---|---|
 | 1 | **Hook** | 0–5 | Nói thẳng chủ đề ngay câu đầu, người xem biết ngay video nói về gì ("Don't over-file the natural nail.") |
@@ -21,7 +21,7 @@ Kịch bản viết **tiếng Anh** (kênh của Theresa, salon ở Toronto), gi
 - **Không đưa nghiên cứu, số liệu khoa học, trích dẫn chuyên gia vào script** (chủ kênh, 03/12/2026). Giải thích bằng lời thường. Nguồn (nếu có) chỉ ghi ở cuối để chủ kênh tham khảo, không đọc lên.
 - Ưu tiên **hướng dẫn thực hành dễ hiểu cho người mới**: con số thao tác (giây, số lớp, grit, vòng/phút) thay cho số liệu nghiên cứu.
 - Video thuộc series **Fix Your Foundation**, số tập do chủ kênh điền (`Episode [#]`). Hashtag `#fixyourfoundation`.
-- Trước khi viết, đối chiếu các tập đã có trên Notion để không trùng chủ đề.
+- Trước khi viết, đối chiếu các tập đã có trong Google Sheet lịch nội dung (đọc bằng `get_values`) để không trùng chủ đề.
 
 ## Giọng văn
 - Xưng hô theo `chu_kenh.xung_ho`. Câu ngắn, nhịp nói, có thể dùng từ cảm thán ("thật sự", "quá").
