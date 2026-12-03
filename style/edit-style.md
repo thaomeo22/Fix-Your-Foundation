@@ -33,7 +33,7 @@ Có 2 kiểu dựng, ghi trong `project.json` → `"kieu"`:
   - `((chữ))` vòng elip — chỗ đảo ngược / mốc thời gian (vd ((không tin)), ((2 tháng))).
   - `//` dòng phụ nhỏ lệch phải ("vì // trông nó"), `|` ngắt cụm.
 - Đồ hoạ phụ (chỉ khi có lý do):
-  - **Không dùng `title_card`**: mỗi video là tập lẻ, không có tên series (chủ kênh, 23/11/2026).
+  - `title_card` tên series + số tập lúc câu giới thiệu "Welcome back to Fix Your Foundation. Episode …" (series dùng lại từ 03/12/2026).
   - `card` ảnh chụp màn hình bằng chứng (bài báo, biểu đồ) ở nửa trên + dòng nguồn. Ẩn chữ lúc card hiện.
   - `counter` số chạy cho kết quả trước → sau. `img` logo/sản phẩm nhỏ bay cạnh chữ. `cloud` rải các từ quanh 1 chữ to.
 - Không che mặt: đồ hoạ trong vùng y 120–700 hoặc cạnh người.

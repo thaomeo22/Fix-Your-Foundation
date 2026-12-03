@@ -5,7 +5,7 @@ description: Viết script Fix Your Foundation cho cả đợt từ Doc ý tư�
 # Viết script
 
 1. Đọc `studio.json`, `style/script-style.md`, `style/quay-style.md`. Đọc Doc ý tưởng của đợt (chỉ những video chủ kênh đã duyệt + có transcript).
-2. Mỗi video: rút gọn transcript gốc theo **khung 7 nhịp**, 45–60s (≈ 180–230 chữ tiếng Việt). Viết lại bằng giọng chủ kênh; **mỗi câu 1 dòng** trong "Script ghi âm".
+2. Mỗi video: rút gọn transcript gốc theo **khung 5 nhịp** (`style/script-style.md`), 45–60s (≈ 110–150 từ tiếng Anh), câu giới thiệu cố định, phần chính là các bước làm. Viết lại bằng giọng chủ kênh; **mỗi câu 1 dòng** trong "Script ghi âm".
 3. Kiểm tra nguồn: mọi số liệu phải mở được link và khớp con số (WebSearch/WebFetch). Không kiểm được → bỏ hoặc đổi số. Ghi **Nguồn** cuối mục.
    Câu về trải nghiệm chủ kênh chưa có trong `studio.json`/Doc → **[xác nhận]**.
 4. Mỗi video thêm **Bảng góc quay**: nhịp → góc (A–E trong `quay-style.md`) + ảnh chụp màn hình cần cho thẻ dữ liệu.
