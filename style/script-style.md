@@ -11,10 +11,11 @@ Khung rút từ `style/video-mau.mp4` (57s, ~150 từ tiếng Anh ≈ 180–230 
 Kịch bản viết **tiếng Anh** (kênh của Theresa, salon ở Toronto), giống các tập trên Notion "Thao - Content Media Calendar".
 | # | Nhịp | Giây | Mẫu câu |
 |---|---|---|---|
-| 1 | **Hook** | 0–5 | 1 câu lật niềm tin sai hoặc nêu đúng nỗi đau ("Thicker gel doesn't mean a stronger nail.") |
+| 1 | **Hook** | 0–5 | Nói thẳng chủ đề ngay câu đầu, người xem biết ngay video nói về gì ("Don't over-file the natural nail.") |
 | 2 | **Giới thiệu (cố định)** | 5–10 | `Hi. I'm Theresa. Welcome back to Fix Your Foundation. Episode [#]: <chủ đề>.` |
 | 3 | **Vì sao hay sai** | 10–18 | 1–2 câu đời thường, không thuật ngữ học thuật |
 | 4 | **Cách làm từng bước** | 18–50 | "First: … Second: …" 3–5 bước, mỗi bước 1 hành động cụ thể người mới làm theo được (dụng cụ, góc, tốc độ, dấu hiệu "đủ rồi"), quay cận tay |
+| 3b | **Lời hứa** | | "Give me 45 seconds, and I'll show you …" — giữ câu này (chủ kênh, 03/12/2026) |
 | 5 | **Dấu hiệu sai + chốt** | 50–60 | 1 câu "nếu thấy … là bạn đã quá tay" + 1 câu chốt / rủ lưu video |
 
 - **Không đưa nghiên cứu, số liệu khoa học, trích dẫn chuyên gia vào script** (chủ kênh, 03/12/2026). Giải thích bằng lời thường. Nguồn (nếu có) chỉ ghi ở cuối để chủ kênh tham khảo, không đọc lên.
