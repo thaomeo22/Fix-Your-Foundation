@@ -25,7 +25,7 @@ Nghiên cứu ─> 1 Doc "Đợt DD/MM — Ý tưởng & transcript" trong 00 K�
   Video NN - <tên>/                id ghi trong projects/<slug>/project.json (`drive_folder`)
     <clip quay 1, 2, 3…>, <ảnh>    chủ kênh up (Claude không tạo file nào ở đây)
 ```
-Công cụ Google Drive chỉ **tạo** file/thư mục và **đọc** nội dung, không sửa được Doc có sẵn. Cần sửa thì nhờ chủ kênh sửa hoặc gửi nội dung trong chat — không tạo Doc mới để thay thế. Tìm file trong thư mục: `search_files` với `parentId = '<id>'`, đi hết `nextPageToken`.
+Công cụ Google Drive chỉ **tạo** file/thư mục và **đọc** nội dung. Sửa Doc có sẵn bằng connector **Google Docs** (`update_doc`, giữ nguyên link); nếu connector chưa bật thì hỏi chủ kênh — không tạo Doc mới để thay thế. Tìm file trong thư mục: `search_files` với `parentId = '<id>'`, đi hết `nextPageToken`.
 
 | Agent (skill) | Việc | Đầu ra |
 |---|---|---|
