@@ -100,8 +100,8 @@ SKIN = ('<defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset=
         '<stop offset="1" stop-color="#efc6cd"/></linearGradient></defs>'
         '<path d="M30 99 C35.0 99.2 50.3 99.2 60.0 100.0 C69.7 100.8 81.3 101.8 88.0 104.0 C94.7 106.2 97.3 109.7 100.0 113.0 C102.7 116.3 99.0 119.3 104.0 124.0 C109.0 128.7 119.8 135.7 130.0 141.0 C140.2 146.3 152.2 152.5 165.0 156.0 C177.8 159.5 195.2 161.2 207.0 162.0 C218.8 162.8 230.3 157.2 236.0 161.0 C241.7 164.8 241.7 174.8 241.0 185.0 C240.3 195.2 238.8 211.5 232.0 222.0 C225.2 232.5 213.7 242.3 200.0 248.0 C186.3 253.7 178.3 254.3 150.0 256.0 C121.7 257.7 50.0 257.7 30.0 258.0 Z" fill="url(#sk)"/>')
 GEL = ('<path d="M101.7 123.3 C109.2 122.1 133.6 117.6 146.7 116.0 C159.7 114.4 166.1 114.0 180.0 114.0 C193.9 114.0 213.3 114.4 230.0 116.0 C246.7 117.6 263.3 120.2 280.0 123.3 C296.7 126.5 318.2 131.6 330.0 135.0 C341.8 138.4 347.2 142.2 350.7 143.7 C344.4 145.0 325.1 149.5 313.3 151.7 C301.6 153.8 292.8 155.2 280.0 156.7 C267.2 158.2 248.9 159.8 236.7 160.7 C224.4 161.5 218.9 162.6 206.7 161.7 C194.4 160.7 176.1 158.6 163.3 155.0 C150.6 151.4 140.3 145.3 130.0 140.0 C119.7 134.7 106.4 126.1 101.7 123.3 Z" fill="url(#gl)" stroke="#e2a3ad" stroke-width="1"/>'
-       '<path d="M180 101 L180 110" stroke="#f6f0a4" stroke-width="1.6" stroke-linecap="round"/>'
-       '<circle cx="180" cy="113.6" r="2.4" fill="#f6f0a4"/>'
+       '<path d="M236 104 L236 113" stroke="#f6f0a4" stroke-width="1.6" stroke-linecap="round"/>'
+       '<circle cx="236" cy="116.6" r="2.4" fill="#f6f0a4"/>'
        # mũi tên nhỏ chỉ mặt dưới free edge cong lên
        '<path d="M300 176 C305 168 310 162 313 156" stroke="#f6f0a4" stroke-width="1.4" fill="none" stroke-linecap="round"/>'
        '<path d="M309.5 158.5 L313 156 L313.6 160.2" stroke="#f6f0a4" stroke-width="1.4" fill="none" stroke-linecap="round"/>')
@@ -110,7 +110,7 @@ DIAG = el(t("thin", 3) - 0.1, 63.7, 90, 150,
           '<div class="diag">'
           + layer(SKIN, 0.0) + layer(GEL, 0.3)
           + '<div class="tag" style="left:96px;top:6px;--d:.7">thin</div>'
-            '<div class="tag y" style="left:286px;top:-14px;--d:.9">strength</div>'
+            '<div class="tag y" style="left:440px;top:-6px;--d:.9">strength</div>'
             '<div class="tag" style="left:690px;top:240px;--d:1.1">thin</div></div>', w=900, anim="fade")
 
 E = [
