@@ -83,21 +83,36 @@ def step(t0, t1, n, name):
     return el(t0, t1, 0, 120, f'<div class="step"><span>{n}</span>{name}</div>', w=1080, anim="fade")
 
 
-# Sơ đồ nhìn ngang: mỏng ở cuticle — dày ở apex — mỏng ở free edge (các lớp hiện lần lượt)
+# Sơ đồ nhìn ngang kiểu European apex (ảnh tham khảo chủ kênh gửi 05/12):
+# ngón tay + móng thật, lớp gel mỏng sát cuticle -> dày nhất ở apex (chỗ free edge bắt đầu) -> thon mỏng tới đầu móng.
 def layer(svg_inner, d):
-    return (f'<div class="tag" style="left:0;top:0;--d:{d}"><svg width="900" height="330" viewBox="0 0 900 330">'
+    return (f'<div class="tag" style="left:0;top:0;--d:{d}"><svg width="900" height="360" viewBox="0 0 900 360">'
             f'{svg_inner}</svg></div>')
 
 
+SKIN = ('<defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1c3a5"/>'
+        '<stop offset="1" stop-color="#d9946f"/></linearGradient>'
+        '<linearGradient id="gl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fdeef0"/>'
+        '<stop offset="1" stop-color="#f2c9cf"/></linearGradient></defs>'
+        # ngón tay: đầu ngón tròn, kết thúc dưới free edge
+        '<path d="M0 128 C70 124 120 118 150 121 C260 128 380 134 452 146 C492 156 508 196 500 238'
+        ' C490 296 430 332 340 336 L0 340Z" fill="url(#sk)"/>'
+        # nếp da cuticle
+        '<path d="M120 116 C135 112 148 114 156 121" stroke="#c98361" stroke-width="5" fill="none" stroke-linecap="round"/>')
+NAIL = ('<path d="M150 121 C260 116 380 124 470 146 L470 155 C380 133 260 126 150 129Z" fill="#f7d9cf"'
+        ' stroke="#e3b2a4" stroke-width="2"/>')
+GEL = ('<path d="M150 120 C225 100 315 84 405 84 C495 85 560 115 640 137 C725 152 800 153 878 155'
+       ' L878 157 C790 163 660 167 470 156 C380 132 260 117 150 122Z" fill="url(#gl)" stroke="#e7aab3" stroke-width="2.5"/>'
+       # đánh dấu apex
+       '<path d="M405 40 L405 76" stroke="#f6f0a4" stroke-width="4" stroke-linecap="round"/>'
+       '<circle cx="405" cy="84" r="7" fill="#f6f0a4"/>')
+
 DIAG = el(t("thin", 3) - 0.1, 63.7, 90, 150,
           '<div class="diag">'
-          + layer('<path d="M60 262 C250 250 450 248 590 256 L590 272 C450 266 250 268 60 280Z" fill="#e9b9a3"/>'
-                  '<text x="70" y="314" class="lab">natural nail</text>', 0.0)
-          + layer('<path d="M60 262 C150 236 300 156 430 152 C560 150 700 200 860 238 L860 246 C700 230 640 250 590 256'
-                  ' C450 248 250 250 60 262Z" fill="#f6f0a4" fill-opacity=".9"/>', 0.35)
-          + '<div class="tag" style="left:24px;top:190px;--d:.75">thin</div>'
-            '<div class="tag y" style="left:330px;top:66px;--d:1.0">strength</div>'
-            '<div class="tag" style="left:770px;top:160px;--d:1.25">thin</div></div>', w=900, anim="fade")
+          + layer(SKIN, 0.0) + layer(NAIL, 0.15) + layer(GEL, 0.4)
+          + '<div class="tag" style="left:70px;top:44px;--d:.8">thin</div>'
+            '<div class="tag y" style="left:300px;top:-16px;--d:1.0">strength</div>'
+            '<div class="tag" style="left:745px;top:84px;--d:1.2">thin</div></div>', w=900, anim="fade")
 
 E = [
     HOOK,
@@ -136,7 +151,7 @@ html,body{margin:0;width:1080px;height:1920px;background:transparent;overflow:hi
   text-shadow:0 2px 6px rgba(0,0,0,.55)}
 .step span{display:inline-flex;width:58px;height:58px;border-radius:50%;background:#f6f0a4;color:#222;
   justify-content:center;align-items:center;font-weight:800;text-shadow:none}
-.diag{position:relative;background:rgba(20,16,14,.55);border-radius:28px;height:330px}
+.diag{position:relative;background:rgba(20,16,14,.55);border-radius:28px;height:360px;overflow:hidden}
 .diag .lab{font-family:IT;font-weight:600;font-size:30px;fill:#e9b9a3}
 .tag{position:absolute;font-weight:800;font-size:46px;color:#fff;opacity:var(--p,0)}
 .tag.y{color:#f6f0a4;font-size:56px}
