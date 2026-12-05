@@ -38,6 +38,12 @@ Có 2 kiểu dựng, ghi trong `project.json` → `"kieu"`:
   - `counter` số chạy cho kết quả trước → sau. `img` logo/sản phẩm nhỏ bay cạnh chữ. `cloud` rải các từ quanh 1 chữ to.
 - Không che mặt: đồ hoạ trong vùng y 120–700 hoặc cạnh người.
 
+### Hook text kiểu video mẫu 2 (chủ kênh thích, 05/12/2026)
+Mẫu: `work/_ref/video-mau-2.mp4` (không commit). Khác kiểu chữ động ở trên:
+- **Hook text** = tiêu đề 2 dòng, chữ sans đậm trắng, góc trên bên trái (khoảng y 8–12% khung), giữ nguyên ~6 giây đầu rồi tắt. Không hiệu ứng rườm rà.
+- **Phụ đề** nhỏ, sans hẹp màu vàng kem, 2–4 chữ, giữa khung ngang ngực; khi tay/vật che thì dời lên trên đầu. Cụm sau thay cụm trước.
+- Dùng cảnh chèn (sổ tay, màn hình) đúng lúc lời nói nhắc tới, phụ đề vẫn chạy trên cảnh chèn.
+
 ## Kiểu `montage` — cảnh thao tác không lời
 - **Theo đúng thứ tự tên file** (1, 2, 3 …), mỗi clip **1 đoạn 2–3 giây** (clip cuối/thành phẩm được 3s). *(Chủ kênh yêu cầu, 07/11/2026.)*
 - **Chọn khung đẹp nhất** mỗi clip: chấm điểm độ nét + độ rung (xem `dung-video` bước 3b), rồi xem contact sheet để chốt: thấy rõ móng/sản phẩm, tay không che, máy đứng yên, không lúc đang chuyển động mạnh.
