@@ -15,13 +15,15 @@ lines = [l for l in lines if l.strip() and not l.startswith("#")]
 phrases = []
 for seg, line in zip(segs, lines):
     ws = seg["words"]
+    n, m = len(re.sub(r"\*\*|\|", " ", line).split()), len(ws)
     k = 0
     for part in line.split("|"):
         toks = part.split()
         if not toks:
             continue
-        a, b = ws[k]["s"], ws[k + len(toks) - 1]["e"]
-        phrases.append({"t0": a - 0.05, "e": b, "text": " ".join(toks)})
+        j0 = min(m - 1, k * m // n)                       # khớp chữ theo tỉ lệ nếu số chữ khác ASR
+        j1 = min(m - 1, max(j0, (k + len(toks)) * m // n - 1))
+        phrases.append({"t0": ws[j0]["s"] - 0.05, "e": ws[j1]["e"], "text": " ".join(toks)})
         k += len(toks)
 for i, p in enumerate(phrases):
     nxt = phrases[i + 1]["t0"] if i + 1 < len(phrases) else 1e9
@@ -30,8 +32,8 @@ for i, p in enumerate(phrases):
 
 def cap_y(t):
     """Phụ đề ngang ngực; dời xuống khi ảnh lớn chiếm giữa khung."""
-    if 0.8 <= t < 3.6:
-        return 1480
+    if 34.4 <= t < 36.7:
+        return 1460
     return 1210
 
 
@@ -57,11 +59,12 @@ def el(t0, t1, x, y, inner, w=None, rot=0, cls="", anim="pop"):
     return f'<div class="el {cls}" data-t0="{t0:.3f}" data-t1="{t1:.3f}" data-a="{anim}" style="{st}">{inner}</div>'
 
 
-HOOK = el(0.0, 6.9, 64, 200, '<div class="hook"><div>Thick nail</div><div>doesn\'t mean it\'s strong</div></div>',
+# Hook hiện ngay từ khung đầu, nháy y như video mẫu 2: hiện 2 khung - tắt 1 - hiện 2 - tắt 1 - đứng yên, tắt gọn.
+HOOK = el(0.0, 6.55, 64, 140, '<div class="hook"><div>Thick nail</div><div>doesn\'t mean it\'s strong</div></div>',
           anim="hook")
 
 # Ảnh 1: móng nhọn đắp dày cục ở vùng cuticle (628x826) — rộng 600 => tỉ lệ 0.955
-thick = el(0.85, 3.6, 226, 440,
+thick = el(t("thicker", 2) - 0.1, 36.65, 226, 440,
            '<div class="card"><div class="pic"><img src="img/thick-stiletto.webp" style="width:600px">'
            '<svg class="draw" width="600" height="789" viewBox="0 0 600 789">'
            '<ellipse cx="312" cy="388" rx="66" ry="46" pathLength="1"/>'
@@ -106,7 +109,7 @@ GEL = ('<path d="M101.7 123.3 C109.2 122.1 133.6 117.6 146.7 116.0 C159.7 114.4 
        '<path d="M300 176 C305 168 310 162 313 156" stroke="#f6f0a4" stroke-width="1.4" fill="none" stroke-linecap="round"/>'
        '<path d="M309.5 158.5 L313 156 L313.6 160.2" stroke="#f6f0a4" stroke-width="1.4" fill="none" stroke-linecap="round"/>')
 
-DIAG = el(t("thin", 3) - 0.1, 63.7, 90, 150,
+DIAG = el(t("thin", 3) - 0.1, 48.9, 90, 150,
           '<div class="diag">'
           + layer(SKIN, 0.0) + layer(GEL, 0.3)
           + '<div class="tag" style="left:96px;top:6px;--d:.7">thin</div>'
@@ -116,11 +119,10 @@ DIAG = el(t("thin", 3) - 0.1, 63.7, 90, 150,
 E = [
     HOOK,
     thick,
-    lifting(5.0, 6.95, 30, 460, 3),
-    step(16.8, 33.2, 1, "Thin at the cuticle"),
-    step(33.25, 44.9, 2, "Strength at the apex"),
-    step(44.95, 59.7, 3, "Thin free edge"),
-    lifting(30.95, 33.3, 34, 220, -3),
+    step(6.6, 18.4, 1, "Thin at the cuticle"),
+    step(18.44, 30.1, 2, "Strength at the apex"),
+    step(30.18, 44.9, 3, "Thin free edge"),
+    lifting(16.1, 18.4, 34, 220, -3),
     DIAG,
 ]
 
@@ -166,6 +168,7 @@ window.setT=function(t){
   for(const e of els){
     const t0=+e.dataset.t0,t1=+e.dataset.t1,k=e.dataset.a;
     if(t<t0||t>t1){e.style.opacity=0;continue}
+    if(k=='hook'){const f=Math.floor(t*30+1e-6);e.style.opacity=(f==2||f==5)?0:1;e.style.transform='none';continue}
     const a=cl((t-t0)/(k=='hook'?0.35:0.3)),b=cl((t1-t)/0.18),o=Math.min(ease(a),b);
     e.style.opacity=o;
     if(k=='hook')e.style.transform=`translateX(${(1-ease(a))*-30}px)`;

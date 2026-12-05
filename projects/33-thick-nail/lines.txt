@@ -1,28 +1,26 @@
-# 1 dòng = 1 đoạn ASR trong transcript.json (cùng số chữ để khớp mốc). | ngắt cụm, **chữ** nhấn trắng đậm
-Most beginners think | the **thicker** the gel, | the **stronger** the nail.
-But that thick layer | may be exactly | why it **lifts** faster.
-Give me 45 seconds | and I'll show you | how to build | a strong nail | without the bulk.
-Hi, I'm Theresa. | Welcome back to | Fix Your Foundation, | episode 33.
+# Bản dựng 2 (video "1203 (1).mp4", 54s). 1 dòng = 1 đoạn ASR trong transcript.json. | ngắt cụm, **chữ** nhấn trắng đậm
 Strength comes from **structure,** | not thickness.
 First, choose your form.
 After prep, | pick a form | that fits the shape | you're building.
 It should be **thin** | at the cuticle area,
-so it hugs | the cuticle closely | and doesn't leave | thick gel there.
+so it hugs | the cuticle closely
+and doesn't leave | thick gel there.
 This is where the gel | has to blend perfectly | into the natural nail.
 The thicker it is here, | the easier it **lifts.**
 Second, | now look at the nail | from the side.
-Where do you think | that the nail needs | the most **strength?**
+Where do you think | the nail needs | the most **strength?**
 It is the spot | where the free edge | starts to grow out.
 This is the **weakest** point,
 so it needs enough gel | to stay strong.
 Third, | what about free edge,
 the extended part?
 Does it need to be thick?
-No. | The thicker it is, | the **heavier** it gets.
+No.
+The thicker it is, | the **heavier** it gets.
 That throws off the balance | with the thin cuticle area,
 so it lifts more easily | and it doesn't look good either.
 So file underneath | and take off any gel
-the free edge doesn't need. | **Thin**
-where it should be thin, | and **thick** | where it should be thick.
+the free edge doesn't need. | **Thin** | where it should be thin,
+and **thick** | where it should be thick.
 That's how you get | a slim, strong set | that lasts so long.
 Save this | for your next set.

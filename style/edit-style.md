@@ -40,7 +40,8 @@ Có 2 kiểu dựng, ghi trong `project.json` → `"kieu"`:
 
 ### Hook text kiểu video mẫu 2 (chủ kênh thích, 05/12/2026)
 Mẫu: `work/_ref/video-mau-2.mp4` (không commit). Khác kiểu chữ động ở trên:
-- **Hook text** = tiêu đề 2 dòng, chữ sans đậm trắng, góc trên bên trái (khoảng y 8–12% khung), giữ nguyên ~6 giây đầu rồi tắt. Không hiệu ứng rườm rà.
+- **Hook text** = tiêu đề 2 dòng, chữ sans đậm trắng, góc trên bên trái (khoảng y 8–12% khung), **hiện ngay khung đầu tiên** rồi tắt. Không hiệu ứng rườm rà.
+- **Nháy hook** (đo từ video mẫu, 30fps): khung 0–1 hiện, 2 tắt, 3–4 hiện, 5 tắt, từ khung 6 hiện đứng yên. Video mẫu giữ hook ~1.5 s; tập 33 giữ tới ~6.5 s (hết câu mở đầu).
 - **Phụ đề** nhỏ, sans hẹp màu vàng kem, 2–4 chữ, giữa khung ngang ngực; khi tay/vật che thì dời lên trên đầu. Cụm sau thay cụm trước.
 - Dùng cảnh chèn (sổ tay, màn hình) đúng lúc lời nói nhắc tới, phụ đề vẫn chạy trên cảnh chèn.
 

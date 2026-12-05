@@ -21,3 +21,4 @@
 | 03/12/2026 | viet-script | Sửa script đợt 07/11 theo chủ kênh: câu giới thiệu "Welcome back to Fix Your Foundation. Episode **", bỏ phần nghiên cứu, các bước thực hành; bỏ video 03, 06, tạm bỏ 07; thêm 3 gợi ý mới (dũa mòn, mũi mài cùn, gel polish bị nhăn). Đã sửa thẳng trên Doc (connector Google Docs) |
 | 03/12/2026 | viet-script | Chủ kênh chốt script video 01, 02; bỏ video 04 (máy mài); sửa video 05 theo bản chủ kênh (dịch sang tiếng Anh, gọn bước 4, thời gian ngâm chờ xác nhận) |
 | 05/12/2026 | dung-video | Tập 33 "Thick nail doesn't mean it's strong": từ bản thô của chủ kênh thêm hook kiểu video mẫu 2, phụ đề, 2 ảnh ví dụ (móng dày, lifting), nhãn 3 bước, sơ đồ thin–strength–thin, punch-in. Gửi file trong chat |
+| 05/12/2026 | dung-video | Tập 33 bản 2 (video thô mới "1203 (1)", 54s): vẽ lại sơ đồ apex theo ảnh mẫu (free edge mỏng ở mặt dưới, strength ở chỗ giao đầu ngón tay–free edge), hook hiện từ khung đầu và nháy như video mẫu 2. Gửi file trong chat |
