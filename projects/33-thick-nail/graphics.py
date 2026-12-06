@@ -80,7 +80,7 @@ def lifting(t0, t1, x, y, rot):
 
 # Nhãn bước
 def step(t0, t1, n, name):
-    return el(t0, t1, 0, 120, f'<div class="step"><span>{n}</span>{name}</div>', w=1080, anim="bounce")
+    return el(t0, t1, 0, 175, f'<div class="step"><span>{n}</span>{name}</div>', w=1080, anim="bounce")
 # Sơ đồ nhìn ngang kiểu European apex (ảnh tham khảo chủ kênh gửi 05/12): ngón tay + móng, dày nhất ở apex.
 
 
@@ -113,14 +113,19 @@ DIAG = el(t("thin", 3) - 0.1, 63.7, 90, 150,
             '<div class="tag y" style="left:440px;top:-6px;--d:.9">strength</div>'
             '<div class="tag" style="left:690px;top:240px;--d:1.1">thin</div></div>', w=900, anim="fade")
 
+# Handle + nút follow: hiện từ khoảng 1/3 video (sau phần giới thiệu tập) tới hết, ngang nhau ở mép trên (chủ kênh, 06/12)
+BRAND = el(23.3, 68.8, 0, 72, '<div class="brand"><div class="h">nailart.bytheresa</div>'
+           '<div class="f"><i>+</i>follow for more</div></div>', w=1080, anim="fade")
+
 E = [
     HOOK,
+    BRAND,
     thick,
     lifting(5.0, 6.95, 30, 460, 3),
     step(16.8, 33.2, 1, "Thin at the cuticle"),
     step(33.25, 44.9, 2, "Strength at the apex"),
     step(44.95, 59.7, 3, "Thin at the tip"),
-    lifting(30.95, 33.3, 34, 220, -3),
+    lifting(30.95, 33.3, 34, 290, -3),
     DIAG,
 ]
 
@@ -131,7 +136,7 @@ def ff(name, fam, w):
     return f"@font-face{{font-family:'{name}';src:url('file://{f}') format('woff2');font-weight:{w}}}"
 
 
-CSS = ff("IT", "inter-tight", 500) + ff("IT", "inter-tight", 600) + ff("IT", "inter-tight", 700) + ff("IT", "inter-tight", 800) + """
+CSS = ff("MS", "montserrat", 700) + ff("MS", "montserrat", 800) + ff("OS", "open-sans", 600) + ff("OS", "open-sans", 700) + ff("IT", "inter-tight", 500) + ff("IT", "inter-tight", 600) + ff("IT", "inter-tight", 700) + ff("IT", "inter-tight", 800) + """
 html,body{margin:0;width:1080px;height:1920px;background:transparent;overflow:hidden;font-family:IT}
 .cap{position:absolute;left:0;width:1080px;text-align:center;display:none;font-weight:500;font-size:50px;
   color:#f6f0a4;letter-spacing:-.035em;text-shadow:0 2px 6px rgba(0,0,0,.6),0 0 18px rgba(0,0,0,.35)}
@@ -146,10 +151,16 @@ html,body{margin:0;width:1080px;height:1920px;background:transparent;overflow:hi
 .draw ellipse,.draw path{fill:none;stroke:#ff3b30;stroke-width:7;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:var(--o,1)}
 .lbl{font-weight:800;font-size:58px;color:#222;text-align:center;letter-spacing:-.03em;padding-top:6px}
 .lbl .ne{color:#ff3b30}.lbl.red{color:#ff3b30;font-size:46px}
-.step{display:flex;justify-content:center;align-items:center;gap:14px;font-weight:700;font-size:40px;color:#fff;
+.step{display:flex;justify-content:center;align-items:center;gap:16px;font-family:MS;font-weight:700;font-size:50px;color:#fff;
   text-shadow:0 2px 6px rgba(0,0,0,.55)}
-.step span{display:inline-flex;width:58px;height:58px;border-radius:50%;background:#f6f0a4;color:#222;
+.step span{display:inline-flex;width:72px;height:72px;border-radius:50%;background:#f6f0a4;color:#222;
   justify-content:center;align-items:center;font-weight:800;text-shadow:none}
+.brand{display:flex;justify-content:space-between;align-items:center;width:1080px;padding:0 48px;box-sizing:border-box}
+.brand .h{font-family:OS;font-weight:600;font-size:32px;color:#fff;text-shadow:0 2px 6px rgba(0,0,0,.5)}
+.brand .f{display:flex;align-items:center;gap:10px;font-family:MS;font-weight:700;font-size:26px;color:#222;background:rgba(255,255,255,.92);
+  border-radius:40px;padding:9px 20px 9px 10px;box-shadow:0 3px 10px rgba(0,0,0,.25)}
+.brand .f i{display:inline-flex;width:38px;height:38px;border-radius:50%;background:#f6f0a4;justify-content:center;align-items:center;
+  font-style:normal;font-weight:800;font-size:30px;line-height:1}
 .diag{position:relative;background:rgba(20,16,14,.55);border-radius:28px;height:360px;overflow:hidden}
 .diag .lab{font-family:IT;font-weight:600;font-size:30px;fill:#e9b9a3}
 .tag{position:absolute;font-weight:800;font-size:46px;color:#fff;opacity:var(--p,0)}
@@ -171,7 +182,7 @@ window.setT=function(t){
     e.style.opacity=o;
     if(k=='hook')e.style.transform=`translateX(${(1-ease(a))*-30}px)`;
     else if(k=='bounce'){const x=t-t0,sp=1-Math.exp(-6*x)*Math.cos(15*x),sn=1-Math.exp(-6*(x-.08))*Math.cos(15*(x-.08));
-      e.style.opacity=Math.min(cl(x/0.08),b);e.style.transformOrigin='540px 30px';
+      e.style.opacity=Math.min(cl(x/0.08),b);e.style.transformOrigin='540px 36px';
       e.style.transform=`translateY(${(1-sp)*70}px) scale(${0.35+0.65*sp})`;
       const n=e.querySelector('.step span');if(n)n.style.transform=`scale(${x<.08?0:0.3+0.7*sn})`;}
     else if(k=='fade')e.style.transform=`translateY(${(1-ease(a))*12}px)`;

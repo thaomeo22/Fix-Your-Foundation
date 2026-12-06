@@ -54,6 +54,11 @@ Mẫu: tập 33, giây 12,7–17 (`work/33-thick-nail/src/rough3.mp4`). Cách ch
 ### Nhãn từng bước (1 · 2 · 3) — nảy lên (chủ kênh yêu cầu, 06/12/2026)
 Nhãn bước bật ra từ nhỏ, phóng quá cỡ rồi dội về (lò xo tắt dần ~0,4 s). Vòng số nảy trễ hơn chữ khoảng 0,08 s. Tên bước phải đúng kỹ thuật, ví dụ dùng "Thin at the tip" chứ không dùng "Thin free edge", vì thợ dũa mỏng phần tip và thường dũa bỏ hết phần móng thật mọc ra.
 
+### Handle + nút follow (chủ kênh, 06/12/2026)
+- Góc trên bên trái: **nailart.bytheresa** (Open Sans 600, trắng có bóng, nhỏ). Góc trên bên phải: nút tròn trắng **"+ follow for more"** (Montserrat 700). Hai cái **đặt ngang nhau**, cách mép trên ~70px.
+- **Không hiện từ đầu**: chỉ hiện sau phần giới thiệu tập, khoảng 1/3–1/2 video, và giữ tới hết video.
+- Font kênh: **Montserrat** và **Open Sans**. Nhãn bước (1 · 2 · 3) dùng Montserrat 700, cỡ 50px, đặt dưới hàng handle (y ~175).
+
 ## Kiểu `montage` — cảnh thao tác không lời
 - **Theo đúng thứ tự tên file** (1, 2, 3 …), mỗi clip **1 đoạn 2–3 giây** (clip cuối/thành phẩm được 3s). *(Chủ kênh yêu cầu, 07/11/2026.)*
 - **Chọn khung đẹp nhất** mỗi clip: chấm điểm độ nét + độ rung (xem `dung-video` bước 3b), rồi xem contact sheet để chốt: thấy rõ móng/sản phẩm, tay không che, máy đứng yên, không lúc đang chuyển động mạnh.
