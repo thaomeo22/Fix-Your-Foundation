@@ -45,6 +45,15 @@ Mẫu: `work/_ref/video-mau-2.mp4` (không commit). Khác kiểu chữ động �
 - **Phụ đề** nhỏ, sans hẹp màu vàng kem, 2–4 chữ, giữa khung ngang ngực; khi tay/vật che thì dời lên trên đầu. Cụm sau thay cụm trước.
 - Dùng cảnh chèn (sổ tay, màn hình) đúng lúc lời nói nhắc tới, phụ đề vẫn chạy trên cảnh chèn.
 
+### Thẻ giới thiệu tập — chữ đổi font liên tục (chủ kênh tự làm ở tập 33, muốn dùng lại, 06/12/2026)
+Mẫu: tập 33, giây 12,7–17 (`work/33-thick-nail/src/rough3.mp4`). Cách chạy:
+- Đoạn "Welcome back to Fix Your Foundation": chủ kênh nhảy cắt nhiều cảnh cận mặt (~1,9 s). Dòng **"Fix Your Foundation"** đứng yên giữa khung phía trên, chữ trắng có bóng, nhưng **đổi font cứ 2–3 khung một lần** (khoảng 0,08 s): sans đậm → sans mảnh → serif nghiêng → viết tay → sans tròn đậm → chữ hoa → serif đậm nghiêng → condensed hoa… khoảng 20 kiểu, không lặp liền nhau.
+- Đúng lúc cắt sang cảnh rộng (chủ kênh ngồi ghế): chữ **chốt lại 1 font** (sans đậm, kiểu Montserrat Bold). Khoảng 2 khung sau hiện thêm 2 dòng xếp dưới: **"Episode 33"** (trắng đậm, nhỏ hơn) và **"To Build Thin Strong Nails"** (vàng, đậm nghiêng). Giữ khoảng 2,5 s rồi tắt gọn.
+- Không trượt, không mờ dần: mọi thay đổi là cắt thẳng theo khung.
+
+### Nhãn từng bước (1 · 2 · 3) — nảy lên (chủ kênh yêu cầu, 06/12/2026)
+Nhãn bước bật ra từ nhỏ, phóng quá cỡ rồi dội về (lò xo tắt dần ~0,4 s). Vòng số nảy trễ hơn chữ khoảng 0,08 s. Tên bước phải đúng kỹ thuật, ví dụ dùng "Thin at the tip" chứ không dùng "Thin free edge", vì thợ dũa mỏng phần tip và thường dũa bỏ hết phần móng thật mọc ra.
+
 ## Kiểu `montage` — cảnh thao tác không lời
 - **Theo đúng thứ tự tên file** (1, 2, 3 …), mỗi clip **1 đoạn 2–3 giây** (clip cuối/thành phẩm được 3s). *(Chủ kênh yêu cầu, 07/11/2026.)*
 - **Chọn khung đẹp nhất** mỗi clip: chấm điểm độ nét + độ rung (xem `dung-video` bước 3b), rồi xem contact sheet để chốt: thấy rõ móng/sản phẩm, tay không che, máy đứng yên, không lúc đang chuyển động mạnh.

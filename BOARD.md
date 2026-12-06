@@ -23,3 +23,4 @@
 | 05/12/2026 | dung-video | Tập 33 "Thick nail doesn't mean it's strong": từ bản thô của chủ kênh thêm hook kiểu video mẫu 2, phụ đề, 2 ảnh ví dụ (móng dày, lifting), nhãn 3 bước, sơ đồ thin–strength–thin, punch-in. Gửi file trong chat |
 | 05/12/2026 | dung-video | Tập 33 bản 2 (video thô mới "1203 (1)", 54s): vẽ lại sơ đồ apex theo ảnh mẫu (free edge mỏng ở mặt dưới, strength ở chỗ giao đầu ngón tay–free edge), hook hiện từ khung đầu và nháy như video mẫu 2. Gửi file trong chat |
 | 05/12/2026 | dung-video | Tập 33 bản 3 (video thô "finall .mp4", 68,8s): giữ nguyên bản đầu, hook hiện từ khung đầu và nháy như video mẫu 2, sơ đồ apex bản đã chốt. Gửi file trong chat |
+| 06/12/2026 | dung-video | Tập 33 bản 4: nhãn 3 bước nảy lên, bước 3 đổi thành "Thin at the tip"; ghi cách chạy chữ thẻ giới thiệu tập vào edit-style. Gửi file trong chat |

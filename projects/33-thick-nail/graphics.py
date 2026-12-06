@@ -80,7 +80,7 @@ def lifting(t0, t1, x, y, rot):
 
 # Nhãn bước
 def step(t0, t1, n, name):
-    return el(t0, t1, 0, 120, f'<div class="step"><span>{n}</span>{name}</div>', w=1080, anim="fade")
+    return el(t0, t1, 0, 120, f'<div class="step"><span>{n}</span>{name}</div>', w=1080, anim="bounce")
 # Sơ đồ nhìn ngang kiểu European apex (ảnh tham khảo chủ kênh gửi 05/12): ngón tay + móng, dày nhất ở apex.
 
 
@@ -119,7 +119,7 @@ E = [
     lifting(5.0, 6.95, 30, 460, 3),
     step(16.8, 33.2, 1, "Thin at the cuticle"),
     step(33.25, 44.9, 2, "Strength at the apex"),
-    step(44.95, 59.7, 3, "Thin free edge"),
+    step(44.95, 59.7, 3, "Thin at the tip"),
     lifting(30.95, 33.3, 34, 220, -3),
     DIAG,
 ]
@@ -170,6 +170,10 @@ window.setT=function(t){
     const a=cl((t-t0)/(k=='hook'?0.35:0.3)),b=cl((t1-t)/0.18),o=Math.min(ease(a),b);
     e.style.opacity=o;
     if(k=='hook')e.style.transform=`translateX(${(1-ease(a))*-30}px)`;
+    else if(k=='bounce'){const x=t-t0,sp=1-Math.exp(-6*x)*Math.cos(15*x),sn=1-Math.exp(-6*(x-.08))*Math.cos(15*(x-.08));
+      e.style.opacity=Math.min(cl(x/0.08),b);e.style.transformOrigin='540px 30px';
+      e.style.transform=`translateY(${(1-sp)*70}px) scale(${0.35+0.65*sp})`;
+      const n=e.querySelector('.step span');if(n)n.style.transform=`scale(${x<.08?0:0.3+0.7*sn})`;}
     else if(k=='fade')e.style.transform=`translateY(${(1-ease(a))*12}px)`;
     else e.style.transform=`translateY(${(1-ease(a))*40}px) rotate(var(--r)) scale(${0.86+0.14*back(a)})`
       +` scale(${1+0.03*cl((t-t0)/2.5)})`;
