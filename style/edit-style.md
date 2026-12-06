@@ -50,9 +50,17 @@ Mẫu: tập 33, giây 12,7–17 (`work/33-thick-nail/src/rough3.mp4`). Cách ch
 - Đoạn "Welcome back to Fix Your Foundation": chủ kênh nhảy cắt nhiều cảnh cận mặt (~1,9 s). Dòng **"Fix Your Foundation"** đứng yên giữa khung phía trên, chữ trắng có bóng, nhưng **đổi font cứ 2–3 khung một lần** (khoảng 0,08 s): sans đậm → sans mảnh → serif nghiêng → viết tay → sans tròn đậm → chữ hoa → serif đậm nghiêng → condensed hoa… khoảng 20 kiểu, không lặp liền nhau.
 - Đúng lúc cắt sang cảnh rộng (chủ kênh ngồi ghế): chữ **chốt lại 1 font** (sans đậm, kiểu Montserrat Bold). Khoảng 2 khung sau hiện thêm 2 dòng xếp dưới: **"Episode 33"** (trắng đậm, nhỏ hơn) và **"To Build Thin Strong Nails"** (vàng, đậm nghiêng). Giữ khoảng 2,5 s rồi tắt gọn.
 - Không trượt, không mờ dần: mọi thay đổi là cắt thẳng theo khung.
+- Chủ kênh gửi video thô không có chữ này → Claude tự làm (code: `projects/33-thick-nail/graphics.py`, phần `INTRO`/`SHUF`). Dò 3 mốc cắt cảnh: bắt đầu nhảy cắt cận mặt, cắt sang cảnh rộng, cắt sang cảnh tiếp theo.
+- Bản chốt (06/12): 3 dòng cùng một bảng màu của video. "Fix Your Foundation" Montserrat 800 trắng 74px, "Episode NN" Montserrat 700 trắng 54px, tên bài Montserrat 700 nghiêng màu vàng phụ đề `#f6f0a4` 60px. Bóng mềm nhẹ, chỉ để dễ đọc trên nền tường sáng.
 
 ### Nhãn từng bước (1 · 2 · 3) — nảy lên (chủ kênh yêu cầu, 06/12/2026)
 Nhãn bước bật ra từ nhỏ, phóng quá cỡ rồi dội về (lò xo tắt dần ~0,4 s). Vòng số nảy trễ hơn chữ khoảng 0,08 s. Tên bước phải đúng kỹ thuật, ví dụ dùng "Thin at the tip" chứ không dùng "Thin free edge", vì thợ dũa mỏng phần tip và thường dũa bỏ hết phần móng thật mọc ra.
+
+### Font (chủ kênh, 06/12/2026)
+**Mọi chữ trong video chỉ dùng Montserrat và Open Sans.** Ngoại lệ duy nhất: lúc chữ đang đổi font ở thẻ giới thiệu tập. Tiêu đề, hook, nhãn, chữ trên ảnh và sơ đồ dùng Montserrat. Phụ đề và handle dùng Open Sans.
+
+### Ảnh ví dụ mở đầu
+Ảnh ví dụ đi cùng hook (như "thick ≠ strong" ở tập 33) **hiện ngay từ khung đầu**, không hiện dần.
 
 ### Handle + nút follow (chủ kênh, 06/12/2026)
 - Góc trên bên trái: **nailart.bytheresa** (Open Sans 600, trắng có bóng, nhỏ). Góc trên bên phải: nút tròn trắng **"+ follow for more"** (Montserrat 700). Hai cái **đặt ngang nhau**, cách mép trên ~70px.

@@ -61,12 +61,13 @@ HOOK = el(0.0, 6.9, 64, 200, '<div class="hook"><div>Thick nail</div><div>doesn\
           anim="hook")
 
 # Ảnh 1: móng nhọn đắp dày cục ở vùng cuticle (628x826) — rộng 600 => tỉ lệ 0.955
-thick = el(0.85, 3.6, 226, 440,
+# Hiện ngay từ khung đầu, không hiện dần (chủ kênh, 06/12)
+thick = el(0.0, 3.6, 226, 440,
            '<div class="card"><div class="pic"><img src="img/thick-stiletto.webp" style="width:600px">'
            '<svg class="draw" width="600" height="789" viewBox="0 0 600 789">'
            '<ellipse cx="312" cy="388" rx="66" ry="46" pathLength="1"/>'
            '<ellipse cx="226" cy="306" rx="58" ry="40" pathLength="1" style="--d:.25"/></svg></div>'
-           '<div class="lbl">thick <span class="ne">≠</span> strong</div></div>', w=628, rot=-2)
+           '<div class="lbl">thick <span class="ne">≠</span> strong</div></div>', w=628, rot=-2, anim="static")
 
 # Ảnh 2: gel hở ở vùng cuticle (604x788) — rộng 300 => tỉ lệ 0.497
 def lifting(t0, t1, x, y, rot):
@@ -117,8 +118,27 @@ DIAG = el(t("thin", 3) - 0.1, 63.7, 90, 150,
 BRAND = el(23.3, 68.8, 0, 72, '<div class="brand"><div class="h">nailart.bytheresa</div>'
            '<div class="f"><i>+</i>follow for more</div></div>', w=1080, anim="fade")
 
+# Thẻ giới thiệu tập: "Fix Your Foundation" đổi font mỗi 2-3 khung trong lúc nhảy cắt cận mặt,
+# chốt Montserrat đúng lúc cắt sang cảnh rộng, ~2 khung sau hiện "Episode 33" + tên bài (edit-style.md).
+SHUF = [("MS", 800, ""), ("raleway", 200, ""), ("playfair-display", 700, ""), ("dancing-script", 700, ""),
+        ("bebas-neue", 400, "u"), ("cormorant-garamond", 500, ""), ("poppins", 800, ""), ("great-vibes", 400, ""),
+        ("oswald", 300, "u"), ("lobster", 400, ""), ("josefin-sans", 300, "s"), ("abril-fatface", 400, ""),
+        ("comfortaa", 700, ""), ("anton", 400, "u"), ("pacifico", 400, ""), ("roboto-slab", 700, ""),
+        ("caveat", 600, ""), ("righteous", 400, ""), ("lora", 500, ""), ("archivo-black", 400, ""), ("newsreader", 400, "")]
+I0, I1, I2 = 12.667, 14.533, 16.933          # bắt đầu nhảy cắt cận mặt · cắt sang cảnh rộng · cắt sang cảnh tay
+seq, k = [], 0
+while len(seq) < round((I1 - I0) * 30):
+    seq += [k % len(SHUF)] * (2 + (k % 2)); k += 1
+INTRO = el(I0, I2, 0, 330,
+           '<div class="intro" data-seq="' + ",".join(map(str, seq)) + '">'
+           + "".join(f'<div class="t f{i}">Fix Your Foundation</div>' for i in range(len(SHUF)))
+           + '<div class="t fin">Fix Your Foundation</div><div class="sub">'
+             '<div class="ep">Episode 33</div><div class="tl">To Build Thin Strong Nails</div></div></div>',
+           w=1080, anim="intro")
+
 E = [
     HOOK,
+    INTRO,
     BRAND,
     thick,
     lifting(5.0, 6.95, 30, 460, 3),
@@ -131,16 +151,36 @@ E = [
 
 
 # ------------------------------------------------------------------ html
-def ff(name, fam, w):
-    f = glob.glob(f"{FONTS}/**/files/{fam}-latin-{w}-normal.woff2", recursive=True)[0]
-    return f"@font-face{{font-family:'{name}';src:url('file://{f}') format('woff2');font-weight:{w}}}"
+def ff(name, fam, w, style="normal"):
+    f = glob.glob(f"{FONTS}/**/files/{fam}-latin-{w}-{style}.woff2", recursive=True)[0]
+    return f"@font-face{{font-family:'{name}';src:url('file://{f}') format('woff2');font-weight:{w};font-style:{style}}}"
 
 
-CSS = ff("MS", "montserrat", 700) + ff("MS", "montserrat", 800) + ff("OS", "open-sans", 600) + ff("OS", "open-sans", 700) + ff("IT", "inter-tight", 500) + ff("IT", "inter-tight", 600) + ff("IT", "inter-tight", 700) + ff("IT", "inter-tight", 800) + """
-html,body{margin:0;width:1080px;height:1920px;background:transparent;overflow:hidden;font-family:IT}
-.cap{position:absolute;left:0;width:1080px;text-align:center;display:none;font-weight:500;font-size:50px;
+def shuf_css():
+    out = ""
+    for i, (fam, w, fx) in enumerate(SHUF):
+        name = "MS" if fam == "MS" else f"S{i}"
+        if fam != "MS":
+            out += ff(name, fam, w)
+        out += (f".intro .f{i}{{font-family:{name};font-weight:{w};"
+                + ("text-transform:uppercase;" if "u" in fx else "")
+                + ("letter-spacing:.12em;" if "s" in fx else "") + "}")
+    return out
+
+
+CSS = (ff("MS", "montserrat", 600) + ff("MS", "montserrat", 700) + ff("MS", "montserrat", 800)
+       + ff("MS", "montserrat", 700, "italic") + ff("OS", "open-sans", 600) + ff("OS", "open-sans", 700)
+       + ff("OS", "open-sans", 800) + shuf_css() + """
+html,body{margin:0;width:1080px;height:1920px;background:transparent;overflow:hidden;font-family:MS}
+.cap{position:absolute;left:0;width:1080px;text-align:center;display:none;font-family:OS;font-weight:600;font-size:50px;
   color:#f6f0a4;letter-spacing:-.035em;text-shadow:0 2px 6px rgba(0,0,0,.6),0 0 18px rgba(0,0,0,.35)}
 .cap b{font-weight:800;color:#fff}
+.intro{position:relative;text-align:center;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.45)}
+.intro .t{font-size:74px;line-height:1.1;display:none;white-space:nowrap}
+.intro .fin{font-family:MS;font-weight:800;letter-spacing:-.01em}
+.intro .sub{display:none;margin-top:6px}
+.intro .ep{font-family:MS;font-weight:700;font-size:54px;line-height:1.2}
+.intro .tl{font-family:MS;font-weight:700;font-style:italic;font-size:60px;line-height:1.25;color:#f6f0a4}
 .el{position:absolute;opacity:0;transform-origin:50% 50%}
 .hook{font-weight:800;font-size:80px;line-height:.98;color:#fff;letter-spacing:-.04em;
   text-shadow:0 3px 10px rgba(0,0,0,.45),0 0 30px rgba(0,0,0,.25)}
@@ -162,10 +202,10 @@ html,body{margin:0;width:1080px;height:1920px;background:transparent;overflow:hi
 .brand .f i{display:inline-flex;width:38px;height:38px;border-radius:50%;background:#f6f0a4;justify-content:center;align-items:center;
   font-style:normal;font-weight:800;font-size:30px;line-height:1}
 .diag{position:relative;background:rgba(20,16,14,.55);border-radius:28px;height:360px;overflow:hidden}
-.diag .lab{font-family:IT;font-weight:600;font-size:30px;fill:#e9b9a3}
+.diag .lab{font-family:MS;font-weight:600;font-size:30px;fill:#e9b9a3}
 .tag{position:absolute;font-weight:800;font-size:46px;color:#fff;opacity:var(--p,0)}
 .tag.y{color:#f6f0a4;font-size:56px}
-"""
+""")
 
 JS = """
 const caps=[...document.querySelectorAll('.cap')], els=[...document.querySelectorAll('.el')];
@@ -177,6 +217,12 @@ window.setT=function(t){
   for(const e of els){
     const t0=+e.dataset.t0,t1=+e.dataset.t1,k=e.dataset.a;
     if(t<t0||t>t1){e.style.opacity=0;continue}
+    if(k=='intro'){const f=Math.floor((t-t0)*30+1e-6),sq=e.firstChild.dataset.seq.split(',').map(Number);
+      e.style.opacity=1;e.style.transform='none';
+      e.querySelectorAll('.t').forEach(x=>x.style.display='none');
+      if(f<sq.length)e.querySelector('.f'+sq[f]).style.display='block';
+      else{e.querySelector('.fin').style.display='block';e.querySelector('.sub').style.display=f>=sq.length+2?'block':'none'}
+      continue}
     if(k=='hook'){const f=Math.floor(t*30+1e-6);e.style.opacity=(f==2||f==5)?0:1;e.style.transform='none';continue}
     const a=cl((t-t0)/(k=='hook'?0.35:0.3)),b=cl((t1-t)/0.18),o=Math.min(ease(a),b);
     e.style.opacity=o;
@@ -185,6 +231,7 @@ window.setT=function(t){
       e.style.opacity=Math.min(cl(x/0.08),b);e.style.transformOrigin='540px 36px';
       e.style.transform=`translateY(${(1-sp)*70}px) scale(${0.35+0.65*sp})`;
       const n=e.querySelector('.step span');if(n)n.style.transform=`scale(${x<.08?0:0.3+0.7*sn})`;}
+    else if(k=='static'){e.style.opacity=b;e.style.transform=`rotate(var(--r)) scale(${1+0.03*cl((t-t0)/2.5)})`}
     else if(k=='fade')e.style.transform=`translateY(${(1-ease(a))*12}px)`;
     else e.style.transform=`translateY(${(1-ease(a))*40}px) rotate(var(--r)) scale(${0.86+0.14*back(a)})`
       +` scale(${1+0.03*cl((t-t0)/2.5)})`;
