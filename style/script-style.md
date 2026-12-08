@@ -9,6 +9,7 @@ Khung rút từ `style/video-mau.mp4` (57s, ~150 từ tiếng Anh ≈ 180–230 
 
 ## Cấu trúc (45–60 giây) — chủ kênh chốt 03/12/2026
 Kịch bản viết **tiếng Anh** (kênh của Theresa, salon ở Toronto), giống các tập trong Google Sheet "Thao - Content Media Calendar" (https://docs.google.com/spreadsheets/d/1DBZCB5M5h6dIwKBGlTXWImjNb4IfZqKTlnZvx6eYL_E/edit — mỗi pillar 1 tab; từ 03/12/2026 thay Notion).
+- **Chỉ làm việc trên tài khoản Google** (Sheet lịch nội dung, Doc, Drive). Notion chỉ để *đọc* các ý tưởng cũ (cột Link Notion trong Sheet); **không bao giờ ghi hay gửi bài ngược lên Notion** (chủ kênh, 08/12/2026).
 | # | Nhịp | Giây | Mẫu câu |
 |---|---|---|---|
 | 1 | **Hook** | 0–5 | Nói thẳng chủ đề ngay câu đầu, người xem biết ngay video nói về gì ("Don't over-file the natural nail.") |
