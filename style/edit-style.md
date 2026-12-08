@@ -63,9 +63,10 @@ Nhãn bước bật ra từ nhỏ, phóng quá cỡ rồi dội về (lò xo t�
 Ảnh ví dụ đi cùng hook (như "thick ≠ strong" ở tập 33) **hiện ngay từ khung đầu**, không hiện dần.
 
 ### Handle + nút follow (chủ kênh, 06/12/2026)
-- Góc trên bên trái: **nailart.bytheresa** (Open Sans 600, trắng có bóng, nhỏ). Góc trên bên phải: nút tròn trắng **"+ follow for more"** (Montserrat 700). Hai cái **đặt ngang nhau**, cách mép trên ~70px.
+- Bên trái: **nailart.bytheresa** (Open Sans 600, trắng có bóng, nhỏ). Bên phải: nút tròn trắng **"+ follow for more"** (Montserrat 700). Hai cái **đặt ngang nhau** ở **y ≈ 290** (khoảng 15% chiều cao khung), **cách mép trái/phải 120px**. Lý do: Instagram/Facebook che mép trên (giờ, pin, nút quay lại, dấu +) và cắt bớt hai mép bên (chủ kênh gửi ảnh chụp màn hình, 08/12).
+- **Vùng an toàn:** không đặt chữ/nhãn quan trọng ở 15% trên cùng hay sát hai mép bên của khung.
 - **Không hiện từ đầu**: chỉ hiện sau phần giới thiệu tập, khoảng 1/3–1/2 video, và giữ tới hết video.
-- Font kênh: **Montserrat** và **Open Sans**. Nhãn bước (1 · 2 · 3) dùng Montserrat 700, cỡ 50px, đặt dưới hàng handle (y ~175).
+- Font kênh: **Montserrat** và **Open Sans**. Nhãn bước (1 · 2 · 3) dùng Montserrat 700, cỡ 50px, đặt ngay dưới hàng handle (y ~375).
 
 ## Kiểu `montage` — cảnh thao tác không lời
 - **Theo đúng thứ tự tên file** (1, 2, 3 …), mỗi clip **1 đoạn 2–3 giây** (clip cuối/thành phẩm được 3s). *(Chủ kênh yêu cầu, 07/11/2026.)*

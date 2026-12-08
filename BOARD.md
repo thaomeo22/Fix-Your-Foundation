@@ -26,3 +26,4 @@
 | 06/12/2026 | dung-video | Tập 33 bản 4: nhãn 3 bước nảy lên, bước 3 đổi thành "Thin at the tip"; ghi cách chạy chữ thẻ giới thiệu tập vào edit-style. Gửi file trong chat |
 | 06/12/2026 | dung-video | Tập 33 bản 5: thêm handle nailart.bytheresa + nút "follow for more" (từ giây 23 tới hết), nhãn bước to hơn và dời xuống (Montserrat). Gửi file trong chat |
 | 06/12/2026 | dung-video | Tập 33 bản 6 (video thô "thinstrongnail.final.mp4"): tự làm thẻ giới thiệu chạy chữ (đổi font rồi chốt Montserrat + Episode 33 + tên bài), ảnh thick ≠ strong hiện từ khung đầu, mọi chữ chuyển sang Montserrat / Open Sans. Gửi file trong chat |
+| 08/12/2026 | dung-video | Tập 33 bản 7: dời handle + nút follow xuống y 290 và vào giữa (cách mép 120px) để không bị icon app che; nhãn bước, ảnh lifting, sơ đồ dời theo. Gửi file trong chat |
