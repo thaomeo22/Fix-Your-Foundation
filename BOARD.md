@@ -29,3 +29,4 @@
 | 08/12/2026 | dung-video | Tập 33 bản 7: dời handle + nút follow xuống y 290 và vào giữa (cách mép 120px) để không bị icon app che; nhãn bước, ảnh lifting, sơ đồ dời theo. Gửi file trong chat |
 | 08/12/2026 | viet-script | Tập 34: thêm hook, caption, danh sách cảnh quay vào Sheet; khôi phục script tập 35–41 bị dán đè (lấy lại từ Doc/Notion). Tập 35 đổi sang "How to fix downward curving nails" (script gửi trong chat, chờ duyệt); bài tháo gel tạm gác |
 | 08/12/2026 | viet-script | Chủ kênh duyệt script tập 35 "Fixing downward curving nails" → chép vào Sheet dòng tập 35 (script, hook, caption, cảnh quay). Bài tháo gel đẩy xuống thành 36 (Idea, tạm gác), bỏ dòng trùng "36. how to fix curving downward nail"; tập 37–41 giữ số |
+| 08/12/2026 | viet-script | Chủ kênh duyệt script tập 37 "Why manicure after the gel makes sense" → chép vào Sheet dòng tập 37 (thay bài needle bit, chủ kênh bỏ) |
