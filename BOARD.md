@@ -4,11 +4,11 @@
 | Video | Chủ đề | Trạng thái | Script | Ghi chú |
 |---|---|---|---|---|
 | 00 | Thử dựng montage 9 clip làm móng mắt mèo | Final (chờ chủ kênh xem) | — | 1→9, 2,5s/clip, 23s |
-| 01 | Gel càng dày càng chắc? Sai. | Chủ kênh sửa script | [Doc](https://docs.google.com/document/d/1NcGU4Bz4JOKcp8qtPaywsnE7-zs8qAu_j-zCVk2ZeCM/edit) | script đã chốt, chờ quay |
-| 02 | Don't over-file the natural nail | Chủ kênh sửa script | [Doc](https://docs.google.com/document/d/1NcGU4Bz4JOKcp8qtPaywsnE7-zs8qAu_j-zCVk2ZeCM/edit) | script đã chốt, chờ quay |
+| 01 | Gel càng dày càng chắc? Sai. (tập 33) | Đã đăng | [Doc](https://docs.google.com/document/d/1NcGU4Bz4JOKcp8qtPaywsnE7-zs8qAu_j-zCVk2ZeCM/edit) | bản 7 đã đăng Instagram/Facebook (chủ kênh gửi ảnh chụp 08/12) |
+| 02 | Don't over-file the natural nail (tập 34) | Chủ kênh sửa script | [Doc](https://docs.google.com/document/d/1NcGU4Bz4JOKcp8qtPaywsnE7-zs8qAu_j-zCVk2ZeCM/edit) | script đã chốt, chờ quay |
 | 03 | Gel bong sau vài ngày: lỗi ở bước chuẩn bị | Bỏ | [Doc](https://docs.google.com/document/d/1NcGU4Bz4JOKcp8qtPaywsnE7-zs8qAu_j-zCVk2ZeCM/edit) | Bỏ (trùng tập 1 Prep, chủ kênh 03/12) |
 | 04 | Đừng để máy mài chạy khi không gắn mũi | Bỏ | [Doc](https://docs.google.com/document/d/1NcGU4Bz4JOKcp8qtPaywsnE7-zs8qAu_j-zCVk2ZeCM/edit) | chủ kênh bỏ 03/12 |
-| 05 | Tháo gel đúng cách | Chủ kênh sửa script | [Doc](https://docs.google.com/document/d/1NcGU4Bz4JOKcp8qtPaywsnE7-zs8qAu_j-zCVk2ZeCM/edit) | chờ xác nhận số phút ngâm acetone + quay |
+| 05 | Tháo gel đúng cách (tập 35) | Chủ kênh sửa script | [Doc](https://docs.google.com/document/d/1NcGU4Bz4JOKcp8qtPaywsnE7-zs8qAu_j-zCVk2ZeCM/edit) | chờ xác nhận số phút ngâm acetone + quay |
 | 06 | Người mới chỉ cần 4 mũi mài | Bỏ | [Doc](https://docs.google.com/document/d/1NcGU4Bz4JOKcp8qtPaywsnE7-zs8qAu_j-zCVk2ZeCM/edit) | Bỏ (trùng tập 11, chủ kênh 03/12) |
 | 07 | Hút nam châm mắt mèo không nhoè | Tạm dừng | [Doc](https://docs.google.com/document/d/1NcGU4Bz4JOKcp8qtPaywsnE7-zs8qAu_j-zCVk2ZeCM/edit) | Tạm bỏ (chủ kênh 03/12) |
 
