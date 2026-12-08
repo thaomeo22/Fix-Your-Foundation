@@ -81,7 +81,7 @@ def lifting(t0, t1, x, y, rot):
 
 # Nhãn bước
 def step(t0, t1, n, name):
-    return el(t0, t1, 0, 335, f'<div class="step"><span>{n}</span>{name}</div>', w=1080, anim="bounce")
+    return el(t0, t1, 0, 375, f'<div class="step"><span>{n}</span>{name}</div>', w=1080, anim="bounce")
 # Sơ đồ nhìn ngang kiểu European apex (ảnh tham khảo chủ kênh gửi 05/12): ngón tay + móng, dày nhất ở apex.
 
 
@@ -107,7 +107,7 @@ GEL = ('<path d="M101.7 123.3 C109.2 122.1 133.6 117.6 146.7 116.0 C159.7 114.4 
        '<path d="M300 176 C305 168 310 162 313 156" stroke="#f6f0a4" stroke-width="1.4" fill="none" stroke-linecap="round"/>'
        '<path d="M309.5 158.5 L313 156 L313.6 160.2" stroke="#f6f0a4" stroke-width="1.4" fill="none" stroke-linecap="round"/>')
 
-DIAG = el(t("thin", 3) - 0.1, 63.7, 90, 330,
+DIAG = el(t("thin", 3) - 0.1, 63.7, 90, 375,
           '<div class="diag">'
           + layer(SKIN, 0.0) + layer(GEL, 0.3)
           + '<div class="tag" style="left:96px;top:6px;--d:.7">thin</div>'
@@ -115,8 +115,8 @@ DIAG = el(t("thin", 3) - 0.1, 63.7, 90, 330,
             '<div class="tag" style="left:690px;top:240px;--d:1.1">thin</div></div>', w=900, anim="fade")
 
 # Handle + nút follow: hiện từ khoảng 1/3 video (sau phần giới thiệu tập) tới hết, ngang nhau ở mép trên (chủ kênh, 06/12)
-# y 250: tránh vùng icon của app Instagram/Facebook ở mép trên (chủ kênh gửi ảnh chụp, 08/12)
-BRAND = el(23.3, 68.8, 0, 250, '<div class="brand"><div class="h">nailart.bytheresa</div>'
+# y 290, cách mép trái/phải 120px: tránh vùng icon của app Instagram/Facebook ở mép trên (chủ kênh gửi ảnh chụp, 08/12)
+BRAND = el(23.3, 68.8, 0, 290, '<div class="brand"><div class="h">nailart.bytheresa</div>'
            '<div class="f"><i>+</i>follow for more</div></div>', w=1080, anim="fade")
 
 # Thẻ giới thiệu tập: "Fix Your Foundation" đổi font mỗi 2-3 khung trong lúc nhảy cắt cận mặt,
@@ -146,7 +146,7 @@ E = [
     step(16.94, 33.2, 1, "Thin at the cuticle"),
     step(33.25, 44.9, 2, "Strength at the apex"),
     step(44.95, 59.7, 3, "Thin at the tip"),
-    lifting(30.95, 33.3, 34, 440, -3),
+    lifting(30.95, 33.3, 34, 480, -3),
     DIAG,
 ]
 
@@ -196,7 +196,7 @@ html,body{margin:0;width:1080px;height:1920px;background:transparent;overflow:hi
   text-shadow:0 2px 6px rgba(0,0,0,.55)}
 .step span{display:inline-flex;width:72px;height:72px;border-radius:50%;background:#f6f0a4;color:#222;
   justify-content:center;align-items:center;font-weight:800;text-shadow:none}
-.brand{display:flex;justify-content:space-between;align-items:center;width:1080px;padding:0 48px;box-sizing:border-box}
+.brand{display:flex;justify-content:space-between;align-items:center;width:1080px;padding:0 120px;box-sizing:border-box}
 .brand .h{font-family:OS;font-weight:600;font-size:32px;color:#fff;text-shadow:0 2px 6px rgba(0,0,0,.5)}
 .brand .f{display:flex;align-items:center;gap:10px;font-family:MS;font-weight:700;font-size:26px;color:#222;background:rgba(255,255,255,.92);
   border-radius:40px;padding:9px 20px 9px 10px;box-shadow:0 3px 10px rgba(0,0,0,.25)}
