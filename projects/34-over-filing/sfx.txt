@@ -1,0 +1,18 @@
+# Sound FX tập 34 (thư mục Drive "sound fx", tải về work/_sfx). giây | file | dB | ghi chú
+# Quy tắc chủ kênh (15/12): mở đầu bằng layer riser / layers rising / tiếng động lớn; 35mm film cho chữ "Fix Your Foundation" đổi font, kết bằng pop; whoosh = fuwa.
+0.00  | layerriser  | -14 | mở đầu, dâng lên đúng lúc nháy trắng (4,13s) | cut=4.13
+4.13  | glitch      | -12 | nháy bóng trắng "Hi, I'm Theresa"
+5.27  | film35mm    | -8  | chữ Fix Your Foundation đổi font | cut=1.10
+6.37  | pop         | -6  | chữ chốt lại
+12.81 | quicksweep  | -12 | chữ to "tiny scratches"
+18.90 | followding  | -12 | handle + nút follow hiện ra
+22.64 | fuwa        | -12 | ảnh thin nail plate
+26.00 | fuwa        | -12 | ảnh thicker gel
+30.66 | fuwa        | -12 | clip it bends
+30.86 | creaking    | -6  | "bends"
+33.58 | fuwa        | -12 | thẻ bản vẽ ngôi nhà
+34.13 | pojo        | -10 | ngôi nhà rơi xuống nền
+38.99 | quicksweep  | -12 | chữ to "You can't build a solid house"
+41.07 | brokenglass | -15 | nền móng nứt, nhà nghiêng | cut=1.3
+42.40 | deep        | -15 | punch-in "Nails are the same"
+50.97 | glitter     | -15 | chữ to "take care of your client's nail health"

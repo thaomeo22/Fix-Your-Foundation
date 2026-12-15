@@ -83,5 +83,14 @@ Câu ví von (vd "think of it like building a house") → bản vẽ phẳng tr�
 - Cắt thẳng (hard cut), không hiệu ứng chuyển cảnh.
 - Tiếng: `ambient` (giữ tiếng nền, giảm còn 60%, không nâng âm lượng) — chủ kênh thường lồng nhạc khi đăng.
 
+## Sound FX (chủ kênh, 15/12/2026)
+Thư mục Drive **"sound fx"** (`1u6WaekfjwzAa_OOq7iJdo_uQKpxpvdfL`, đã chia sẻ link) → tải về `work/_sfx/`. Ghi từng điểm vào `projects/<slug>/sfx.txt`, trộn bằng `mix_sfx.py` (mẫu: tập 34).
+- **Luôn mở đầu** bằng `layer riser` / `layers rising` hoặc một tiếng động thật lớn (tập 34: riser dâng lên đúng lúc nháy trắng).
+- Chữ "Fix Your Foundation" đổi font → **35mm film**, chữ chốt lại → **pop**.
+- **whoosh = fuwa** (fuwa-softwind): ảnh/thẻ/bản vẽ bật ra, vòng tròn highlight được vẽ.
+- Gợi ý thêm: handle + follow hiện → `follow like notification ding`; chữ to → `quick sweep`; vật nứt/vỡ → `brokenglass`; uốn cong → `creaking`; punch-in nhấn mạnh → `Deep`; câu chốt tích cực → `glitter`.
+- FX nhỏ hơn giọng nói (khoảng −6 tới −15 dB), giọng vẫn −14 LUFS, chặn đỉnh bằng alimiter.
+- Chủ kênh sẽ gửi nhạc nền hay dùng: để rất nhỏ dưới giọng, hạ thêm khi nói (ducking), nhỏ dần ở cuối.
+
 ## Âm thanh (`audio: voice`)
 highpass 80Hz → khử ồn → compressor → loudnorm −14 LUFS. Mỗi điểm cắt có fade 12ms để không "tạch".
