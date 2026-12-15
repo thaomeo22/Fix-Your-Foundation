@@ -5,7 +5,7 @@
 |---|---|---|---|---|
 | 00 | Thử dựng montage 9 clip làm móng mắt mèo | Final (chờ chủ kênh xem) | — | 1→9, 2,5s/clip, 23s |
 | 01 | Gel càng dày càng chắc? Sai. (tập 33) | Đã đăng | [Doc](https://docs.google.com/document/d/1NcGU4Bz4JOKcp8qtPaywsnE7-zs8qAu_j-zCVk2ZeCM/edit) | bản 7 đã đăng Instagram/Facebook (chủ kênh gửi ảnh chụp 08/12) |
-| 02 | Don't over-file the natural nail (tập 34) | Chủ kênh sửa script | [Doc](https://docs.google.com/document/d/1NcGU4Bz4JOKcp8qtPaywsnE7-zs8qAu_j-zCVk2ZeCM/edit) | script đã chốt, chờ quay |
+| 02 | Don't over-file the natural nail (tập 34) | Dựng video | [Doc](https://docs.google.com/document/d/1NcGU4Bz4JOKcp8qtPaywsnE7-zs8qAu_j-zCVk2ZeCM/edit) | bản dựng 1 đã gửi trong chat (15/12), chờ chủ kênh góp ý |
 | 03 | Gel bong sau vài ngày: lỗi ở bước chuẩn bị | Bỏ | [Doc](https://docs.google.com/document/d/1NcGU4Bz4JOKcp8qtPaywsnE7-zs8qAu_j-zCVk2ZeCM/edit) | Bỏ (trùng tập 1 Prep, chủ kênh 03/12) |
 | 04 | Đừng để máy mài chạy khi không gắn mũi | Bỏ | [Doc](https://docs.google.com/document/d/1NcGU4Bz4JOKcp8qtPaywsnE7-zs8qAu_j-zCVk2ZeCM/edit) | chủ kênh bỏ 03/12 |
 | 05 | Tháo gel đúng cách | Tạm dừng | [Doc](https://docs.google.com/document/d/1NcGU4Bz4JOKcp8qtPaywsnE7-zs8qAu_j-zCVk2ZeCM/edit) | chủ kênh tạm gác 08/12; tập 35 chuyển sang "How to fix downward curving nails" |
@@ -30,3 +30,4 @@
 | 08/12/2026 | viet-script | Tập 34: thêm hook, caption, danh sách cảnh quay vào Sheet; khôi phục script tập 35–41 bị dán đè (lấy lại từ Doc/Notion). Tập 35 đổi sang "How to fix downward curving nails" (script gửi trong chat, chờ duyệt); bài tháo gel tạm gác |
 | 08/12/2026 | viet-script | Chủ kênh duyệt script tập 35 "Fixing downward curving nails" → chép vào Sheet dòng tập 35 (script, hook, caption, cảnh quay). Bài tháo gel đẩy xuống thành 36 (Idea, tạm gác), bỏ dòng trùng "36. how to fix curving downward nail"; tập 37–41 giữ số |
 | 08/12/2026 | viet-script | Chủ kênh duyệt script "Why manicure after the gel makes sense" → chép vào Sheet thành tập 36 (bài needle bit bỏ); bài tháo gel chưa duyệt đẩy xuống tập 37 |
+| 15/12/2026 | dung-video | Tập 34 bản 1 (video thô "Ep 34 .mp4"): làm theo tập 33 (hook nháy, thẻ giới thiệu đổi font, phụ đề, handle + follow), 7 cụm chữ to gấp đôi, ảnh/clip ví dụ của chủ kênh, bản vẽ ngôi nhà (gel = nhà, nail plate = nền móng), punch-in lúc "Nails are the same". Gửi file trong chat |

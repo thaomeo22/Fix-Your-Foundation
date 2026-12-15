@@ -59,6 +59,12 @@ Nhãn bước bật ra từ nhỏ, phóng quá cỡ rồi dội về (lò xo t�
 ### Font (chủ kênh, 06/12/2026)
 **Mọi chữ trong video chỉ dùng Montserrat và Open Sans.** Ngoại lệ duy nhất: lúc chữ đang đổi font ở thẻ giới thiệu tập. Tiêu đề, hook, nhãn, chữ trên ảnh và sơ đồ dùng Montserrat. Phụ đề và handle dùng Open Sans.
 
+### Chữ to gấp đôi cho câu quan trọng (chủ kênh, 15/12/2026)
+Câu chủ kênh muốn nhấn (highlight) → phụ đề **to gấp đôi** (Open Sans 800, 100px, cùng màu vàng kem), bật lên nhẹ, ngắt 2–3 dòng chủ động bằng `/` trong `lines.txt` (cú pháp `!!…!!`, xem `projects/34-over-filing`). Không quá 1 cụm to / 5–6 giây.
+
+### Bản vẽ minh hoạ ví von
+Câu ví von (vd "think of it like building a house") → bản vẽ phẳng trên thẻ sáng chiếm nửa trên khung, các phần hiện dần theo đúng lời nói (nhà = gel, nền = nail plate, nền nứt + nhà nghiêng ở "weak foundation"). Chủ kênh cho phép thẻ che mặt lúc đó; tắt thẻ trước câu có biểu cảm đẹp chủ kênh chỉ định.
+
 ### Ảnh ví dụ mở đầu
 Ảnh ví dụ đi cùng hook (như "thick ≠ strong" ở tập 33) **hiện ngay từ khung đầu**, không hiện dần.
 
