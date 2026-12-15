@@ -69,7 +69,10 @@ Câu chủ kênh muốn nhấn (highlight) → phụ đề **to gấp đôi** (O
 Câu ví von (vd "think of it like building a house") → bản vẽ phẳng trên thẻ sáng chiếm nửa trên khung, các phần hiện dần theo đúng lời nói (nhà = gel, nền = nail plate, nền nứt + nhà nghiêng ở "weak foundation"). Chủ kênh cho phép thẻ che mặt lúc đó; tắt thẻ trước câu có biểu cảm đẹp chủ kênh chỉ định.
 
 ### Nháy trắng (bóng người trắng)
-Chủ kênh tự làm ở tập 34 (giây 4,1–5,3), từ tập 35 Claude làm (chủ kênh xin ở 2s đầu video): tách dáng người bằng `pipeline/matte.py` (MODNet), bóng trắng kem `#fffcf6` thay người, **xen kẽ 3 khung thật / 3 khung trắng**. Hook text vẫn nằm trên cùng. Âm: riser dâng lên trong lúc nháy + glitch lúc bắt đầu.
+Chủ kênh tự làm ở tập 34 (giây 4,1–5,3), từ tập 35 Claude làm (chủ kênh xin ở 2s đầu video): tách dáng người bằng `pipeline/matte.py` (MODNet), bóng trắng kem `#fffcf6` thay người, **xen kẽ 3 khung thật / 3 khung trắng**, **chỉ 1 giây đầu** (2s dài quá — chủ kênh 15/12). Hook text vẫn nằm trên cùng. Âm: riser dâng lên trong lúc nháy + glitch lúc bắt đầu.
+
+### Zoom giả vào chi tiết (chủ kênh, 15/12)
+Khi chủ kênh giơ tay/ngón tay minh hoạ mà hình thật không đúng ý (vd tập 35 giây 42: ngón tay không thật sự cong xuống): zoom nhanh ~0,2s vào ngón tay (dựng từng khung bằng PIL, điểm zoom cố định ở ngón — không dùng biểu thức crop của ffmpeg, bị lệch), rồi cắt sang **ảnh chủ kênh gửi** phủ kín khung, tiếp tục đẩy zoom nhẹ, vẽ mũi tên đỏ + nhãn. Âm: quick sweep lúc zoom, tiếng hợp nghĩa (creaking = cong) lúc ảnh hiện, fuwa lúc vẽ mũi tên.
 
 ### Ảnh ví dụ mở đầu
 Ảnh ví dụ đi cùng hook (như "thick ≠ strong" ở tập 33) **hiện ngay từ khung đầu**, không hiện dần.
@@ -78,7 +81,7 @@ Chủ kênh tự làm ở tập 34 (giây 4,1–5,3), từ tập 35 Claude làm 
 - Bên trái: **nailart.bytheresa** (Open Sans 600, trắng có bóng, nhỏ). Bên phải: nút tròn trắng **"+ follow for more"** (Montserrat 700). Hai cái **đặt ngang nhau** ở **y ≈ 290** (khoảng 15% chiều cao khung), **cách mép trái/phải 120px**. Lý do: Instagram/Facebook che mép trên (giờ, pin, nút quay lại, dấu +) và cắt bớt hai mép bên (chủ kênh gửi ảnh chụp màn hình, 08/12).
 - **Vùng an toàn:** không đặt chữ/nhãn quan trọng ở 15% trên cùng hay sát hai mép bên của khung.
 - **Không hiện từ đầu**: chỉ hiện sau phần giới thiệu tập, khoảng 1/3–1/2 video, và giữ tới hết video.
-- Font kênh: **Montserrat** và **Open Sans**. Nhãn bước (1 · 2 · 3) dùng Montserrat 700, cỡ 50px, đặt ngay dưới hàng handle (y ~375).
+- Font kênh: **Montserrat** và **Open Sans**. Nhãn bước (1 · 2 · 3) đặt ngay dưới hàng handle (y ~375). **Từ tập 35: chữ to gấp đôi** — Montserrat 800 100px, vòng số 130px; tên dài thì xuống 2 dòng (chủ kênh, 15/12).
 
 ## Kiểu `montage` — cảnh thao tác không lời
 - **Theo đúng thứ tự tên file** (1, 2, 3 …), mỗi clip **1 đoạn 2–3 giây** (clip cuối/thành phẩm được 3s). *(Chủ kênh yêu cầu, 07/11/2026.)*
@@ -95,7 +98,7 @@ Thư mục Drive **"sound fx"** (`1u6WaekfjwzAa_OOq7iJdo_uQKpxpvdfL`, đã chia 
 - **Mức âm lượng chuẩn (chủ kênh duyệt, tập 34 bản 4, 15/12)** — giọng −14 LUFS, mức FX tính theo dB so với file gốc:
   `quick sweep` −6 · `fuwa` −6 · `creaking` 0 · `pojo` −4 · `Deep` −9 · `pop` −6 · `35mm film` −8 · `layer riser` −14 · `glitch` −12 · `follow ding` −12 · `brokenglass` −15 · `glitter` −15.
   Chủ kênh chê tiếng nhỏ quá ở bản 3 (whoosh/sweep −12, Deep −15) → **không được để FX nhỏ hơn mức này**. FX mới chưa có trong danh sách: lấy mức của tiếng cùng loại. Chặn đỉnh bằng alimiter.
-- **Tập 35 trở đi: quick sweep, fuwa, creaking, pojo, Deep to gấp đôi nữa** (chủ kênh, 15/12): quick sweep 0 · fuwa 0 · creaking +6 · pojo +2 · Deep −3 dB.
+- **Mức FX hiện hành (tập 35 bản 2, chủ kênh 15/12: "vẫn bé, tăng gấp đôi")** = mọi FX +6 dB so với tập 34 bản 4: quick sweep +6 · fuwa +6 · creaking +12 · pojo +8 · Deep +3 · pop 0 · 35mm film −2 · layer riser −8 · glitch −6 · follow ding −6 · glitter −9 dB. Nhãn bước: fuwa + pop cùng lúc để gây chú ý.
 - **Nhạc nền**: thư mục Drive "backgroundmusic" → `work/_music/bg.mp3` (bài ~99 BPM, đoạn sôi động từ giây 38,5). **Không được nhỏ quá**: tập 35 đặt −11 dB (≈ −22 LUFS, thấp hơn giọng −14 LUFS khoảng 8 dB), không ducking. Cho nhạc vào **đúng một phách mạnh** của bài, ở chỗ chuyển cảnh hợp nhịp (tập 35: hết nháy trắng 2,1s), nhỏ dần 1,8s cuối. Chờ chủ kênh duyệt mức này.
 - Trộn bằng `pipeline/mix_audio.py` + `projects/<slug>/sfx.txt` (dòng `music:bg` cho nhạc).
 

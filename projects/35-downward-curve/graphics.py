@@ -84,14 +84,25 @@ BRAND = el(15.8, END, 0, 290, '<div class="brand"><div class="h">nailart.bythere
 
 # Nhãn bước nảy lên (edit-style.md), ngay dưới hàng handle
 def step(t0, t1, n, name):
-    return el(t0, t1, 0, 375, f'<div class="step"><span>{n}</span>{name}</div>', w=1080, anim="bounce")
+    # chữ to gấp đôi tập 33/34 (chủ kênh, 15/12): 100px, vòng số 130px
+    return el(t0, t1, 0, 375, f'<div class="step"><span>{n}</span><div>{name}</div></div>', w=1080, anim="bounce")
 
 
 S1, S2, S3, S4, S5 = t("first") - 0.05, t("second") - 0.05, t("third") - 0.05, t("fourth") - 0.05, t("so", 39) - 0.05
-STEPS = [step(S1, S2 - 0.05, 1, "Pick the right form"), step(S2, S3 - 0.05, 2, "Gel in the form"),
+STEPS = [step(S1, S2 - 0.05, 1, "Pick the<br>right form"), step(S2, S3 - 0.05, 2, "Gel in the form"),
          step(S3, S4 - 0.05, 3, "File both sides"), step(S4, S5, 4, "File underneath")]
 
-E = [HOOK, INTRO, BRAND] + STEPS
+# Giây 42: chủ kênh giơ ngón tay -> zoom giả vào ngón (base.mov), cắt sang ảnh móng cong xuống chủ kênh gửi (15/12)
+# vì ngón tay trong video không thật sự cong. Ảnh 1500x2000 phủ kín khung, móng ở giữa; vẽ mũi tên cong đỏ theo mặt móng.
+C0, C1 = 42.40, t("you", 43) - 0.04
+CURVE = el(C0, C1, 0, 0,
+           '<div class="zoomph"><img src="src/curve.jpg">'
+           '<svg class="draw" width="1080" height="1920" viewBox="0 0 1080 1920">'
+           '<path d="M363 895 C 450 866, 600 870, 705 935" pathLength="1"/>'
+           '<path d="M705 935 L666 935 M705 935 L686 900" pathLength="1" style="--d:.3"/></svg>'
+           '<div class="ztag">downward curve</div></div>', w=1080, anim="zoomph")
+
+E = [HOOK, INTRO, BRAND] + STEPS + [CURVE]
 
 
 # ------------------------------------------------------------------ html
@@ -137,10 +148,16 @@ html,body{margin:0;width:1080px;height:1920px;background:transparent;overflow:hi
 .vcard{border:14px solid #fff;border-bottom-width:0;border-radius:16px 16px 0 0;box-shadow:0 18px 44px rgba(0,0,0,.38)}
 .vlbl{background:#fff;border-radius:0 0 16px 16px;font-weight:800;font-size:52px;color:#ff3b30;text-align:center;
   letter-spacing:-.03em;padding:6px 0 10px;box-shadow:0 18px 44px rgba(0,0,0,.38)}
-.step{display:flex;justify-content:center;align-items:center;gap:16px;font-family:MS;font-weight:700;font-size:50px;color:#fff;
-  text-shadow:0 2px 6px rgba(0,0,0,.55)}
-.step span{display:inline-flex;width:72px;height:72px;border-radius:50%;background:#f6f0a4;color:#222;
+.step{display:flex;justify-content:center;align-items:center;gap:26px;font-family:MS;font-weight:800;font-size:100px;line-height:.98;
+  letter-spacing:-.035em;color:#fff;text-shadow:0 3px 10px rgba(0,0,0,.55);padding:0 40px}
+.step span{display:inline-flex;flex:none;width:130px;height:130px;border-radius:50%;background:#f6f0a4;color:#222;
   justify-content:center;align-items:center;font-weight:800;text-shadow:none}
+.zoomph{position:relative;width:1080px;height:1920px;overflow:hidden;background:#000}
+.zoomph img{position:absolute;left:-122px;top:0;width:1440px;height:1920px}
+.zoomph svg{position:absolute;left:0;top:0}
+.draw path{fill:none;stroke:#ff3b30;stroke-width:10;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:var(--o,1)}
+.ztag{position:absolute;left:0;width:1080px;top:700px;text-align:center;font-family:MS;font-weight:800;font-size:72px;color:#fff;
+  letter-spacing:-.03em;text-shadow:0 3px 10px rgba(0,0,0,.6);opacity:var(--p,0)}
 .brand{display:flex;justify-content:space-between;align-items:center;width:1080px;padding:0 120px;box-sizing:border-box}
 .brand .h{font-family:OS;font-weight:600;font-size:32px;color:#fff;text-shadow:0 2px 6px rgba(0,0,0,.5)}
 .brand .f{display:flex;align-items:center;gap:10px;font-family:MS;font-weight:700;font-size:26px;color:#222;background:rgba(255,255,255,.92);
@@ -178,9 +195,14 @@ window.setT=function(t){
     const a=cl((t-t0)/0.3),b=cl((t1-t)/0.18),o=Math.min(ease(a),b);
     e.style.opacity=o;
     if(k=='bounce'){const x=t-t0,sp=1-Math.exp(-6*x)*Math.cos(15*x),sn=1-Math.exp(-6*(x-.08))*Math.cos(15*(x-.08));
-      e.style.opacity=Math.min(cl(x/0.08),b);e.style.transformOrigin='540px 36px';
+      e.style.opacity=Math.min(cl(x/0.08),b);e.style.transformOrigin='540px 65px';
       e.style.transform=`translateY(${(1-sp)*70}px) scale(${0.35+0.65*sp})`;
       const n=e.querySelector('.step span');if(n)n.style.transform=`scale(${x<.08?0:0.3+0.7*sn})`;}
+    else if(k=='zoomph'){const x=t-t0,z=ease(cl(x/0.8));e.style.opacity=Math.min(1,cl((t1-t)/0.08));
+      const ph=e.firstChild;ph.style.transformOrigin='540px 930px';ph.style.transform=`scale(${1.12+0.10*z})`;
+      for(const p of e.querySelectorAll('svg [pathLength]')){const d=parseFloat(p.style.getPropertyValue('--d'))||0;
+        p.style.setProperty('--o',1-ease(cl((x-0.3-d)/0.3)))}
+      e.querySelector('.ztag').style.setProperty('--p',ease(cl((x-0.35)/0.2)));continue}
     else if(k=='still'){e.style.opacity=Math.min(cl((t-t0)/0.2),cl((t1-t)/0.18));e.style.transform='none'}
     else if(k=='fade')e.style.transform=`translateY(${(1-ease(a))*12}px)`;
     else e.style.transform=`translateY(${(1-ease(a))*40}px) rotate(var(--r)) scale(${0.86+0.14*back(a)})`
