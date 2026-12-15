@@ -1,6 +1,6 @@
 # 1 dòng = 1 đoạn ASR (số chữ phải khớp). | ngắt cụm · **chữ** trắng đậm · !!cụm!! chữ to gấp đôi (chủ kênh, 15/12)
 # / xuống dòng trong cụm to (không tính chữ) · _ ăn 1 chữ ASR nhưng không hiện · a~b hiện "a b" nhưng tính 1 chữ
-!!Stop over-filing _ / the natural nail,!! | because it won't make | the gel stick better.
+Stop over-filing _ | the natural nail, | because it won't make | the gel stick better.
 Hi, I'm Theresa. | Welcome back to | Fix Your Foundation, | episode 34: | the right way | to file the natural nails.
 When you prep, | filing the natural nail plate | has one job: | create | !!tiny / scratches!! | so the gel | has something to grip. | Nothing more.
 A lot of you think that | the rougher the nail, | the better the grip.

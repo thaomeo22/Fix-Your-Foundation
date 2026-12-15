@@ -31,3 +31,4 @@
 | 08/12/2026 | viet-script | Chủ kênh duyệt script tập 35 "Fixing downward curving nails" → chép vào Sheet dòng tập 35 (script, hook, caption, cảnh quay). Bài tháo gel đẩy xuống thành 36 (Idea, tạm gác), bỏ dòng trùng "36. how to fix curving downward nail"; tập 37–41 giữ số |
 | 08/12/2026 | viet-script | Chủ kênh duyệt script "Why manicure after the gel makes sense" → chép vào Sheet thành tập 36 (bài needle bit bỏ); bài tháo gel chưa duyệt đẩy xuống tập 37 |
 | 15/12/2026 | dung-video | Tập 34 bản 1 (video thô "Ep 34 .mp4"): làm theo tập 33 (hook nháy, thẻ giới thiệu đổi font, phụ đề, handle + follow), 7 cụm chữ to gấp đôi, ảnh/clip ví dụ của chủ kênh, bản vẽ ngôi nhà (gel = nhà, nail plate = nền móng), punch-in lúc "Nails are the same". Gửi file trong chat |
+| 15/12/2026 | dung-video | Tập 34 bản 2: hook text to gấp rưỡi, câu đầu về phụ đề thường, ảnh/clip ví dụ dời sang trái để không che mặt. Gửi file trong chat |

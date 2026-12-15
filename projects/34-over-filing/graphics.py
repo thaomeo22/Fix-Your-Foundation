@@ -57,8 +57,8 @@ def el(t0, t1, x, y, inner, w=None, rot=0, cls="", anim="pop"):
 
 
 # Hook: hiện từ khung đầu, nháy như tập 33, giữ hết câu mở đầu (tới lúc hiệu ứng bóng trắng 4,13s).
-# Đặt y 300, cách mép 110px: ngoài vùng icon của app (edit-style.md, vùng an toàn).
-HOOK = el(0.0, 4.10, 110, 300, '<div class="hook"><div>Stop over-filing</div><div>the natural nail</div></div>',
+# Chữ hook 120px = to gấp rưỡi tập 33 (chủ kênh, 15/12). Đặt y 300, cách mép 90px: ngoài vùng icon của app (edit-style.md, vùng an toàn).
+HOOK = el(0.0, 4.10, 90, 300, '<div class="hook"><div>Stop over-filing</div><div>the natural nail</div></div>',
           anim="hook")
 
 # Thẻ giới thiệu: đổi font trong cảnh cận "Welcome back to Fix Your Foundation" (5,267–6,367),
@@ -89,11 +89,11 @@ def photo(t0, t1, src, w, x, y, rot, label, cls=""):
                             f'<div class="lbl {cls}">{label}</div></div>', w=w + 28, rot=rot)
 
 
-# Ảnh chủ kênh gửi (15/12)
-THIN = photo(t("youre") - 0.1, t("now") - 0.05, "img/thin-nails.png", 420, 316, 450, -2, "thin nail plate", "red")
-THICK = photo(t("ill") - 0.1, t("when", 28) - 0.05, "img/thick-gel.png", 470, 291, 470, 2, "thicker gel?")
-# Clip móng uốn cong: khung trắng có lỗ, video chèn bằng ffmpeg vào lỗ (x 286+14, y 400+14, 480x672)
-BV = dict(x=286, y=400, w=480, h=672)
+# Ảnh chủ kênh gửi (15/12) — dời sang trái để không che mặt chủ kênh (mặt ở x ~650–900)
+THIN = photo(t("youre") - 0.1, t("now") - 0.05, "img/thin-nails.png", 420, 80, 450, -2, "thin nail plate", "red")
+THICK = photo(t("ill") - 0.1, t("when", 28) - 0.05, "img/thick-gel.png", 470, 80, 470, 2, "thicker gel?")
+# Clip móng uốn cong: khung trắng có lỗ, video chèn bằng ffmpeg vào lỗ (x 80+14, y 400+14, 480x672)
+BV = dict(x=80, y=400, w=480, h=672)
 BEND = el(t("bends") - 0.1, t("think", 33) - 0.1, BV["x"], BV["y"],
           f'<div class="vcard" style="width:{BV["w"]}px;height:{BV["h"]}px"></div>'
           '<div class="vlbl">it bends</div>', w=BV["w"] + 28, anim="still")
@@ -171,7 +171,7 @@ html,body{margin:0;width:1080px;height:1920px;background:transparent;overflow:hi
 .intro .ep{font-family:MS;font-weight:700;font-size:54px;line-height:1.2}
 .intro .tl{font-family:MS;font-weight:700;font-style:italic;font-size:60px;line-height:1.25;color:#f6f0a4}
 .el{position:absolute;opacity:0;transform-origin:50% 50%}
-.hook{font-weight:800;font-size:80px;line-height:.98;color:#fff;letter-spacing:-.04em;
+.hook{font-weight:800;font-size:120px;line-height:.98;color:#fff;letter-spacing:-.04em;
   text-shadow:0 3px 10px rgba(0,0,0,.45),0 0 30px rgba(0,0,0,.25)}
 .card{background:#fff;padding:14px 14px 10px;border-radius:16px;box-shadow:0 18px 44px rgba(0,0,0,.38)}
 .pic{position:relative;line-height:0}.pic img{border-radius:8px;display:block}
