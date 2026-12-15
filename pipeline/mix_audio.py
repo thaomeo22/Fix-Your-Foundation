@@ -1,18 +1,23 @@
 """Trộn giọng + sound FX + nhạc nền theo projects/<slug>/sfx.txt.
 usage: python3 pipeline/mix_audio.py <projects/slug> <video vào (lấy hình)> <base.mov (lấy giọng)> <video ra> <độ dài>
 Dòng sfx.txt:  giây | file (trong work/_sfx, hoặc music:<file trong work/_music>) | dB | ghi chú | tuỳ chọn
-Tuỳ chọn (cách nhau dấu cách): cut=<giây giữ lại>  start=<giây bắt đầu trong file>  fadein=<giây>  fadeout=<giây cuối video>"""
+Tuỳ chọn (cách nhau dấu cách): cut=<giây giữ lại>  start=<giây bắt đầu trong file>  fadein=<giây>  fadeout=<giây cuối video>
+Dòng file = mute: tắt giọng từ <giây> trong dur=<giây> (vd che từ nhạy cảm, kèm dòng beep cùng lúc)."""
 import subprocess, sys, os
 P, VIN, BASE, OUT, DUR = sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4], float(sys.argv[5])
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 rows = [l.split('|') for l in open(os.path.join(P, 'sfx.txt')) if l.strip() and not l.startswith('#')]
+opts = lambda r: dict(o.split('=') for o in (r[4].split() if len(r) > 4 else []))
+mutes = [(float(r[0]), float(r[0]) + float(opts(r)['dur'])) for r in rows if r[1].strip() == 'mute']
+rows = [r for r in rows if r[1].strip() != 'mute']
 ins = ['-i', VIN, '-i', BASE]
 fc = ['[1:a]highpass=f=70,acompressor=threshold=-18dB:ratio=2.5:attack=5:release=80,'
-      'loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[v]']
+      'loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000'
+      + ''.join(f",volume=0:enable='between(t,{a},{b})'" for a, b in mutes) + '[v]']
 labs = ['[v]']
 for i, r in enumerate(rows):
     t = float(r[0]); f = r[1].strip(); db = float(r[2])
-    opt = dict(o.split('=') for o in (r[4].split() if len(r) > 4 else []))
+    opt = opts(r)
     path = f'{ROOT}/work/_music/{f[6:]}.mp3' if f.startswith('music:') else f'{ROOT}/work/_sfx/{f}.mp3'
     ins += ['-i', path]
     ch = f'[{i+2}:a]aresample=48000,aformat=channel_layouts=stereo'

@@ -74,6 +74,15 @@ Chủ kênh tự làm ở tập 34 (giây 4,1–5,3), từ tập 35 Claude làm 
 ### Zoom giả vào chi tiết (chủ kênh, 15/12)
 Khi chủ kênh giơ tay/ngón tay minh hoạ mà hình thật không đúng ý (vd tập 35 giây 42: ngón tay không thật sự cong xuống): **giữ nguyên khung hình có chủ kênh**, không cắt sang ảnh. Đặt **kính lúp nhỏ** (vòng tròn viền trắng) ngay trên móng để che móng thật, bên trong là ảnh móng chủ kênh gửi; từ đó bung ra **vòng tròn lớn** đặt cạnh mặt (không che mặt), nối bằng 2 đường nét đứt, bên trong là ảnh móng phóng to + mũi tên đỏ vẽ dần + nhãn. **Hướng móng trong ảnh phải cùng hướng ngón tay** (lật ngang ảnh nếu cần). Vòng tròn giữ tới ngay trước câu kết "Follow for more". Âm: pojo khi kính lúp hiện, quick sweep khi vòng lớn bung, creaking khi vẽ mũi tên.
 
+### Từ nhạy cảm (chủ kênh, 15/12 — tập 36)
+Từ dễ bị nền tảng đánh vi phạm (vd "bleeding"): caption viết lách bằng dấu chấm (**b.leeding**), tiếng thì **tắt giọng đúng chữ đó + beep 1 kHz** (`mute` + `beep` trong `sfx.txt`, dò biên chữ bằng năng lượng âm, không tin mốc ASR). Kiểm tra lại bằng ASR trên bản final: chữ đó không còn được nhận ra.
+
+### Zoom nhanh vào biểu cảm (chủ kênh, 15/12 — tập 36 "game changer")
+Câu chủ kênh khen biểu cảm: zoom vọt 1.12 → ~1.55 trong 0,15s, tâm ở mặt, đẩy chậm tiếp tới hết câu rồi cắt về cỡ thường; kèm chữ to + quick sweep, Deep, glitter. Dựng bằng `zoompan` (x/y tính theo từng khung) — **không dùng `scale(eval=frame)` + `crop`**: crop không cập nhật theo kích thước khung mới nên zoom lệch về góc trên trái.
+
+### Nháy trắng nhiều lần
+Chủ kênh có thể xin thêm nháy trắng giữa video (tập 36: 0–1s và 4–5s). Nhạc nền vào đúng lúc nháy lần 2 (cùng glitch), riser dâng suốt câu hook để chạm đỉnh ở đó.
+
 ### Ảnh ví dụ mở đầu
 Ảnh ví dụ đi cùng hook (như "thick ≠ strong" ở tập 33) **hiện ngay từ khung đầu**, không hiện dần.
 

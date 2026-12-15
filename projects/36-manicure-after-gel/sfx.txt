@@ -1,0 +1,27 @@
+# Sound FX + nhạc tập 36. giây | file | dB | ghi chú | tuỳ chọn (xem pipeline/mix_audio.py). Mức FX theo tập 35 bản 2.
+0.00  | glitch      | -6  | mở đầu thật lớn, nháy trắng 0–1s
+0.00  | layerriser  | -8  | dâng dần suốt câu hook, chạm đỉnh đúng 4,0s | start=0.15 cut=3.95
+4.00  | glitch      | -6  | nháy trắng lần 2 (4–5s)
+4.00  | music:bg    | -11 | nhạc nền vào đúng phách mạnh (giây 38,5 của bài) cùng nháy trắng lần 2, câu "But learning…" | start=38.5 fadein=0.05 fadeout=1.8
+7.44  | quicksweep  | 6   | zoom nhanh vào mặt "game changer"
+7.50  | deep        | 3   | chữ to "total game changer"
+8.00  | glitter     | -9  | biểu cảm "game changer"
+8.55  | film35mm    | -2  | chữ Fix Your Foundation đổi font | cut=3.3
+11.87 | pop         | 0   | chữ chốt lại + Episode 36
+15.01 | followding  | -6  | handle + nút follow hiện ra
+15.05 | fuwa        | 6   | nhãn bước 1
+15.09 | pop         | 0   | nhãn bước 1 bật lên
+16.68 | pojo        | 8   | "Yes."
+24.65 | quicksweep  | 6   | chữ to "No skin underneath"
+26.71 | fuwa        | 6   | nhãn bước 2
+26.75 | pop         | 0   | nhãn bước 2 bật lên
+43.03 | quicksweep  | 6   | chữ to "the same work twice"
+44.27 | fuwa        | 6   | nhãn bước 3
+44.31 | pop         | 0   | nhãn bước 3 bật lên
+47.93 | fuwa        | 6   | khung clip gel tràn bật ra
+50.33 | pop         | 0   | đổi sang ảnh gel trên da
+50.45 | fuwa        | 6   | vẽ vòng đỏ khoanh chỗ gel tràn
+53.40 | deep        | 3   | punch-in "painful… or even b.leeding"
+56.38 | mute        | 0   | tắt tiếng chữ "bleeding" (chủ kênh 15/12: tránh bị đánh vi phạm) | dur=0.44
+56.38 | beep        | -4  | tiếng beep che chữ "bleeding" | cut=0.44
+66.20 | glitter     | -9  | "never chip"
