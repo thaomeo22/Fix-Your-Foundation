@@ -89,8 +89,10 @@ Thư mục Drive **"sound fx"** (`1u6WaekfjwzAa_OOq7iJdo_uQKpxpvdfL`, đã chia 
 - Chữ "Fix Your Foundation" đổi font → **35mm film**, chữ chốt lại → **pop**.
 - **whoosh = fuwa** (fuwa-softwind): ảnh/thẻ/bản vẽ bật ra, vòng tròn highlight được vẽ.
 - Gợi ý thêm: handle + follow hiện → `follow like notification ding`; chữ to → `quick sweep`; vật nứt/vỡ → `brokenglass`; uốn cong → `creaking`; punch-in nhấn mạnh → `Deep`; câu chốt tích cực → `glitter`.
-- FX nhỏ hơn giọng nói (khoảng −6 tới −15 dB), giọng vẫn −14 LUFS, chặn đỉnh bằng alimiter.
-- Chủ kênh sẽ gửi nhạc nền hay dùng: để rất nhỏ dưới giọng, hạ thêm khi nói (ducking), nhỏ dần ở cuối.
+- **Mức âm lượng chuẩn (chủ kênh duyệt, tập 34 bản 4, 15/12)** — giọng −14 LUFS, mức FX tính theo dB so với file gốc:
+  `quick sweep` −6 · `fuwa` −6 · `creaking` 0 · `pojo` −4 · `Deep` −9 · `pop` −6 · `35mm film` −8 · `layer riser` −14 · `glitch` −12 · `follow ding` −12 · `brokenglass` −15 · `glitter` −15.
+  Chủ kênh chê tiếng nhỏ quá ở bản 3 (whoosh/sweep −12, Deep −15) → **không được để FX nhỏ hơn mức này**. FX mới chưa có trong danh sách: lấy mức của tiếng cùng loại. Chặn đỉnh bằng alimiter.
+- **Nhạc nền** (chủ kênh sẽ gửi, 15/12): **không được nhỏ quá** — phải nghe rõ dưới giọng, cùng độ "có mặt" như mức FX ở trên (không chìm như FX bản 3). Hạ nhẹ khi đang nói, nhỏ dần ở cuối. Lần đầu dùng nhạc: gửi bản để chủ kênh duyệt mức, rồi ghi số dB đã duyệt vào đây.
 
 ## Âm thanh (`audio: voice`)
 highpass 80Hz → khử ồn → compressor → loudnorm −14 LUFS. Mỗi điểm cắt có fade 12ms để không "tạch".
