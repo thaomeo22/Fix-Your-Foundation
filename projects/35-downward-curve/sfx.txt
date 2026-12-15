@@ -1,0 +1,19 @@
+# Sound FX + nhạc tập 35. giây | file | dB | ghi chú | tuỳ chọn (xem pipeline/mix_audio.py)
+# Mức chuẩn = tập 34 bản 4; quick sweep, fuwa, creaking, pojo, deep to gấp đôi nữa (+6 dB) theo chủ kênh (15/12).
+0.00  | layerriser  | -14 | mở đầu, dâng lên trong lúc nháy trắng, chạm đỉnh lúc cắt cảnh 2,1s | start=1.5 cut=2.2
+0.10  | glitch      | -12 | bắt đầu nháy bóng trắng
+2.10  | music:bg    | -11 | nhạc nền vào đúng phách mạnh (giây 38,5 của bài) lúc hết nháy trắng | start=38.5 fadein=0.05 fadeout=1.8
+4.58  | deep        | -3  | punch-in "5 times faster"
+7.62  | pojo        | 2   | "save it"
+11.13 | film35mm    | -8  | chữ Fix Your Foundation đổi font | cut=1.64
+12.77 | pop         | -6  | chữ chốt lại
+15.80 | followding  | -12 | handle + nút follow hiện ra
+16.07 | fuwa        | 0   | nhãn bước 1
+17.75 | quicksweep  | 0   | chữ to "A natural curve dual form"
+27.53 | fuwa        | 0   | nhãn bước 2
+30.52 | pop         | -6  | "pop it off"
+31.81 | fuwa        | 0   | nhãn bước 3
+34.97 | fuwa        | 0   | nhãn bước 4
+35.40 | quicksweep  | 0   | chữ to "file underneath"
+41.94 | creaking    | 6   | "downward curving nails"
+43.14 | glitter     | -15 | "you got this"

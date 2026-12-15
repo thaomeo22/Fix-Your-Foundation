@@ -68,6 +68,9 @@ Câu chủ kênh muốn nhấn (highlight) → phụ đề **to gấp đôi** (O
 ### Bản vẽ minh hoạ ví von
 Câu ví von (vd "think of it like building a house") → bản vẽ phẳng trên thẻ sáng chiếm nửa trên khung, các phần hiện dần theo đúng lời nói (nhà = gel, nền = nail plate, nền nứt + nhà nghiêng ở "weak foundation"). Chủ kênh cho phép thẻ che mặt lúc đó; tắt thẻ trước câu có biểu cảm đẹp chủ kênh chỉ định.
 
+### Nháy trắng (bóng người trắng)
+Chủ kênh tự làm ở tập 34 (giây 4,1–5,3), từ tập 35 Claude làm (chủ kênh xin ở 2s đầu video): tách dáng người bằng `pipeline/matte.py` (MODNet), bóng trắng kem `#fffcf6` thay người, **xen kẽ 3 khung thật / 3 khung trắng**. Hook text vẫn nằm trên cùng. Âm: riser dâng lên trong lúc nháy + glitch lúc bắt đầu.
+
 ### Ảnh ví dụ mở đầu
 Ảnh ví dụ đi cùng hook (như "thick ≠ strong" ở tập 33) **hiện ngay từ khung đầu**, không hiện dần.
 
@@ -92,7 +95,9 @@ Thư mục Drive **"sound fx"** (`1u6WaekfjwzAa_OOq7iJdo_uQKpxpvdfL`, đã chia 
 - **Mức âm lượng chuẩn (chủ kênh duyệt, tập 34 bản 4, 15/12)** — giọng −14 LUFS, mức FX tính theo dB so với file gốc:
   `quick sweep` −6 · `fuwa` −6 · `creaking` 0 · `pojo` −4 · `Deep` −9 · `pop` −6 · `35mm film` −8 · `layer riser` −14 · `glitch` −12 · `follow ding` −12 · `brokenglass` −15 · `glitter` −15.
   Chủ kênh chê tiếng nhỏ quá ở bản 3 (whoosh/sweep −12, Deep −15) → **không được để FX nhỏ hơn mức này**. FX mới chưa có trong danh sách: lấy mức của tiếng cùng loại. Chặn đỉnh bằng alimiter.
-- **Nhạc nền** (chủ kênh sẽ gửi, 15/12): **không được nhỏ quá** — phải nghe rõ dưới giọng, cùng độ "có mặt" như mức FX ở trên (không chìm như FX bản 3). Hạ nhẹ khi đang nói, nhỏ dần ở cuối. Lần đầu dùng nhạc: gửi bản để chủ kênh duyệt mức, rồi ghi số dB đã duyệt vào đây.
+- **Tập 35 trở đi: quick sweep, fuwa, creaking, pojo, Deep to gấp đôi nữa** (chủ kênh, 15/12): quick sweep 0 · fuwa 0 · creaking +6 · pojo +2 · Deep −3 dB.
+- **Nhạc nền**: thư mục Drive "backgroundmusic" → `work/_music/bg.mp3` (bài ~99 BPM, đoạn sôi động từ giây 38,5). **Không được nhỏ quá**: tập 35 đặt −11 dB (≈ −22 LUFS, thấp hơn giọng −14 LUFS khoảng 8 dB), không ducking. Cho nhạc vào **đúng một phách mạnh** của bài, ở chỗ chuyển cảnh hợp nhịp (tập 35: hết nháy trắng 2,1s), nhỏ dần 1,8s cuối. Chờ chủ kênh duyệt mức này.
+- Trộn bằng `pipeline/mix_audio.py` + `projects/<slug>/sfx.txt` (dòng `music:bg` cho nhạc).
 
 ## Âm thanh (`audio: voice`)
 highpass 80Hz → khử ồn → compressor → loudnorm −14 LUFS. Mỗi điểm cắt có fade 12ms để không "tạch".

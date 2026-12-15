@@ -1,0 +1,33 @@
+"""Trộn giọng + sound FX + nhạc nền theo projects/<slug>/sfx.txt.
+usage: python3 pipeline/mix_audio.py <projects/slug> <video vào (lấy hình)> <base.mov (lấy giọng)> <video ra> <độ dài>
+Dòng sfx.txt:  giây | file (trong work/_sfx, hoặc music:<file trong work/_music>) | dB | ghi chú | tuỳ chọn
+Tuỳ chọn (cách nhau dấu cách): cut=<giây giữ lại>  start=<giây bắt đầu trong file>  fadein=<giây>  fadeout=<giây cuối video>"""
+import subprocess, sys, os
+P, VIN, BASE, OUT, DUR = sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4], float(sys.argv[5])
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+rows = [l.split('|') for l in open(os.path.join(P, 'sfx.txt')) if l.strip() and not l.startswith('#')]
+ins = ['-i', VIN, '-i', BASE]
+fc = ['[1:a]highpass=f=70,acompressor=threshold=-18dB:ratio=2.5:attack=5:release=80,'
+      'loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[v]']
+labs = ['[v]']
+for i, r in enumerate(rows):
+    t = float(r[0]); f = r[1].strip(); db = float(r[2])
+    opt = dict(o.split('=') for o in (r[4].split() if len(r) > 4 else []))
+    path = f'{ROOT}/work/_music/{f[6:]}.mp3' if f.startswith('music:') else f'{ROOT}/work/_sfx/{f}.mp3'
+    ins += ['-i', path]
+    ch = f'[{i+2}:a]aresample=48000,aformat=channel_layouts=stereo'
+    st = float(opt.get('start', 0))
+    if 'cut' in opt:
+        c = float(opt['cut']); ch += f',atrim={st}:{st+c},asetpts=PTS-STARTPTS,afade=t=out:st={max(0, c-0.25)}:d=0.25'
+    elif st:
+        ch += f',atrim=start={st},asetpts=PTS-STARTPTS'
+    if 'fadein' in opt:
+        ch += f',afade=t=in:st=0:d={opt["fadein"]}'
+    if 'fadeout' in opt:
+        fo = float(opt['fadeout']); ch += f',afade=t=out:st={max(0, DUR - t - fo)}:d={fo}'
+    ch += f',volume={db}dB,adelay={int(t*1000)}|{int(t*1000)}[s{i}]'
+    fc.append(ch); labs.append(f'[s{i}]')
+fc.append(''.join(labs) + f'amix=inputs={len(labs)}:normalize=0:duration=first,alimiter=limit=0.84:level=0[a]')
+subprocess.run(['ffmpeg', '-v', 'error', '-y'] + ins + ['-filter_complex', ';'.join(fc), '-map', '0:v', '-map', '[a]',
+                '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-t', str(DUR), OUT], check=True)
+print('ok ->', OUT)

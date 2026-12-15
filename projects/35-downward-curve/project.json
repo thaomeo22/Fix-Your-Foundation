@@ -1,0 +1,9 @@
+{
+  "n": "35",
+  "title": "Fixing downward curving nails",
+  "kieu": "noi",
+  "style": "theo tập 33/34 + nháy trắng 2s đầu, nhạc nền, sound FX",
+  "rough_cut": {"ep35.mp4": "1ed8ogwgKnNV1sS49ZbSPW_Mzbq6thLqj"},
+  "music": {"backgroundmussic .MP3": "1swJ9WrkrsudO6H9ioFaKbOnqoeWswcl9"},
+  "flash": "0–2,1s: tách dáng người bằng MODNet (.cache/models/modnet.onnx, Xenova/modnet trên Hugging Face, Apache-2.0), bóng trắng xen kẽ mỗi 3 khung"
+}
