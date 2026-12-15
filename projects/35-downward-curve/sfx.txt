@@ -19,7 +19,7 @@
 34.97 | fuwa        | 6   | nhãn bước 4
 35.01 | pop         | 0   | nhãn bước 4 bật lên
 35.40 | quicksweep  | 6   | chữ to "file underneath"
-42.20 | quicksweep  | 6   | zoom nhanh vào ngón tay
-42.40 | creaking    | 12  | ảnh móng cong xuống hiện ra
-42.68 | fuwa        | 6   | mũi tên đỏ "downward curve" vẽ ra
+42.42 | pojo        | 8   | kính lúp nhỏ bật ra che móng ở ngón tay
+42.55 | quicksweep  | 6   | vòng tròn lớn phóng to móng cong xuống
+42.84 | creaking    | 12  | mũi tên đỏ vẽ theo mặt móng cong
 43.14 | glitter     | -9  | "you got this"

@@ -92,17 +92,23 @@ S1, S2, S3, S4, S5 = t("first") - 0.05, t("second") - 0.05, t("third") - 0.05, t
 STEPS = [step(S1, S2 - 0.05, 1, "Pick the<br>right form"), step(S2, S3 - 0.05, 2, "Gel in the form"),
          step(S3, S4 - 0.05, 3, "File both sides"), step(S4, S5, 4, "File underneath")]
 
-# Giây 42: chủ kênh giơ ngón tay -> zoom giả vào ngón (base.mov), cắt sang ảnh móng cong xuống chủ kênh gửi (15/12)
-# vì ngón tay trong video không thật sự cong. Ảnh 1500x2000 phủ kín khung, móng ở giữa; vẽ mũi tên cong đỏ theo mặt móng.
-C0, C1 = 42.40, t("you", 43) - 0.04
-CURVE = el(C0, C1, 0, 0,
-           '<div class="zoomph"><img src="src/curve.jpg">'
-           '<svg class="draw" width="1080" height="1920" viewBox="0 0 1080 1920">'
-           '<path d="M363 895 C 450 866, 600 870, 705 935" pathLength="1"/>'
-           '<path d="M705 935 L666 935 M705 935 L686 900" pathLength="1" style="--d:.3"/></svg>'
-           '<div class="ztag">downward curve</div></div>', w=1080, anim="zoomph")
+# Giây 42 (chủ kênh 15/12, bản 3): giữ khung hình có chủ kênh. Kính lúp nhỏ che móng đỏ thật ở ngón trỏ
+# (toạ độ dò trên base.mov: móng ở ~(500,755) từ 42,5 tới 42,95s), rồi bật ra vòng tròn lớn bên phải mặt
+# đựng ảnh móng cong xuống chủ kênh gửi (lật ngang cho cùng hướng ngón tay) (curve.jpg 1500x2000, móng ở ~(680,975)), vẽ mũi tên đỏ theo mặt móng.
+M0, M1, MOFF = 42.42, t("follow", 43) - 0.1, 42.95  # vòng tròn giữ tới trước "Follow for more" (chủ kênh 15/12)
+SM, BG, R1, R2 = (500, 755), (830, 640), 62, 210
+MAG = el(M0, M1, 0, 0, f'''<div class="mag" data-off="{MOFF}">
+<svg class="lines" width="1080" height="1920"><path d="M520 813 L899 838 M480 697 L761 442"/></svg>
+<div class="lens big" style="left:{BG[0]-R2}px;top:{BG[1]-R2}px;width:{2*R2}px;height:{2*R2}px">
+ <div class="flip"><img src="src/curve.jpg" style="left:-470px;top:-765px;width:1500px">
+ <svg class="draw" width="420" height="420"><path d="M40 172 C 130 145, 260 148, 380 205" pathLength="1"/>
+  <path d="M380 205 L345 208 M380 205 L361 176" pathLength="1" style="--d:.25"/></svg></div></div>
+<div class="lens small" style="left:{SM[0]-R1}px;top:{SM[1]-R1}px;width:{2*R1}px;height:{2*R1}px">
+ <div class="flip"><img src="src/curve.jpg" style="left:-144px;top:-232px;width:450px"></div></div>
+<div class="handle" style="left:{SM[0]+40}px;top:{SM[1]+40}px"></div>
+<div class="ztag" style="left:{BG[0]-260}px;top:{BG[1]+R2+18}px">downward<br>curve</div></div>''', w=1080, anim="mag")
 
-E = [HOOK, INTRO, BRAND] + STEPS + [CURVE]
+E = [HOOK, INTRO, BRAND] + STEPS + [MAG]
 
 
 # ------------------------------------------------------------------ html
@@ -152,12 +158,20 @@ html,body{margin:0;width:1080px;height:1920px;background:transparent;overflow:hi
   letter-spacing:-.035em;color:#fff;text-shadow:0 3px 10px rgba(0,0,0,.55);padding:0 40px}
 .step span{display:inline-flex;flex:none;width:130px;height:130px;border-radius:50%;background:#f6f0a4;color:#222;
   justify-content:center;align-items:center;font-weight:800;text-shadow:none}
-.zoomph{position:relative;width:1080px;height:1920px;overflow:hidden;background:#000}
-.zoomph img{position:absolute;left:-122px;top:0;width:1440px;height:1920px}
-.zoomph svg{position:absolute;left:0;top:0}
+.mag{position:relative;width:1080px;height:1920px}
+.mag .lens{position:absolute;border-radius:50%;overflow:hidden;border:9px solid #fff;box-sizing:border-box;
+  box-shadow:0 10px 30px rgba(0,0,0,.45),inset 0 0 0 2px rgba(0,0,0,.15);background:#ddd}
+.mag .lens.small{border-width:7px}
+.mag .lens img{position:absolute;max-width:none}
+.mag .flip{position:absolute;inset:0;transform:scaleX(-1)}  /* lật ngang: đầu móng cùng hướng ngón tay chủ kênh (chỉ sang trái) */
+.mag .lens svg{position:absolute;left:-9px;top:-9px}
+.mag .handle{position:absolute;width:26px;height:110px;border-radius:13px;background:linear-gradient(90deg,#3b2a22,#6b4a3a);
+  transform:rotate(-45deg);transform-origin:13px 0;box-shadow:0 6px 14px rgba(0,0,0,.4)}
+.mag .lines{position:absolute;left:0;top:0}
+.mag .lines path{stroke:#fff;stroke-width:5;fill:none;stroke-dasharray:14 10;filter:drop-shadow(0 2px 4px rgba(0,0,0,.5))}
 .draw path{fill:none;stroke:#ff3b30;stroke-width:10;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:var(--o,1)}
-.ztag{position:absolute;left:0;width:1080px;top:700px;text-align:center;font-family:MS;font-weight:800;font-size:72px;color:#fff;
-  letter-spacing:-.03em;text-shadow:0 3px 10px rgba(0,0,0,.6);opacity:var(--p,0)}
+.ztag{position:absolute;width:520px;text-align:center;font-family:MS;font-weight:800;font-size:62px;line-height:1;color:#fff;
+  letter-spacing:-.03em;text-shadow:0 3px 10px rgba(0,0,0,.6)}
 .brand{display:flex;justify-content:space-between;align-items:center;width:1080px;padding:0 120px;box-sizing:border-box}
 .brand .h{font-family:OS;font-weight:600;font-size:32px;color:#fff;text-shadow:0 2px 6px rgba(0,0,0,.5)}
 .brand .f{display:flex;align-items:center;gap:10px;font-family:MS;font-weight:700;font-size:26px;color:#222;background:rgba(255,255,255,.92);
@@ -198,11 +212,16 @@ window.setT=function(t){
       e.style.opacity=Math.min(cl(x/0.08),b);e.style.transformOrigin='540px 65px';
       e.style.transform=`translateY(${(1-sp)*70}px) scale(${0.35+0.65*sp})`;
       const n=e.querySelector('.step span');if(n)n.style.transform=`scale(${x<.08?0:0.3+0.7*sn})`;}
-    else if(k=='zoomph'){const x=t-t0,z=ease(cl(x/0.8));e.style.opacity=Math.min(1,cl((t1-t)/0.08));
-      const ph=e.firstChild;ph.style.transformOrigin='540px 930px';ph.style.transform=`scale(${1.12+0.10*z})`;
-      for(const p of e.querySelectorAll('svg [pathLength]')){const d=parseFloat(p.style.getPropertyValue('--d'))||0;
-        p.style.setProperty('--o',1-ease(cl((x-0.3-d)/0.3)))}
-      e.querySelector('.ztag').style.setProperty('--p',ease(cl((x-0.35)/0.2)));continue}
+    else if(k=='mag'){const x=t-t0,off=+e.firstChild.dataset.off;e.style.opacity=1;e.style.transform='none';
+      const out=1-ease(cl((t-(t1-0.2))/0.2)),so=ease(cl(x/0.1))*(1-ease(cl((t-off)/0.15)));
+      const sm=e.querySelector('.lens.small'),hd=e.querySelector('.handle'),bg=e.querySelector('.lens.big');
+      sm.style.opacity=so;hd.style.opacity=so;sm.style.transform=`scale(${0.3+0.7*back(cl(x/0.18))})`;
+      const g=ease(cl((x-0.13)/0.3)),dx=(1-g)*(500-830),dy=(1-g)*(755-640);
+      bg.style.opacity=Math.min(1,g*3)*out;bg.style.transform=`translate(${dx}px,${dy}px) scale(${0.28+0.72*g})`;
+      e.querySelector('.lines').style.opacity=g*so;
+      for(const p of bg.querySelectorAll('svg [pathLength]')){const d=parseFloat(p.style.getPropertyValue('--d'))||0;
+        p.style.setProperty('--o',1-ease(cl((x-0.42-d)/0.3)))}
+      e.querySelector('.ztag').style.opacity=ease(cl((x-0.5)/0.2))*out;continue}
     else if(k=='still'){e.style.opacity=Math.min(cl((t-t0)/0.2),cl((t1-t)/0.18));e.style.transform='none'}
     else if(k=='fade')e.style.transform=`translateY(${(1-ease(a))*12}px)`;
     else e.style.transform=`translateY(${(1-ease(a))*40}px) rotate(var(--r)) scale(${0.86+0.14*back(a)})`

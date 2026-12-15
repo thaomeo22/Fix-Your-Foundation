@@ -36,3 +36,4 @@
 | 15/12/2026 | dung-video | Tập 34 bản 4: quick sweep, fuwa, creaking, pojo, deep tăng gấp đôi (+6 dB), FX khác giữ nguyên; ghi mức âm lượng chuẩn vào edit-style. Gửi file trong chat |
 | 15/12/2026 | dung-video | Tập 34 chủ kênh chốt (bản 4). Tập 35 bản 1 (video thô "ep35.mp4"): nháy trắng 2s đầu (tự tách dáng người), hook to, thẻ giới thiệu, 4 nhãn bước, chữ to, nhạc nền vào ở phách mạnh lúc 2,1s, sound FX theo mức mới. Gửi file trong chat |
 | 15/12/2026 | dung-video | Tập 35 bản 2 (file thay "35.2.mp4"): nháy trắng còn 1s, mọi sound FX +6 dB, nhãn bước to gấp đôi + pop, zoom giả vào ngón tay giây 42 rồi cắt sang ảnh móng cong của chủ kênh + mũi tên "downward curve". Gửi file trong chat |
+| 15/12/2026 | dung-video | Tập 35 bản 3: giây 42 giữ khung hình chủ kênh, kính lúp nhỏ che móng + vòng tròn lớn phóng to ảnh móng cong (lật cùng hướng ngón tay), giữ tới trước "Follow for more". Gửi file trong chat |

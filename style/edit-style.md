@@ -72,7 +72,7 @@ Câu ví von (vd "think of it like building a house") → bản vẽ phẳng tr�
 Chủ kênh tự làm ở tập 34 (giây 4,1–5,3), từ tập 35 Claude làm (chủ kênh xin ở 2s đầu video): tách dáng người bằng `pipeline/matte.py` (MODNet), bóng trắng kem `#fffcf6` thay người, **xen kẽ 3 khung thật / 3 khung trắng**, **chỉ 1 giây đầu** (2s dài quá — chủ kênh 15/12). Hook text vẫn nằm trên cùng. Âm: riser dâng lên trong lúc nháy + glitch lúc bắt đầu.
 
 ### Zoom giả vào chi tiết (chủ kênh, 15/12)
-Khi chủ kênh giơ tay/ngón tay minh hoạ mà hình thật không đúng ý (vd tập 35 giây 42: ngón tay không thật sự cong xuống): zoom nhanh ~0,2s vào ngón tay (dựng từng khung bằng PIL, điểm zoom cố định ở ngón — không dùng biểu thức crop của ffmpeg, bị lệch), rồi cắt sang **ảnh chủ kênh gửi** phủ kín khung, tiếp tục đẩy zoom nhẹ, vẽ mũi tên đỏ + nhãn. Âm: quick sweep lúc zoom, tiếng hợp nghĩa (creaking = cong) lúc ảnh hiện, fuwa lúc vẽ mũi tên.
+Khi chủ kênh giơ tay/ngón tay minh hoạ mà hình thật không đúng ý (vd tập 35 giây 42: ngón tay không thật sự cong xuống): **giữ nguyên khung hình có chủ kênh**, không cắt sang ảnh. Đặt **kính lúp nhỏ** (vòng tròn viền trắng) ngay trên móng để che móng thật, bên trong là ảnh móng chủ kênh gửi; từ đó bung ra **vòng tròn lớn** đặt cạnh mặt (không che mặt), nối bằng 2 đường nét đứt, bên trong là ảnh móng phóng to + mũi tên đỏ vẽ dần + nhãn. **Hướng móng trong ảnh phải cùng hướng ngón tay** (lật ngang ảnh nếu cần). Vòng tròn giữ tới ngay trước câu kết "Follow for more". Âm: pojo khi kính lúp hiện, quick sweep khi vòng lớn bung, creaking khi vẽ mũi tên.
 
 ### Ảnh ví dụ mở đầu
 Ảnh ví dụ đi cùng hook (như "thick ≠ strong" ở tập 33) **hiện ngay từ khung đầu**, không hiện dần.
