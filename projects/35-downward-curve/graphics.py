@@ -59,8 +59,8 @@ def el(t0, t1, x, y, inner, w=None, rot=0, cls="", anim="pop"):
 
 # Hook: chữ to (120px, chủ kênh 15/12), hiện từ khung đầu, nháy như tập 33, giữ hết câu mở đầu.
 # Bản 4 (chủ kênh 16/12): hook nằm SAU người — render riêng (hook.html), ghép giữa video và lớp người cắt ra;
-# hạ xuống y 380 để dòng cuối đi qua sau đầu chủ kênh.
-HOOK = el(0.0, 3.15, 90, 380, '<div class="hook"><div>10 minutes on</div><div>ONE downward</div><div>curving nail?</div></div>',
+# giữ vị trí cũ y 280 (chủ kênh 16/12: thấy hiệu ứng nhưng chữ không bị che quá nhiều, dễ đọc).
+HOOK = el(0.0, 3.15, 90, 280, '<div class="hook"><div>10 minutes on</div><div>ONE downward</div><div>curving nail?</div></div>',
           anim="hook")
 
 # Thẻ giới thiệu: đổi font từ "Welcome" tới lúc cắt sang cảnh tay (12,767), chốt Montserrat, ~2 khung sau

@@ -85,7 +85,7 @@ Câu chủ kênh khen biểu cảm: zoom vọt 1.12 → ~1.55 trong 0,15s, tâm 
 Chủ kênh có thể xin thêm nháy trắng giữa video (tập 36: 0–1s và 4–5s; tập 35 bản 4: 0–1s, "Hi, I'm Theresa", giây 40). Nháy phải **bắt đầu đúng ở cảnh có chủ kênh**: nếu câu bắt đầu trên cảnh chèn (tay, móng) thì dời tới điểm cắt sang cảnh người, không nháy lên bàn tay. Nhạc nền vào đúng lúc nháy lần 2 (cùng glitch), riser dâng suốt câu hook để chạm đỉnh ở đó.
 
 ### Hook text nằm SAU người (chủ kênh 16/12 — tập 35 bản 4)
-Như CapCut (nhân đôi khung, khung trên xoá nền, chữ kẹp giữa): render hook riêng (`hook.html` từ `graphics.py`), cắt người màu thật bằng `pipeline/matte_person.py … cut`, ghép theo thứ tự **video → hook → người → nháy trắng → lớp chữ còn lại**. Đặt hook sao cho dòng cuối **đi qua sau đầu** chủ kênh (tập 35: y 380), nếu không sẽ không thấy hiệu ứng.
+Như CapCut (nhân đôi khung, khung trên xoá nền, chữ kẹp giữa): render hook riêng (`hook.html` từ `graphics.py`), cắt người màu thật bằng `pipeline/matte_person.py … cut`, ghép theo thứ tự **video → hook → người → nháy trắng → lớp chữ còn lại**. **Giữ hook ở vị trí thường (y ~280)**: chỉ đỉnh đầu/tóc che nhẹ dòng cuối — thấy hiệu ứng nhưng chữ vẫn dễ đọc (chủ kênh 16/12; hạ xuống y 380 thì bị che quá nhiều).
 
 ### Sticker SAVE (chủ kênh 16/12)
 Câu "save it / save this video" → sticker trắng bo tròn, icon bookmark + chữ "SAVE" (Montserrat 800 96px), nghiêng −7°, nảy ra trên đầu lệch phải; đúng chữ "it" bookmark tô đen như vừa bấm lưu. Âm: pop lúc hiện, pojo lúc bấm.
