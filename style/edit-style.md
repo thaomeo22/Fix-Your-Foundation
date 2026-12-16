@@ -120,6 +120,7 @@ Thư mục Drive **"sound fx"** (`1u6WaekfjwzAa_OOq7iJdo_uQKpxpvdfL`, đã chia 
 - **Mức FX hiện hành (tập 35 bản 2, chủ kênh 15/12: "vẫn bé, tăng gấp đôi")** = mọi FX +6 dB so với tập 34 bản 4: quick sweep +6 · fuwa +6 · creaking +12 · pojo +8 · Deep +3 · pop 0 · 35mm film −2 · layer riser −8 · glitch −6 · follow ding −6 · glitter −9 dB. Nhãn bước: fuwa + pop cùng lúc để gây chú ý.
 - **Nhạc nền**: thư mục Drive "backgroundmusic" → `work/_music/bg.mp3` (bài ~99 BPM, đoạn sôi động từ giây 38,5). **Không được nhỏ quá**: tập 35 đặt −11 dB (≈ −22 LUFS, thấp hơn giọng −14 LUFS khoảng 8 dB), không ducking. Cho nhạc vào **đúng một phách mạnh** của bài, ở chỗ chuyển cảnh hợp nhịp (tập 35: hết nháy trắng 2,1s), nhỏ dần 1,8s cuối. Chờ chủ kênh duyệt mức này.
 - Trộn bằng `pipeline/mix_audio.py` + `projects/<slug>/sfx.txt` (dòng `music:bg` cho nhạc).
+- **Khớp thời điểm (chủ kênh 16/12: "whoosh, fuwa hay bị hơi chậm")**: ghi trong `sfx.txt` đúng giây hình xuất hiện; `mix_audio.py` tự đẩy sớm theo bảng `LEAD` (độ trễ từ đầu file tới đỉnh tiếng: fuwa 0,18 · quick sweep 0,19 · pojo 0,10 · pop 0,06 · Deep 0,36 · follow ding 0,08 · glitter 0,04 · creaking 0,09s). Tiếng mới: đo độ trễ rồi thêm vào bảng, không tự cộng/trừ tay.
 
 ## Âm thanh (`audio: voice`)
 highpass 80Hz → khử ồn → compressor → loudnorm −14 LUFS. Mỗi điểm cắt có fade 12ms để không "tạch".

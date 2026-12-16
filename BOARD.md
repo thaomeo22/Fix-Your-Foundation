@@ -41,3 +41,4 @@
 | 16/12/2026 | dung-video | Tập 36 bản 2: nháy trắng chỉ ở người (thêm pipeline/matte_person.py, bỏ bàn/đồ vật khỏi bóng trắng). Chủ kênh duyệt phần còn lại. Gửi file trong chat |
 | 16/12/2026 | dung-video | Tập 35 bản 4: hook nằm sau người (kiểu CapCut), sticker SAVE ở "save it", nháy trắng chỉ ở người (0–1s, 10,47–11,47s, 40–41s), bỏ phụ đề đoạn "Welcome back… curving nails". Gửi file trong chat |
 | 16/12/2026 | dung-video | Tập 35 bản 5: hook về vị trí cũ y 280 (vẫn nằm sau người, chỉ đỉnh đầu che nhẹ, dễ đọc). Gửi file trong chat |
+| 16/12/2026 | dung-video | Tập 36 bản 3: hook nằm sau người (như tập 35 bản 5); mix_audio.py tự đẩy sớm whoosh/fuwa/sweep/deep theo độ trễ đo được để đỉnh tiếng khớp hình. Gửi file trong chat |

@@ -55,6 +55,7 @@ def el(t0, t1, x, y, inner, w=None, rot=0, cls="", anim="pop"):
     return f'<div class="el {cls}" data-t0="{t0:.3f}" data-t1="{t1:.3f}" data-a="{anim}" style="{st}">{inner}</div>'
 
 
+# Hook nằm SAU người (chủ kênh 16/12, như tập 35 bản 5): render riêng hook.html, ghép giữa video và lớp người cắt ra.
 # Hook: chữ to (120px), hiện từ khung đầu, nháy như tập 33, giữ hết câu mở đầu (tới 3,9s).
 HOOK = el(0.0, 3.85, 90, 280, '<div class="hook"><div>Manicure</div><div>AFTER the gel?</div><div class="y">Here&rsquo;s why.</div></div>',
           anim="hook")
@@ -107,7 +108,7 @@ FLOODP = el(F1, F2, FV["x"], FV["y"],
             '<ellipse cx="300" cy="120" rx="80" ry="105" transform="rotate(-20 300 120)" pathLength="1"/></svg></div>'
             '<div class="lbl red">gel on skin</div></div>', w=428, anim="photo")
 
-E = [HOOK, INTRO, BRAND] + STEPS + [FLOODV, FLOODP]
+E = [INTRO, BRAND] + STEPS + [FLOODV, FLOODP]
 
 
 # ------------------------------------------------------------------ html
@@ -243,6 +244,8 @@ window.setT=function(t){
 };
 """
 
+open(os.path.join(WORK, "hook.html"), "w", encoding="utf-8").write(
+    f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>{HOOK}<script>{JS}</script></body></html>')
 out = os.path.join(WORK, "overlay.html")
 open(out, "w", encoding="utf-8").write(f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head>'
                                        f'<body>{caps}{"".join(E)}<script>{JS}</script></body></html>')
