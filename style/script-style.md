@@ -32,6 +32,7 @@ Kịch bản viết **tiếng Anh** (kênh của Theresa, salon ở Toronto), gi
 
 ## Đầu ra (mỗi video một mục Heading 1 trong Doc "Script đợt DD/MM")
 1. **Hook** — câu nhịp 1 (≤ 15 chữ). **Hook text đẩy mạnh động từ / tính từ** (Stop, wasting, TWICE, total waste…), chữ nhấn viết HOA; đưa 2–3 phương án cho chủ kênh chọn (chủ kênh, 16/12/2026).
+   Hook dựa vào **"218 cách giật tít"** và **"40 ideas content"** (Sheet `1fgfywdUEzgwRG47w7DqQgCz3SsfofsCeHIJeOgT9xNc`, tab cùng tên; đọc bằng `get_values`). Mỗi phương án ghi rõ concept + số công thức tít đã dùng. Concept hợp kênh (chủ kênh tự chọn trong tab): So sánh · Chủ đề HOT · Con số · Mượn influencer · Dữ liệu · **Warning** · **Tài sản, thu nhập** · Hữu dụng · Kỳ quặc · **Ngược đời, nghịch lý** · Chứng nhận · Duy nhất · Vượt lên chính mình.
 2. **Script ghi âm** — 5 nhịp, **mỗi câu 1 dòng** (để chủ kênh đọc từng dòng; vấp thì đọc lại cả dòng).
 3. **Caption đăng** — 2–4 câu + 1 câu hỏi kéo bình luận + 4–6 hashtag (`caption.hashtag_mac_dinh`).
 4. **Bảng góc quay** — mỗi nhịp ghi góc máy theo `style/quay-style.md` + ảnh/màn hình cần chụp (cho `card`).
