@@ -1,0 +1,13 @@
+{
+  "n": "36",
+  "title": "Why manicure after the gel makes sense",
+  "kieu": "noi",
+  "style": "theo tập 33–35: hook to, nháy trắng 0–1s và 4–5s, nhạc nền, sound FX, nhãn bước 100px",
+  "rough_cut": {"ep36.mp4": "11heJgw1ClJu4c_gHu5snmN86zdOXtZWy"},
+  "music": {"backgroundmussic .MP3": "1swJ9WrkrsudO6H9ioFaKbOnqoeWswcl9"},
+  "flash": "0–1s và 4–5s (chủ kênh 15/12), chỉ người: pipeline/matte_person.py (bản 2, 16/12)",
+  "zoom": "game changer 7,48–8,4s: zoom nhanh 1.12 → 1.55 trong 0,15s (zoompan, tâm mặt)",
+  "censor": "bleeding 56,38–56,82s: tắt giọng + beep; caption b.leeding",
+  "assets": {"flood.mov": "chủ kênh gửi trong chat: gel tràn lên da (a tiny bit of gel floods onto it)",
+             "flood.png": "chủ kênh gửi trong chat: ảnh gel tràn lên da"}
+}
