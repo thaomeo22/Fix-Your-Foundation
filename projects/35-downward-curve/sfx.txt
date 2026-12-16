@@ -4,7 +4,9 @@
 0.10  | glitch      | -6  | bắt đầu nháy bóng trắng (1s)
 2.10  | music:bg    | -11 | nhạc nền vào đúng phách mạnh (giây 38,5 của bài) | start=38.5 fadein=0.05 fadeout=1.8
 4.58  | deep        | 3   | punch-in "5 times faster"
+7.30  | pop         | 0   | sticker SAVE bật ra (bản 4, 16/12)
 7.62  | pojo        | 8   | "save it"
+10.47 | glitch      | -6  | nháy trắng "Hi, I'm Theresa", đúng lúc cắt sang cảnh có chủ kênh (bản 4, 16/12)
 11.13 | film35mm    | -2  | chữ Fix Your Foundation đổi font | cut=1.64
 12.77 | pop         | 0   | chữ chốt lại
 15.80 | followding  | -6  | handle + nút follow hiện ra
@@ -19,6 +21,7 @@
 34.97 | fuwa        | 6   | nhãn bước 4
 35.01 | pop         | 0   | nhãn bước 4 bật lên
 35.40 | quicksweep  | 6   | chữ to "file underneath"
+40.00 | glitch      | -6  | nháy trắng giây 40 (bản 4, 16/12)
 42.42 | pojo        | 8   | kính lúp nhỏ bật ra che móng ở ngón tay
 42.55 | quicksweep  | 6   | vòng tròn lớn phóng to móng cong xuống
 42.84 | creaking    | 12  | mũi tên đỏ vẽ theo mặt móng cong

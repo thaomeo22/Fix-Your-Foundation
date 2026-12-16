@@ -27,6 +27,8 @@ for seg, line in zip(segs, lines):
             continue
         shown = [("<br>" if x == "/" else x.replace("~", " ")) for x in toks if x != "_"]
         a, b = ws[k]["s"], ws[k + n - 1]["e"]
+        if not shown:
+            k += n; continue
         phrases.append({"t0": a - 0.05, "e": b, "text": " ".join(shown).replace(" <br> ", "<br>"), "big": big})
         k += n
 for i, p in enumerate(phrases):
@@ -56,7 +58,9 @@ def el(t0, t1, x, y, inner, w=None, rot=0, cls="", anim="pop"):
 
 
 # Hook: chữ to (120px, chủ kênh 15/12), hiện từ khung đầu, nháy như tập 33, giữ hết câu mở đầu.
-HOOK = el(0.0, 3.15, 90, 280, '<div class="hook"><div>10 minutes on</div><div>ONE downward</div><div>curving nail?</div></div>',
+# Bản 4 (chủ kênh 16/12): hook nằm SAU người — render riêng (hook.html), ghép giữa video và lớp người cắt ra;
+# hạ xuống y 380 để dòng cuối đi qua sau đầu chủ kênh.
+HOOK = el(0.0, 3.15, 90, 380, '<div class="hook"><div>10 minutes on</div><div>ONE downward</div><div>curving nail?</div></div>',
           anim="hook")
 
 # Thẻ giới thiệu: đổi font từ "Welcome" tới lúc cắt sang cảnh tay (12,767), chốt Montserrat, ~2 khung sau
@@ -108,7 +112,13 @@ MAG = el(M0, M1, 0, 0, f'''<div class="mag" data-off="{MOFF}">
 <div class="handle" style="left:{SM[0]+40}px;top:{SM[1]+40}px"></div>
 <div class="ztag" style="left:{BG[0]-260}px;top:{BG[1]+R2+18}px">downward<br>curve</div></div>''', w=1080, anim="mag")
 
-E = [HOOK, INTRO, BRAND] + STEPS + [MAG]
+# Sticker SAVE (chủ kênh 16/12) ở "So save it… next time": bật ra trên đầu, lệch phải; đúng chữ "it" bookmark tô đen
+# như vừa bấm lưu.
+SV0, SV1, SVT = t("save") - 0.04, t("hi") - 0.12, t("it", 7.5)
+SAVE = el(SV0, SV1, 560, 400, f'''<div class="save" data-tap="{SVT:.3f}"><svg width="78" height="96" viewBox="0 0 24 30">
+<path class="bm" d="M3 2.5h18v25l-9-7-9 7z"/></svg><span>SAVE</span></div>''', rot=-7, anim="sticker")
+
+E = [INTRO, BRAND] + STEPS + [MAG, SAVE]
 
 
 # ------------------------------------------------------------------ html
@@ -145,6 +155,9 @@ html,body{margin:0;width:1080px;height:1920px;background:transparent;overflow:hi
 .intro .ep{font-family:MS;font-weight:700;font-size:54px;line-height:1.2}
 .intro .tl{font-family:MS;font-weight:700;font-style:italic;font-size:60px;line-height:1.25;color:#f6f0a4}
 .el{position:absolute;opacity:0;transform-origin:50% 50%}
+.save{display:inline-flex;align-items:center;gap:22px;background:#fff;border-radius:34px;padding:22px 38px 22px 30px;
+  box-shadow:0 14px 34px rgba(0,0,0,.35);font-family:MS;font-weight:800;font-size:96px;line-height:1;color:#222;letter-spacing:-.02em}
+.save .bm{fill:var(--fill,transparent);stroke:#222;stroke-width:2.6;stroke-linejoin:round}
 .hook{font-weight:800;font-size:120px;line-height:.95;white-space:nowrap;color:#fff;letter-spacing:-.04em;
   text-shadow:0 3px 10px rgba(0,0,0,.45),0 0 30px rgba(0,0,0,.25)}
 .card{background:#fff;padding:14px 14px 10px;border-radius:16px;box-shadow:0 18px 44px rgba(0,0,0,.38)}
@@ -222,6 +235,10 @@ window.setT=function(t){
       for(const p of bg.querySelectorAll('svg [pathLength]')){const d=parseFloat(p.style.getPropertyValue('--d'))||0;
         p.style.setProperty('--o',1-ease(cl((x-0.42-d)/0.3)))}
       e.querySelector('.ztag').style.opacity=ease(cl((x-0.5)/0.2))*out;continue}
+    else if(k=='sticker'){const x=t-t0,sp=1-Math.exp(-7*x)*Math.cos(16*x),tp=t-(+e.firstChild.dataset.tap);
+      const tap=tp>=0&&tp<0.25?1-0.12*Math.sin(Math.PI*tp/0.25):1;e.style.opacity=Math.min(cl(x/0.06),b);
+      e.style.transform=`rotate(${-7+4*Math.sin(x*5)*Math.exp(-x)}deg) scale(${(0.3+0.7*sp)*tap})`;
+      e.firstChild.style.setProperty('--fill',tp>=0?'#222':'transparent');continue}
     else if(k=='still'){e.style.opacity=Math.min(cl((t-t0)/0.2),cl((t1-t)/0.18));e.style.transform='none'}
     else if(k=='fade')e.style.transform=`translateY(${(1-ease(a))*12}px)`;
     else e.style.transform=`translateY(${(1-ease(a))*40}px) rotate(var(--r)) scale(${0.86+0.14*back(a)})`
@@ -241,6 +258,8 @@ window.setT=function(t){
 };
 """
 
+open(os.path.join(WORK, "hook.html"), "w", encoding="utf-8").write(
+    f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>{HOOK}<script>{JS}</script></body></html>')
 out = os.path.join(WORK, "overlay.html")
 open(out, "w", encoding="utf-8").write(f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head>'
                                        f'<body>{caps}{"".join(E)}<script>{JS}</script></body></html>')

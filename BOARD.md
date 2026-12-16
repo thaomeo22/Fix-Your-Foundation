@@ -39,3 +39,4 @@
 | 15/12/2026 | dung-video | Tập 35 bản 3: giây 42 giữ khung hình chủ kênh, kính lúp nhỏ che móng + vòng tròn lớn phóng to ảnh móng cong (lật cùng hướng ngón tay), giữ tới trước "Follow for more". Gửi file trong chat |
 | 15/12/2026 | dung-video | Tập 36 bản 1 (video thô "ep36.mp4"): nháy trắng 0–1s + 4–5s, hook to, zoom nhanh "game changer", thẻ giới thiệu, 3 nhãn bước, clip + ảnh gel tràn ở 48–53s, beep che "bleeding" (caption b.leeding), nhạc nền vào ở 4s. Gửi file trong chat |
 | 16/12/2026 | dung-video | Tập 36 bản 2: nháy trắng chỉ ở người (thêm pipeline/matte_person.py, bỏ bàn/đồ vật khỏi bóng trắng). Chủ kênh duyệt phần còn lại. Gửi file trong chat |
+| 16/12/2026 | dung-video | Tập 35 bản 4: hook nằm sau người (kiểu CapCut), sticker SAVE ở "save it", nháy trắng chỉ ở người (0–1s, 10,47–11,47s, 40–41s), bỏ phụ đề đoạn "Welcome back… curving nails". Gửi file trong chat |

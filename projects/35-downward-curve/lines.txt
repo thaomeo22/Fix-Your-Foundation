@@ -1,10 +1,11 @@
 # 1 dòng = 1 đoạn ASR (số chữ phải khớp). | ngắt cụm · **chữ** trắng đậm · !!cụm!! chữ to gấp đôi
+# Câu giới thiệu "Welcome back… curving nails" để trống: đã có thẻ chữ trên đầu (chủ kênh 16/12)
 # / xuống dòng trong cụm to (không tính chữ) · _ ăn 1 chữ ASR nhưng không hiện · a~b hiện "a b" nhưng tính 1 chữ
 You're spending | 10 minutes | on one downward | curving nail?
 What~if I told you, | you could do it | !!5 times / faster!! | after watching this video.
 So save it. | Trust me, | you'll need it again | next time.
-Hi, I'm Theresa. | Welcome back to | Fix Your Foundation, | episode 35:
-Fixing downward | curving nails.
+Hi, I'm Theresa. | _ _ _ _ _ _ _
+_ _ _ _
 Okay. | First, pick | the right form.
 !!A natural curve / dual form!! | follows the curve | of the nail.
 So the structure | comes out | way more **balanced.**
