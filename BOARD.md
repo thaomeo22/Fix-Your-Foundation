@@ -48,3 +48,4 @@
 | 29/12/2026 | viet-script | Tập 40 = tập tổng kết, kết thúc series Fix Your Foundation ("5 rules for your WHOLE career", video xoay vòng) — chèn dòng 42 trong Sheet (hook, Drafting, script kèm ghi chú quay/dựng + 5 nhãn, caption IG), chủ kênh đồng ý. Heat spikes / Keep gel off the skin / Clean tools đẩy xuống dòng 43–45, bỏ số tập, giữ bản nháp cho series mới |
 | 29/12/2026 | viet-script | Tập 40 bỏ kiểu xoay vòng (để lần sau, ghi vào edit-style.md): kết "Follow for the new series, coming soon." — sửa Sheet H42 |
 | 29/12/2026 | viet-script | Tập 40: hook text đổi thành "5 nail rules for your WHOLE career." (Sheet B42), chủ kênh đồng ý |
+| 29/12/2026 | nghien-cuu | Series 30 ngày: nghiên cứu Douyin/Bilibili/YouTube, chủ kênh chốt 4 kỹ năng tập hằng ngày và Day 1–14; thêm quy tắc luân phiên kiểu mở đầu vào edit-style. Script Day 1–14 gửi trong chat, chờ duyệt |

@@ -36,5 +36,16 @@ Xếp theo "x lần trung vị kênh":
 Áp dụng: chèn 1–2s cảnh lỗi sai có ❌ trước khi chủ kênh nói; thêm CTA comment từ khoá; cắt bản ngắn 7–15s từ tập dài. Video xoay vòng (câu cuối nối vào hook) để dành cho lần sau — xem `style/edit-style.md`.
 
 ## Series mới: 30 ngày học nail cho người mới
-Ý tưởng của chủ kênh (29/12/2026): có một bạn quen mới bắt đầu học nail → làm series 30 ngày cho người mới. Người xem khác Fix Your Foundation (người mới học, chưa làm nghề) → giọng dễ hiểu hơn, từng bước, ít thuật ngữ.
-Việc đầu tiên: **cùng chủ kênh nghiên cứu** — người mới học nail gặp khó gì, nên học theo thứ tự nào trong 30 ngày, định dạng nào hợp (dạng series "Day 1/30" giữ người xem follow), tên series, hook mẫu. Chưa có gì được quyết định. Lịch nội dung của series mới: 1 tab mới trong Content Calendar (hỏi trước khi tạo).
+Người xem: người mới học → giọng dễ hiểu, từng bước, ít thuật ngữ. Script tiếng Anh, gửi trong chat duyệt trước.
+
+**Chủ kênh đã chốt (29/12/2026):**
+- 4 kỹ năng xuyên suốt, **ngày nào cũng tập**: Dũa · Máy · Cắt da · Sơn. Mỗi tập = 1 điều mới + phần "Today's 4" (~5s, màn hình 4 ô).
+- Có tập về dụng cụ. Day 1–14 đã duyệt:
+  1 bộ đồ tối thiểu · 2 dũa · 3 cọ và gel · 4 máy và mũi · 5 nipper/kéo · 6 khử trùng · 7 bài tập 20 phút · 8 da sống/da chết · 9 đẩy da · 10 móng vuông · 11 flame bên trái · 12 flame bên phải · 13 lớp sơn đầu 90% · 14 so ảnh Day 7.
+- Mỗi tập mở đầu một kiểu khác nhau — bảng kiểu mở trong `style/edit-style.md`.
+
+**Chưa chốt:** Day 15–30 (đề xuất: tuần 3 móng tròn, cắt giữa, cắt khóe, sơn cong, sơn khóe, oval/squoval, kiểm tra; tuần 4 làm sạch mặt móng, almond, đèn, tháo gel, đọc lỗi, nâng cấp đồ, 2 bộ hoàn chỉnh, so ảnh) · tên series · RPM cho người mới · tập cắt da trên gì · danh sách đồ của chủ kênh.
+
+**Sheet:** tab "series for beginer" (sheetId 1003754856) đã có sẵn, đang trống. Hỏi trước khi chép.
+
+**Nghiên cứu:** trang `douyin.com/shipin/<id>` đọc được lời thoại (AI文稿) và lượt tim; Rednote và TikTok không đọc được từ cloud. Chủ kênh không đọc tiếng Trung → Claude tự đọc, dịch và tổng hợp, không nhờ chủ kênh tìm. Các series đánh số tụt mạnh sau tập đầu → mỗi tập phải đứng một mình, hook nói vấn đề trước, "Day X" chỉ là nhãn.

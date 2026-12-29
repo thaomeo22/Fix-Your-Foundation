@@ -25,6 +25,9 @@ Kịch bản viết **tiếng Anh** (kênh của Theresa, salon ở Toronto), gi
 - Video thuộc series **Fix Your Foundation**, số tập do chủ kênh điền (`Episode [#]`). Hashtag `#fixyourfoundation`.
 - Trước khi viết, đối chiếu các tập đã có trong Google Sheet lịch nội dung (đọc bằng `get_values`) để không trùng chủ đề.
 
+## Kiểu mở đầu (chủ kênh, 29/12/2026)
+Mỗi script ghi rõ **kiểu mở** và cảnh nào cắt lên đầu, theo bảng trong `style/edit-style.md` (mục "Mở đầu"). Hai tập liền nhau không cùng kiểu.
+
 ## Giọng văn
 - Xưng hô theo `chu_kenh.xung_ho`. Câu ngắn, nhịp nói, có thể dùng từ cảm thán ("thật sự", "quá").
 - Số viết bằng chữ số. Không số liệu nghiên cứu; số cá nhân của chủ kênh chưa chắc → **[xác nhận]**.

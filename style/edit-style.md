@@ -127,3 +127,26 @@ highpass 80Hz → khử ồn → compressor → loudnorm −14 LUFS. Mỗi đi�
 
 ## Video xoay vòng (ý tưởng để dành — chủ kênh 29/12/2026)
 Câu cuối bỏ lửng, nối thẳng vào câu hook ở đầu video (vd "…Because these are the" ↻ "five rules every nail tech has to remember…") để người xem xem sang vòng 2 mà không nhận ra. Chủ kênh thích nhưng **để cho lần sau** (tập 40 kết bình thường). Khi dùng: quay câu cuối + hook liền 1 take cùng góc máy rồi cắt đôi; không nháy trắng giây đầu, không fade/màn kết cuối, nhạc không fade; CTA đặt trước câu nối.
+
+## Mở đầu: cắt đoạn đắt nhất lên đầu, và luân phiên kiểu mở (chủ kênh, 29/12/2026)
+Lấy đoạn **kịch tính nhất / gây tò mò nhất / buồn cười nhất** trong video đặt lên đầu. **Không phải video nào cũng làm vậy**: các video phải mở đầu khác nhau để người xem không chán.
+
+| Mã | Kiểu mở | Cách dựng | Hợp với |
+|---|---|---|---|
+| `kich-tinh` | Cắt cảnh cao trào lên đầu | 1,5–2,5s, dừng hình **ngay trước** khi có kết quả, rồi quay về đầu | cắt da, máy trượt |
+| `to-mo` | Cắt cảnh chưa hiểu chuyện gì | 1,5–2,5s, giấu câu trả lời tới gần cuối | mẹo lạ, cảnh lạ |
+| `buon-cuoi` | Cắt cảnh hỏng / mặt chủ kênh phản ứng | 1–2s, cắt sớm, không giải thích | sơn tràn, tập vụng |
+| `loi-sai` | Cận lỗi sai có ❌ | 1–2s, chủ kênh nói đè luôn | dũa, sơn |
+| `do` | Câu đố / so 2 thứ | hiện 2 lựa chọn, trả lời sau 5–10s | dụng cụ, da sống/chết |
+| `canh-la` | Đạo cụ hoặc hành động lạ | 1 hành động lớn, tiếng thật to | dụng cụ |
+| `dong-ho` | Đồng hồ đang chạy | đồng hồ trong khung từ giây 0 | bài tập, làm cả bộ |
+| `ket-qua` | Khoe trước/sau rồi mới dạy | ảnh sau, ảnh trước, quay lại từ đầu | mốc tiến bộ |
+| `thoa-man` | Cận cảnh thoả mãn, chỉ tiếng thật | 2s không lời, không nhạc | máy, dũa |
+| `noi-thang` | Chủ kênh nói thẳng 1 câu gây sốc | như Fix Your Foundation | vệ sinh, quan điểm |
+
+Quy tắc:
+- 2 tập liền nhau không cùng kiểu. Ba kiểu cắt cảnh lên đầu (`kich-tinh`, `to-mo`, `buon-cuoi`) dùng khoảng 1/3 số tập và không đứng cạnh nhau.
+- Cảnh đưa lên đầu phải **có thật trong video** và được giải đáp ở phần sau; không dàn dựng tai nạn trên người thật (dùng tay giả, móng giả).
+- Khi gặp lại cảnh đó ở giữa video: đổi cỡ cảnh hoặc chạy tiếp từ chỗ đã dừng, không phát lại y nguyên.
+- Hook text vẫn phải khớp câu nói mở đầu, và hợp với cảnh đang chiếu.
+- Chọn cảnh: xem hết clip, ghi 3 ứng viên (giây, vì sao), hỏi chủ kênh nếu phân vân. Dựng: thêm dòng clip đó lên đầu `edl.txt`. Ghi kiểu đã dùng vào `project.json` → `"mo_dau"` và đối chiếu với tập trước.
