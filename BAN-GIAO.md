@@ -47,7 +47,9 @@ Người xem: người mới học → giọng dễ hiểu, từng bước, ít 
 - Hai người trong video: Theresa (dạy) và **Luna (người đang học)**. Luna làm thử/làm sai trước, Theresa sửa; cảnh sai của Luna dùng làm cảnh mở đầu. **Luna mới học từ bước cơ bản nhất và không nói được tiếng Anh** → không viết lời thoại tiếng Anh cho Luna; Theresa nói toàn bộ, Luna làm thử, chỉ tay, phản ứng. Không viết sẵn trải nghiệm riêng của Luna nếu chưa xác nhận.
 - Đồ Day 1 (chủ kênh sửa): 1 dũa, 1 buffer · e-file + 5 mũi: 3 diamond (flame; ball hoặc cylinder; tapered barrel hạt medium, vòng xanh) + 2 carbide (phá gel; làm sạch underneath) · pusher hoặc orange stick, nipper hoặc kéo · base, top, 1 màu gel thường, 1 màu cat eye, đèn · móng giả, tay giả.
 
-**Chưa chốt:** Day 15–30 (đề xuất: tuần 3 móng tròn, cắt giữa, cắt khóe, sơn cong, sơn khóe, oval/squoval, kiểm tra; tuần 4 làm sạch mặt móng, almond, đèn, tháo gel, đọc lỗi, nâng cấp đồ, 2 bộ hoàn chỉnh, so ảnh) · tên series · RPM cho người mới · tập cắt da trên gì.
+- Kỹ thuật máy theo chủ kênh (dùng cho Day 4, 7, 11, 12): carbide 20–25K RPM · diamond 10–15K · sanding band 1–3K (buff mặt móng, đỡ tốn sức hơn dũa tay; thêm vào danh sách đồ). "Tốc độ thấp không đồng nghĩa với an toàn." Cầm như cầm bút, tựa 2 ngón cuối. Tapered barrel đầu bằng: vững, mở vùng cuticle, dễ cho người mới; flame: khó giữ góc, đặt sai làm hại phần móng mới mọc, hợp với khóe và hai bên. Bài tập: diamond bit mài lớp vỏ nâu đen của trứng cút tới lớp trắng mà không vỡ trứng.
+
+**Chưa chốt:** Day 15–30 (đề xuất: tuần 3 móng tròn, cắt giữa, cắt khóe, sơn cong, sơn khóe, oval/squoval, kiểm tra; tuần 4 làm sạch mặt móng, almond, đèn, tháo gel, đọc lỗi, nâng cấp đồ, 2 bộ hoàn chỉnh, so ảnh) · tên series · tập cắt da trên gì.
 
 **Sheet:** tab "series for beginer" (sheetId 1003754856) đã có sẵn, đang trống. Hỏi trước khi chép.
 
