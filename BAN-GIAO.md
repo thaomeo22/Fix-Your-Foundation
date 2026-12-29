@@ -44,7 +44,7 @@ Người xem: người mới học → giọng dễ hiểu, từng bước, ít 
   1 bộ đồ tối thiểu · 2 dũa · 3 cọ và gel · 4 máy và mũi · 5 nipper/kéo · 6 khử trùng · 7 bài tập 20 phút · 8 da sống/da chết · 9 đẩy da · 10 móng vuông · 11 flame bên trái · 12 flame bên phải · 13 lớp sơn đầu 90% · 14 so ảnh Day 7.
 - Mỗi tập mở đầu một kiểu khác nhau — bảng kiểu mở trong `style/edit-style.md`.
 
-- Hai người trong video: Theresa (dạy) và **Luna (người đang học)**. Luna làm thử/làm sai trước, Theresa sửa; cảnh sai của Luna dùng làm cảnh mở đầu. Không viết sẵn trải nghiệm riêng của Luna nếu chưa xác nhận.
+- Hai người trong video: Theresa (dạy) và **Luna (người đang học)**. Luna làm thử/làm sai trước, Theresa sửa; cảnh sai của Luna dùng làm cảnh mở đầu. **Luna mới học từ bước cơ bản nhất và không nói được tiếng Anh** → không viết lời thoại tiếng Anh cho Luna; Theresa nói toàn bộ, Luna làm thử, chỉ tay, phản ứng. Không viết sẵn trải nghiệm riêng của Luna nếu chưa xác nhận.
 - Đồ Day 1 (chủ kênh sửa): 1 dũa, 1 buffer · e-file + 5 mũi: 3 diamond (flame; ball hoặc cylinder; tapered barrel hạt medium, vòng xanh) + 2 carbide (phá gel; làm sạch underneath) · pusher hoặc orange stick, nipper hoặc kéo · base, top, 1 màu gel thường, 1 màu cat eye, đèn · móng giả, tay giả.
 
 **Chưa chốt:** Day 15–30 (đề xuất: tuần 3 móng tròn, cắt giữa, cắt khóe, sơn cong, sơn khóe, oval/squoval, kiểm tra; tuần 4 làm sạch mặt móng, almond, đèn, tháo gel, đọc lỗi, nâng cấp đồ, 2 bộ hoàn chỉnh, so ảnh) · tên series · RPM cho người mới · tập cắt da trên gì.
