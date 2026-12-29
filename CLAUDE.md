@@ -4,6 +4,8 @@
 
 Nếu `studio.json` chưa có hoặc còn trống: làm theo `KHOI-TAO.md` trước.
 
+**Đầu mỗi chat mới: đọc `BAN-GIAO.md`** (quy tắc chủ kênh, link Sheet, tình trạng, series đang làm).
+
 ## Quy trình
 
 **Quy tắc: mỗi công đoạn chỉ tạo 1 file.** Không tạo file phụ, bản nháp, bản sao hay Doc trung gian trên Drive.
