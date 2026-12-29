@@ -44,3 +44,4 @@
 | 16/12/2026 | dung-video | Tập 36 bản 3: hook nằm sau người (như tập 35 bản 5); mix_audio.py tự đẩy sớm whoosh/fuwa/sweep/deep theo độ trễ đo được để đỉnh tiếng khớp hình. Gửi file trong chat |
 | 29/12/2026 | viet-script | Tập 37 "Why filing at the end makes sense" chép vào Sheet (dòng 39: hook, script kèm 2 nhãn bước, caption), chủ kênh đồng ý. Các tập chưa làm lùi 1 số (remove gel → 38 … clean tools → 42) |
 | 29/12/2026 | viet-script | Tập 38 "How to remove gel and keep the natural nail intact" chép vào Sheet (dòng 40: hook text "STOP peeling off gel.", Drafting, script mới bản dũa — thay bản ngâm acetone cũ, kèm 3 nhãn bước, caption IG), chủ kênh đồng ý |
+| 29/12/2026 | viet-script | Tập 39 "Rebalance growing out set" chép vào Sheet (dòng 41: hook text "3 steps before it BREAKS.", Drafting, script viết lại từ bản nháp cũ kèm 3 nhãn bước, caption IG; xoá dấu ❓ ở cột I), chủ kênh đồng ý |
