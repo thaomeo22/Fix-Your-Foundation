@@ -124,3 +124,6 @@ Thư mục Drive **"sound fx"** (`1u6WaekfjwzAa_OOq7iJdo_uQKpxpvdfL`, đã chia 
 
 ## Âm thanh (`audio: voice`)
 highpass 80Hz → khử ồn → compressor → loudnorm −14 LUFS. Mỗi điểm cắt có fade 12ms để không "tạch".
+
+## Video xoay vòng (ý tưởng để dành — chủ kênh 29/12/2026)
+Câu cuối bỏ lửng, nối thẳng vào câu hook ở đầu video (vd "…Because these are the" ↻ "five rules every nail tech has to remember…") để người xem xem sang vòng 2 mà không nhận ra. Chủ kênh thích nhưng **để cho lần sau** (tập 40 kết bình thường). Khi dùng: quay câu cuối + hook liền 1 take cùng góc máy rồi cắt đôi; không nháy trắng giây đầu, không fade/màn kết cuối, nhạc không fade; CTA đặt trước câu nối.
