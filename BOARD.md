@@ -51,3 +51,4 @@
 | 29/12/2026 | nghien-cuu | Series 30 ngày: nghiên cứu Douyin/Bilibili/YouTube, chủ kênh chốt 4 kỹ năng tập hằng ngày và Day 1–14; thêm quy tắc luân phiên kiểu mở đầu vào edit-style. Script Day 1–14 gửi trong chat, chờ duyệt |
 | 29/12/2026 | viet-script | Series 30 ngày: Day 1 "The only tools you need" chép vào Sheet, tab "series for beginer" dòng 2 (tên, hook, Drafting, script kèm nhãn), chủ kênh đồng ý. Day 2 đang sửa theo góp ý, chờ duyệt |
 | 29/12/2026 | viet-script | Series 30 ngày: Day 2 "Basic filing skills" chép vào Sheet, tab "series for beginer" dòng 3 (tên, hook, Drafting, script kèm nhãn), chủ kênh đồng ý. Câu dùng chung từ Day 3: "Day X of 30 days of learning nails", kết "Follow us for Day X" |
+| 29/12/2026 | viet-script | Series 30 ngày: Day 3 "How much gel to pick up" chép vào Sheet, tab "series for beginer" dòng 4 (tên, hook, Drafting, script kèm nhãn và ghi chú quay), chủ kênh đồng ý. Cách gạt cọ 4 bước là của chủ kênh |
