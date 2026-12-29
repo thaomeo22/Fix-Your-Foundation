@@ -1,0 +1,39 @@
+# Style kịch bản — Fix Your Foundation
+
+Khung rút từ `style/video-mau.mp4` (57s, ~150 từ tiếng Anh ≈ 180–230 chữ tiếng Việt). Chủ kênh **nói thẳng vào máy**, nên câu phải nói được trôi chảy, mỗi câu 1 hơi.
+
+## Nguồn chủ đề
+- Rút gọn từ video kênh mẫu trong `studio.json` (`kenh_mau`), đúng lĩnh vực `linh_vuc`.
+- Nail: bảng tổng hợp 164 reels 4 kênh (sarkisian.sv, nailmartusa, koshkina.valeriya, nailzbyambz): Google Sheet `1nnVyUfuMqjCx9wKjhDDZLCGU03AMC9AHz1PY8XvNXvk`. Chọn theo cột "So với trung vị kênh", bỏ dạng bán khoá học / tiểu phẩm / livestream.
+- Kiểm tra chủ đề đã làm (`projects/`, `BOARD.md`) để không trùng — so cả đoạn mở đầu transcript, không chỉ tiêu đề.
+
+## Cấu trúc (45–60 giây) — chủ kênh chốt 03/12/2026
+Kịch bản viết **tiếng Anh** (kênh của Theresa, salon ở Toronto), giống các tập trong Google Sheet "Thao - Content Media Calendar" (https://docs.google.com/spreadsheets/d/1DBZCB5M5h6dIwKBGlTXWImjNb4IfZqKTlnZvx6eYL_E/edit — mỗi pillar 1 tab; từ 03/12/2026 thay Notion).
+- **Chỉ làm việc trên tài khoản Google** (Sheet lịch nội dung, Doc, Drive). Notion chỉ để *đọc* các ý tưởng cũ (cột Link Notion trong Sheet); **không bao giờ ghi hay gửi bài ngược lên Notion** (chủ kênh, 08/12/2026).
+- **Luôn gửi script trong chat và hỏi ý kiến chủ kênh trước khi chép vào Doc/Sheet.** Chỉ chép khi chủ kênh đồng ý (chủ kênh, 08/12/2026). Bài đã duyệt lấy số tập sớm nhất còn trống; bài chưa duyệt luôn đẩy xuống dưới.
+| # | Nhịp | Giây | Mẫu câu |
+|---|---|---|---|
+| 1 | **Hook** | 0–5 | Nói thẳng chủ đề ngay câu đầu, người xem biết ngay video nói về gì ("Don't over-file the natural nail.") |
+| 2 | **Giới thiệu (cố định)** | 5–10 | `Hi. I'm Theresa. Welcome back to Fix Your Foundation. Episode [#]: <chủ đề>.` |
+| 3 | **Vì sao hay sai** | 10–18 | 1–2 câu đời thường, không thuật ngữ học thuật |
+| 4 | **Cách làm từng bước** | 18–50 | "First: … Second: …" 3–5 bước, mỗi bước 1 hành động cụ thể người mới làm theo được (dụng cụ, góc, tốc độ, dấu hiệu "đủ rồi"), quay cận tay |
+| 3b | **Lời hứa** | | "Give me 45 seconds, and I'll show you …" — giữ câu này (chủ kênh, 03/12/2026) |
+| 5 | **Dấu hiệu sai + chốt** | 50–60 | 1 câu "nếu thấy … là bạn đã quá tay" + 1 câu chốt / rủ lưu video |
+
+- **Không đưa nghiên cứu, số liệu khoa học, trích dẫn chuyên gia vào script** (chủ kênh, 03/12/2026). Giải thích bằng lời thường. Nguồn (nếu có) chỉ ghi ở cuối để chủ kênh tham khảo, không đọc lên.
+- Ưu tiên **hướng dẫn thực hành dễ hiểu cho người mới**: con số thao tác (giây, số lớp, grit, vòng/phút) thay cho số liệu nghiên cứu.
+- Video thuộc series **Fix Your Foundation**, số tập do chủ kênh điền (`Episode [#]`). Hashtag `#fixyourfoundation`.
+- Trước khi viết, đối chiếu các tập đã có trong Google Sheet lịch nội dung (đọc bằng `get_values`) để không trùng chủ đề.
+
+## Giọng văn
+- Xưng hô theo `chu_kenh.xung_ho`. Câu ngắn, nhịp nói, có thể dùng từ cảm thán ("thật sự", "quá").
+- Số viết bằng chữ số. Không số liệu nghiên cứu; số cá nhân của chủ kênh chưa chắc → **[xác nhận]**.
+- Không quảng cáo, không chuyện riêng của tác giả gốc; chuyện của chủ kênh chưa chắc → **[xác nhận]**.
+
+## Đầu ra (mỗi video một mục Heading 1 trong Doc "Script đợt DD/MM")
+1. **Hook** — câu nhịp 1 (≤ 15 chữ). **Hook text đẩy mạnh động từ / tính từ** (Stop, wasting, TWICE, total waste…), chữ nhấn viết HOA; đưa 2–3 phương án cho chủ kênh chọn (chủ kênh, 16/12/2026).
+   Hook dựa vào **"218 cách giật tít"** và **"40 ideas content"** (Sheet `1fgfywdUEzgwRG47w7DqQgCz3SsfofsCeHIJeOgT9xNc`, tab cùng tên; đọc bằng `get_values`). Mỗi phương án ghi rõ concept + số công thức tít đã dùng. Concept hợp kênh (chủ kênh tự chọn trong tab): So sánh · Chủ đề HOT · Con số · Mượn influencer · Dữ liệu · **Warning** · **Tài sản, thu nhập** · Hữu dụng · Kỳ quặc · **Ngược đời, nghịch lý** · Chứng nhận · Duy nhất · Vượt lên chính mình.
+2. **Script ghi âm** — 5 nhịp, **mỗi câu 1 dòng** (để chủ kênh đọc từng dòng; vấp thì đọc lại cả dòng).
+3. **Caption đăng** — 2–4 câu + 1 câu hỏi kéo bình luận + 4–6 hashtag (`caption.hashtag_mac_dinh`).
+4. **Bảng góc quay** — mỗi nhịp ghi góc máy theo `style/quay-style.md` + ảnh/màn hình cần chụp (cho `card`).
+5. Độ dài ước tính, nguồn rút gọn (link video gốc, đã bỏ gì), **Nguồn** (link nghiên cứu kiểm tra được).
