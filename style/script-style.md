@@ -81,12 +81,13 @@ Mỗi script đều nhắm tới khả năng viral: hook giữ chân ngay, nội
 7. Câu ngắn, giọng nói, không lặp từ, không đùa thừa. Câu nào không thêm giá trị thì cắt.
 
 ### Cách viết lời kêu gọi
+- **Ưu tiên follow**, tinh tế và có lý do; lưu video là phụ.
 - Đặt ở **cuối**, không đưa người xem đi chỗ khác khi video mới bắt đầu.
 - Có lý do để làm ngay ("Save this before you pick up your nipper."), chỉ rõ xem tập nào trên trang, rồi mời follow bằng điều cụ thể sẽ học ở tập sau.
 
 ### Caption (quy tắc chủ kênh, 30/12/2026)
 **Tập nào cũng phải có caption**, gửi cùng script trong chat và chép cùng lúc vào cột J "Caption Instagram".
-1. **CTA đặt ở dòng đầu tiên**, có lý do để làm ngay, hướng về kênh (lưu, follow, gửi bạn). Đổi loại CTA giữa các tập.
+1. **CTA đặt ở dòng đầu tiên. Mục tiêu số 1 là tăng follow** (chủ kênh, 30/12/2026): dòng đầu mời follow một cách tinh tế, tức là cho lý do cụ thể (học cùng nhịp với Luna, tập sau có gì, gỡ đúng nỗi lo của người mới), không viết trống "Follow for more". Mỗi tập một cách nói khác. Lưu, gửi bạn chỉ là CTA phụ.
 2. **Tối ưu SEO, không viết cho xong:**
    - Mỗi tập 1 cụm từ khóa chính + 2–3 cụm phụ, là cụm người ta thật sự gõ khi tìm. Tra gợi ý tìm kiếm (Google Suggest: `suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=ca&q=…`), không đoán.
    - Cụm chính nằm ngay dòng đầu, chung với CTA. Cụm phụ nằm tự nhiên trong thân bài, không nhồi.
