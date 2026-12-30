@@ -66,3 +66,4 @@
 | 30/12/2026 | viet-script | Ghi tiêu chuẩn script mới vào style/script-style.md: 3 hook theo 218 tít + 40 concept, nội dung giá trị cao, kêu gọi hành động mạnh. Day 10 viết lại, chờ duyệt |
 | 30/12/2026 | viet-script | style/script-style.md: ghi cách viết hook, nội dung, lời kêu gọi, caption; tách phần chỉ dùng cho Fix Your Foundation |
 | 30/12/2026 | viet-script | Series 30 ngày: Day 10 "Cut the dead skin" + caption Instagram chép vào Sheet, tab "series for beginer" dòng 11, chủ kênh đồng ý |
+| 30/12/2026 | viet-script | Series 30 ngày: caption Instagram Day 1–9 chép vào Sheet, cột J dòng 2–10, chủ kênh đồng ý |
