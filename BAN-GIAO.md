@@ -58,7 +58,7 @@ Người xem: người mới học → giọng dễ hiểu, từng bước, ít 
 - Sơn gel từng bước @nghi.thao 2,4M (143 giây) · dáng móng đúng/sai: @nailboo 1,2M, @nailcareer.education 1,1M, @nailzbyambz 943K.
 - Lật quan niệm: cuticle là gì @acrylixrus 825K · dũa máy qua lại được @nailcareer.education 604K (trái với Day 4–5).
 - Yếu hơn: lời khuyên chung về móng giả 33–73K, tổng kết tuần/tháng đầu 23–56K.
-- Đề xuất chờ chủ kênh duyệt: quay "lần đầu của Luna" để so ở Day 30, Luna làm nail cho Theresa, Day 7 mở bằng dải vỏ lime.
+- Chủ kênh duyệt 30/12/2026: thêm tập Luna sơn móng cho Theresa (chỉ sơn, không cắt da), khoảng Day 20–22; Day 7 mở bằng dải vỏ lime dài (đã sửa trong Sheet). Chưa trả lời: quay "lần đầu của Luna" để so ở Day 30.
 
 **Chưa chốt:** Day 15–30 (đề xuất: tuần 3 móng tròn, cắt giữa, cắt khóe, sơn cong, sơn khóe, oval/squoval, kiểm tra; tuần 4 làm sạch mặt móng, almond, đèn, tháo gel, đọc lỗi, nâng cấp đồ, 2 bộ hoàn chỉnh, so ảnh) · tên series · tập cắt da trên gì.
 
