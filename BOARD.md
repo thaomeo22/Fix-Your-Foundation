@@ -54,3 +54,4 @@
 | 29/12/2026 | viet-script | Series 30 ngày: Day 3 "How much gel to pick up" chép vào Sheet, tab "series for beginer" dòng 4 (tên, hook, Drafting, script kèm nhãn và ghi chú quay), chủ kênh đồng ý. Cách gạt cọ 4 bước là của chủ kênh |
 | 29/12/2026 | viet-script | Series 30 ngày: Day 4 "Which bit, what speed" chép vào Sheet, tab "series for beginer" dòng 5; thêm sanding bands vào danh sách đồ Day 1 (dòng 2), chủ kênh đồng ý. Đề xuất tách Day 5 = lưu ý dùng mũi mài + tập trứng cút, các bài sau lùi 1 ngày (Day 5 chờ duyệt) |
 | 29/12/2026 | viet-script | Series 30 ngày: Day 5 "The quail egg test" chép vào Sheet, tab "series for beginer" dòng 6 (kèm câu "Never on a natural nail"), chủ kênh đồng ý. Các bài sau lùi 1 ngày |
+| 29/12/2026 | viet-script | Series 30 ngày: cập nhật Day 5 trong Sheet (dòng 6): thêm đoạn vỏ trứng = móng khách, không chúi đầu mũi; cảnh mở đổi thành trứng vỡ, chủ kênh đồng ý |
