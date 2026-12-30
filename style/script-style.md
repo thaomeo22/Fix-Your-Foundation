@@ -87,10 +87,10 @@ Mỗi script đều nhắm tới khả năng viral: hook giữ chân ngay, nội
 
 ### Caption (quy tắc chủ kênh, 30/12/2026)
 **Tập nào cũng phải có caption**, gửi cùng script trong chat và chép cùng lúc vào cột J "Caption Instagram".
-1. **CTA đặt ở dòng đầu tiên. Mục tiêu số 1 là tăng follow** (chủ kênh, 30/12/2026): dòng đầu mời follow một cách tinh tế, tức là cho lý do cụ thể (học cùng nhịp với Luna, tập sau có gì, gỡ đúng nỗi lo của người mới), không viết trống "Follow for more". Mỗi tập một cách nói khác. Lưu, gửi bạn chỉ là CTA phụ.
+1. **Chữ đầu tiên của caption là "Follow".** Mục tiêu số 1 là tăng follow (chủ kênh, 30/12/2026). Dòng đầu là một câu ngắn, khoảng 10 từ trở xuống, đứng riêng một dòng, để người xem không cần đọc nhiều vẫn nhớ. Tinh tế: "Follow to…" / "Follow for…" + điều họ nhận được, không viết trống "Follow for more". Mỗi tập một cách nói khác. Lưu, gửi bạn chỉ là CTA phụ.
 2. **Tối ưu SEO, không viết cho xong:**
    - Mỗi tập 1 cụm từ khóa chính + 2–3 cụm phụ, là cụm người ta thật sự gõ khi tìm. Tra gợi ý tìm kiếm (Google Suggest: `suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=ca&q=…`), không đoán.
-   - Cụm chính nằm ngay dòng đầu, chung với CTA. Cụm phụ nằm tự nhiên trong thân bài, không nhồi.
+   - Cụm chính nằm ở dòng đầu nếu vừa câu ngắn, nếu không thì ngay đầu dòng thứ hai. Cụm phụ nằm tự nhiên trong thân bài, không nhồi.
    - Thân bài tóm tắt giá trị cụ thể của tập (số, bước), để người đọc và công cụ tìm kiếm hiểu video nói gì.
    - Tối đa 5 hashtag, đặt trong caption (không đặt ở bình luận): luôn có #30daynailchallenge cho series 30 ngày.
 3. Viết khác voiceover, kết bằng 1 câu hỏi kéo bình luận.
