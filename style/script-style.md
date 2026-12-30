@@ -8,6 +8,7 @@ Khung rút từ `style/video-mau.mp4` (57s, ~150 từ tiếng Anh ≈ 180–230 
 - Kiểm tra chủ đề đã làm (`projects/`, `BOARD.md`) để không trùng — so cả đoạn mở đầu transcript, không chỉ tiêu đề.
 
 ## Cấu trúc (45–60 giây) — chủ kênh chốt 03/12/2026
+**Khung, câu chào, câu "Give me 45 seconds" và độ dài ở mục này chỉ dùng cho Fix Your Foundation.** Series 30 ngày: xem mục "Series 30 ngày".
 Kịch bản viết **tiếng Anh** (kênh của Theresa, salon ở Toronto), giống các tập trong Google Sheet "Thao - Content Media Calendar" (https://docs.google.com/spreadsheets/d/1DBZCB5M5h6dIwKBGlTXWImjNb4IfZqKTlnZvx6eYL_E/edit — mỗi pillar 1 tab; từ 03/12/2026 thay Notion).
 - **Chỉ làm việc trên tài khoản Google** (Sheet lịch nội dung, Doc, Drive). Notion chỉ để *đọc* các ý tưởng cũ (cột Link Notion trong Sheet); **không bao giờ ghi hay gửi bài ngược lên Notion** (chủ kênh, 08/12/2026).
 - **Luôn gửi script trong chat và hỏi ý kiến chủ kênh trước khi chép vào Doc/Sheet.** Chỉ chép khi chủ kênh đồng ý (chủ kênh, 08/12/2026). Bài đã duyệt lấy số tập sớm nhất còn trống; bài chưa duyệt luôn đẩy xuống dưới.
@@ -34,7 +35,7 @@ Mỗi script ghi rõ **kiểu mở** và cảnh nào cắt lên đầu, theo b�
 - Không quảng cáo, không chuyện riêng của tác giả gốc; chuyện của chủ kênh chưa chắc → **[xác nhận]**.
 
 ## Đầu ra (mỗi video một mục Heading 1 trong Doc "Script đợt DD/MM")
-1. **Hook** — câu nhịp 1 (≤ 15 chữ). **Hook text đẩy mạnh động từ / tính từ** (Stop, wasting, TWICE, total waste…), chữ nhấn viết HOA; đưa 2–3 phương án cho chủ kênh chọn (chủ kênh, 16/12/2026).
+1. **Hook** — câu nhịp 1 (≤ 15 chữ). **Hook text đẩy mạnh động từ / tính từ** (Stop, wasting, TWICE, total waste…), chữ nhấn viết HOA; đưa 3 phương án cho chủ kênh chọn (chủ kênh, 16/12/2026).
    Hook dựa vào **"218 cách giật tít"** và **"40 ideas content"** (Sheet `1fgfywdUEzgwRG47w7DqQgCz3SsfofsCeHIJeOgT9xNc`, tab cùng tên; đọc bằng `get_values`). Mỗi phương án ghi rõ concept + số công thức tít đã dùng. Concept hợp kênh (chủ kênh tự chọn trong tab): So sánh · Chủ đề HOT · Con số · Mượn influencer · Dữ liệu · **Warning** · **Tài sản, thu nhập** · Hữu dụng · Kỳ quặc · **Ngược đời, nghịch lý** · Chứng nhận · Duy nhất · Vượt lên chính mình.
 2. **Script ghi âm** — 5 nhịp, **mỗi câu 1 dòng** (để chủ kênh đọc từng dòng; vấp thì đọc lại cả dòng).
 3. **Caption đăng** — 2–4 câu + 1 câu hỏi kéo bình luận + 4–6 hashtag (`caption.hashtag_mac_dinh`).
@@ -51,8 +52,36 @@ Chủ kênh thấy script Day 4–7 của series 30 ngày ngày càng máy móc,
 - Giữ nguyên kỹ thuật, số liệu và thứ tự ý chủ kênh đã sửa.
 
 ## Tiêu chuẩn mỗi script (chủ kênh yêu cầu 30/12/2026)
-Mỗi script đều nhắm tới khả năng viral, gồm đủ 3 phần:
-1. **Câu mở đầu giữ chân ngay lập tức.** Đọc lại "218 cách giật tít" và "40 ideas content" trước khi viết. Đưa 3 phương án, ghi rõ concept + số công thức, nêu phương án khuyên dùng và cảnh quay đi kèm.
-2. **Nội dung giá trị cao:** người xem hiểu và làm được ngay một việc cụ thể.
-3. **Câu kêu gọi hành động thật mạnh, hướng về kênh** (lưu, follow, xem tập liên quan trên trang), có lý do cụ thể để làm ngay.
-Kèm caption viết khác voiceover. Không hứa quá sự thật để câu xem.
+Mỗi script đều nhắm tới khả năng viral: hook giữ chân ngay, nội dung giá trị cao, kêu gọi hành động mạnh hướng về kênh. Không hứa quá sự thật để câu xem.
+
+### Cách viết hook
+1. **Tìm điều đắt nhất trong bài:** một lỗi nguy hiểm, một con số, một điều ngược với điều mọi người tin, hoặc một câu hỏi người xem muốn biết đáp án.
+2. **Chọn concept** trong "40 ideas content" hợp với điều đó (hay dùng: Warning, Con số, Nghịch lý, So sánh, Hữu dụng), rồi **chọn công thức** trong "218 cách giật tít". Mở Sheet đọc lại, không viết theo trí nhớ.
+3. **Viết 3 phương án khác hẳn nhau**, ghi concept + số công thức + cảnh quay đi kèm, nói rõ khuyên dùng câu nào và vì sao.
+4. **Câu nói đầu tiên vào thẳng vấn đề.** Chào và "Day X" đứng sau hook. Người chưa xem tập nào, chưa biết Luna là ai, vẫn phải hiểu và muốn xem tiếp.
+5. **Hook text khớp câu nói mở đầu**, chỉ ngắn hơn, viết 2 dòng, nhấn 1–2 chữ bằng CHỮ HOA.
+6. **Hình trong 1–2 giây đầu phải chứng minh lời nói.** Mẫu: Day 10, tô đỏ 2/3 mũi kềm.
+7. Hai tập liền nhau không cùng kiểu mở (bảng kiểu mở trong `style/edit-style.md`).
+8. **Tự kiểm tra:** tắt tiếng vẫn hiểu? Có lý do cụ thể để xem tiếp? Video có trả lời đúng điều hook đã hứa? Thiếu một điều thì viết lại.
+
+### Cách viết nội dung
+1. **Mỗi tập một kỹ năng**, xem xong làm theo được ngay.
+2. **Vào bài nhanh:** giới thiệu 1 câu, nhắc bài cũ tối đa 1 câu.
+3. **Giải thích vì sao** bằng hình ảnh dễ tưởng tượng, không chỉ dạy cách làm. Mẫu: "The cuticle is curved, and the blade is straight."
+4. **Nói rõ hậu quả** với khách nếu làm sai (nóng, khó chịu, chảy máu).
+5. **Chỉ rõ đường đi:** bắt đầu ở đâu, dừng ở đâu, đổi tay hay đổi chiều lúc nào; kèm số thao tác (tốc độ, góc, grit).
+6. **Giữ tò mò giữa video:** câu hỏi, lỗi của Luna, trước và sau. Không để nhiều câu hướng dẫn liền nhau mà không có gì xảy ra.
+7. Câu ngắn, giọng nói, không lặp từ, không đùa thừa. Câu nào không thêm giá trị thì cắt.
+
+### Cách viết lời kêu gọi
+- Đặt ở **cuối**, không đưa người xem đi chỗ khác khi video mới bắt đầu.
+- Có lý do để làm ngay ("Save this before you pick up your nipper."), chỉ rõ xem tập nào trên trang, rồi mời follow bằng điều cụ thể sẽ học ở tập sau.
+
+### Caption
+Viết khác voiceover: thêm một ý mới, 1 câu hỏi kéo bình luận, 4–6 hashtag.
+
+## Series 30 ngày
+- Câu giới thiệu: "Day X of our 30-day nail challenge. I'm Theresa, this is Luna." Đứng sau hook.
+- Luna học từ số 0, không nói tiếng Anh: Theresa nói, Luna làm và phản ứng.
+- Không giới hạn cứng độ dài.
+- Script chép vào Sheet, dưới dấu `---` luôn có: Mở đầu, Nhãn trên video, Ghi chú quay, Today's 4.
