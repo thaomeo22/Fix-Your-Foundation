@@ -60,3 +60,4 @@
 | 30/12/2026 | viet-script | Series 30 ngày: Day 7 "First cuts, on a lime" chép vào Sheet, tab "series for beginer" dòng 8, chủ kênh đồng ý. Kỹ thuật cắt: 1/3 mũi kềm, mũi luôn song song đường cuticle, tới - bấm - lùi |
 | 30/12/2026 | nghien-cuu | Series 30 ngày: nghiên cứu nội dung dễ viral trên TikTok (57 video có lượt xem), tóm tắt trong BAN-GIAO.md, báo cáo gửi chủ kênh trong chat |
 | 30/12/2026 | viet-script | Series 30 ngày: Day 7 (dòng 8) đổi cảnh mở sang dải vỏ lime dài; thêm tập Luna sơn móng cho Theresa vào kế hoạch, chủ kênh đồng ý. Day 8 chờ duyệt |
+| 30/12/2026 | viet-script | Series 30 ngày: Day 8 "Living skin or dead skin?" chép vào Sheet, tab "series for beginer" dòng 9, chủ kênh đồng ý. Gác bài khử trùng; Day 9 = dùng đầu mài làm sạch dưới cuticle |
