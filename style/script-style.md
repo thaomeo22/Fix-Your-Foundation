@@ -49,3 +49,10 @@ Chủ kênh thấy script Day 4–7 của series 30 ngày ngày càng máy móc,
 - Đổi dạng tập: thử thách, đoán đúng sai, chạy đồng hồ, bắt lỗi, Luna làm Theresa chấm.
 - Câu kết hé lộ điều cụ thể của tập sau, không chỉ "Follow us for Day X".
 - Giữ nguyên kỹ thuật, số liệu và thứ tự ý chủ kênh đã sửa.
+
+## Tiêu chuẩn mỗi script (chủ kênh yêu cầu 30/12/2026)
+Mỗi script đều nhắm tới khả năng viral, gồm đủ 3 phần:
+1. **Câu mở đầu giữ chân ngay lập tức.** Đọc lại "218 cách giật tít" và "40 ideas content" trước khi viết. Đưa 3 phương án, ghi rõ concept + số công thức, nêu phương án khuyên dùng và cảnh quay đi kèm.
+2. **Nội dung giá trị cao:** người xem hiểu và làm được ngay một việc cụ thể.
+3. **Câu kêu gọi hành động thật mạnh, hướng về kênh** (lưu, follow, xem tập liên quan trên trang), có lý do cụ thể để làm ngay.
+Kèm caption viết khác voiceover. Không hứa quá sự thật để câu xem.
