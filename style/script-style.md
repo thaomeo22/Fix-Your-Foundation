@@ -85,6 +85,7 @@ Mỗi script đều nhắm tới khả năng viral: hook giữ chân ngay, nội
 - Có lý do để làm ngay ("Save this before you pick up your nipper."), chỉ rõ xem tập nào trên trang, rồi mời follow bằng điều cụ thể sẽ học ở tập sau.
 
 ### Caption
+**Tập nào cũng phải có caption**, gửi cùng script trong chat và chép cùng lúc vào cột J "Caption Instagram" (chủ kênh nhắc 30/12/2026).
 Viết khác voiceover: thêm một ý mới, 1 câu hỏi kéo bình luận, 4–6 hashtag.
 
 ## Series 30 ngày
