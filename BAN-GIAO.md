@@ -52,6 +52,14 @@ Người xem: người mới học → giọng dễ hiểu, từng bước, ít 
 - Cách cầm nipper của chủ kênh: thân trong áp vuông góc lòng bàn tay, ngón trỏ đỡ dưới, ngón cái tựa trên. Cách 1: ngón giữa + áp út ở ngoài, ngón út ở trong. Cách 2: chỉ ngón giữa ở ngoài, áp út + út ở trong. Ngón trong đẩy mở, ngón ngoài bấm đóng.
 - Từ Day 6, câu giới thiệu chủ kênh viết: "Day X of 30 days of learning nails. I'm Theresa, this is Luna."
 
+**Nghiên cứu nội dung dễ viral (TikTok, lượt xem đọc ngày 30/12/2026; mẫu tìm qua công cụ tìm kiếm, không đại diện toàn nền tảng):**
+- Người mới / người thân làm nail lần đầu: @bam15_ 8,5M · @sylvia 2,7M · @austinandlexi 1,9M (15 giây).
+- Bài đầu tiên trên quả chanh: @huy_nail_share 3,4M (mở bằng dải vỏ chanh dài) · @nghi.thao 2,0M · @tuongannails 467K.
+- Sơn gel từng bước @nghi.thao 2,4M (143 giây) · dáng móng đúng/sai: @nailboo 1,2M, @nailcareer.education 1,1M, @nailzbyambz 943K.
+- Lật quan niệm: cuticle là gì @acrylixrus 825K · dũa máy qua lại được @nailcareer.education 604K (trái với Day 4–5).
+- Yếu hơn: lời khuyên chung về móng giả 33–73K, tổng kết tuần/tháng đầu 23–56K.
+- Đề xuất chờ chủ kênh duyệt: quay "lần đầu của Luna" để so ở Day 30, Luna làm nail cho Theresa, Day 7 mở bằng dải vỏ lime.
+
 **Chưa chốt:** Day 15–30 (đề xuất: tuần 3 móng tròn, cắt giữa, cắt khóe, sơn cong, sơn khóe, oval/squoval, kiểm tra; tuần 4 làm sạch mặt móng, almond, đèn, tháo gel, đọc lỗi, nâng cấp đồ, 2 bộ hoàn chỉnh, so ảnh) · tên series · tập cắt da trên gì.
 
 **Sheet:** tab "series for beginer" (sheetId 1003754856) đã có sẵn, đang trống. Hỏi trước khi chép.
