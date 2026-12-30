@@ -62,3 +62,4 @@
 | 30/12/2026 | viet-script | Series 30 ngày: Day 7 (dòng 8) đổi cảnh mở sang dải vỏ lime dài; thêm tập Luna sơn móng cho Theresa vào kế hoạch, chủ kênh đồng ý. Day 8 chờ duyệt |
 | 30/12/2026 | viet-script | Series 30 ngày: Day 8 "Living skin or dead skin?" chép vào Sheet, tab "series for beginer" dòng 9, chủ kênh đồng ý. Gác bài khử trùng; Day 9 = dùng đầu mài làm sạch dưới cuticle |
 | 30/12/2026 | viet-script | Series 30 ngày: Day 9 "Clean under the cuticle" chép vào Sheet, tab "series for beginer" dòng 10, chủ kênh đồng ý. Day 10 = cắt da chết + ball bit |
+| 30/12/2026 | viet-script | Series 30 ngày: thêm mục "Ghi chú quay" cho Day 1 và Day 2 (dòng 2–3, cột H), chủ kênh đồng ý; lời thoại giữ nguyên |
