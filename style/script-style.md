@@ -88,7 +88,7 @@ Mỗi script đều nhắm tới khả năng viral: hook giữ chân ngay, nội
 Viết khác voiceover: thêm một ý mới, 1 câu hỏi kéo bình luận, 4–6 hashtag.
 
 ## Series 30 ngày
-- Câu giới thiệu: "Day X of our 30-day nail challenge. I'm Theresa, this is Luna." Đứng sau hook.
+- Câu giới thiệu: "Day X of our 30-day nail challenge. I'm Theresa, this is Luna." Đứng sau hook. Có tập được mở thẳng bằng câu này theo dạng thử thách / hành trình (concept 24, 37), như Day 10; khi đó hình đầu video phải tự gây tò mò. Hook nghe gượng, xếp chữ máy móc thì bỏ (chủ kênh, 30/12/2026).
 - Luna học từ số 0, không nói tiếng Anh: Theresa nói, Luna làm và phản ứng.
 - Không giới hạn cứng độ dài.
 - Script chép vào Sheet, dưới dấu `---` luôn có: Mở đầu, Nhãn trên video, Ghi chú quay, Today's 4.
