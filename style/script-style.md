@@ -68,6 +68,8 @@ Mỗi script đều nhắm tới khả năng viral: hook giữ chân ngay, nội
 6. **Hình trong 1–2 giây đầu phải chứng minh lời nói.** Mẫu: Day 10, tô đỏ 2/3 mũi kềm.
 7. Hai tập liền nhau không cùng kiểu mở (bảng kiểu mở trong `style/edit-style.md`).
 8. **Tự kiểm tra:** tắt tiếng vẫn hiểu? Có lý do cụ thể để xem tiếp? Video có trả lời đúng điều hook đã hứa? Thiếu một điều thì viết lại.
+9. **Câu hook phải nghe như người thật đang nói.** Chủ kênh không dùng "Two thirds of this blade can hurt your client. Relax, Luna…" vì gượng gạo, sắp xếp máy móc (30/12/2026). Đọc to lên, thấy giống câu quảng cáo ghép sẵn thì viết lại.
+10. Series 30 ngày được phép mở thẳng bằng câu thử thách "Day X of our 30-day nail challenge" (chủ kênh chọn cho Day 10; gần với concept 24 Cuộc thi, 37 Hành trình). Khi đó hình mở đầu phải gánh phần gây tò mò.
 
 ### Cách viết nội dung
 1. **Mỗi tập một kỹ năng**, xem xong làm theo được ngay.
