@@ -57,3 +57,4 @@
 | 29/12/2026 | viet-script | Series 30 ngày: cập nhật Day 5 trong Sheet (dòng 6): thêm đoạn vỏ trứng = móng khách, không chúi đầu mũi; cảnh mở đổi thành trứng vỡ, chủ kênh đồng ý |
 | 30/12/2026 | viet-script | Series 30 ngày: Day 6 "Two ways to hold your nipper" chép vào Sheet, tab "series for beginer" dòng 7, chủ kênh đồng ý. Day 7 đổi thành tập cắt trên quả lime, khử trùng lùi sang Day 8 |
 | 30/12/2026 | viet-script | Ghi góp ý chủ kênh vào style/script-style.md: series dài không viết theo khuôn, kết tập phải gợi tập sau. Day 7 viết lại, chờ duyệt |
+| 30/12/2026 | viet-script | Series 30 ngày: Day 7 "First cuts, on a lime" chép vào Sheet, tab "series for beginer" dòng 8, chủ kênh đồng ý. Kỹ thuật cắt: 1/3 mũi kềm, mũi luôn song song đường cuticle, tới - bấm - lùi |
