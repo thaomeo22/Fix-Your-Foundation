@@ -48,7 +48,9 @@ Người xem: người mới học → giọng dễ hiểu, từng bước, ít 
 - Đồ Day 1 (chủ kênh sửa): 1 dũa, 1 buffer · e-file + 5 mũi: 3 diamond (flame; ball hoặc cylinder; tapered barrel hạt medium, vòng xanh) + 2 carbide (phá gel; làm sạch underneath) · pusher hoặc orange stick, nipper hoặc kéo · base, top, 1 màu gel thường, 1 màu cat eye, đèn · móng giả, tay giả.
 
 - Kỹ thuật máy theo chủ kênh (dùng cho Day 4, 7, 11, 12): carbide 20–25K RPM · diamond 10–15K · sanding band 1–3K (buff mặt móng, đỡ tốn sức hơn dũa tay; thêm vào danh sách đồ). "Tốc độ thấp không đồng nghĩa với an toàn." Cầm như cầm bút, tựa 2 ngón cuối. Tapered barrel đầu bằng: vững, mở vùng cuticle, dễ cho người mới; flame: khó giữ góc, đặt sai làm hại phần móng mới mọc, hợp với khóe và hai bên. Bài tập trứng cút (Day 5): mũi carbide khoảng 20K, đi một chiều, lướt nhẹ, mài từng lớp mỏng tới khi trứng trắng mà không vỡ. Quá chậm thì dễ ấn mạnh tay; tiếng to, chát = tốc độ quá thấp.
-- Day 1–5 đã chép vào Sheet (dòng 2–6). Day 5 là tập mới (trứng cút), nên Day 5–13 trong danh sách trên lùi 1 ngày: Day 6 nipper, Day 7 khử trùng, Day 8 bài tập 20 phút + ảnh mốc, Day 9–14 = Day 8–13 cũ, Day 15 so với ảnh Day 8.
+- Day 1–6 đã chép vào Sheet (dòng 2–7). Có 2 tập mới so với danh sách trên: Day 5 trứng cút, Day 7 tập cắt trên quả lime (chờ duyệt script). Lịch mới: Day 6 cầm nipper, Day 7 lime, Day 8 khử trùng, Day 9 bài tập 20 phút + ảnh mốc, Day 10–15 = Day 8–13 cũ, Day 16 so với ảnh Day 9. Cuối series gộp bớt tập để đủ 30.
+- Cách cầm nipper của chủ kênh: thân trong áp vuông góc lòng bàn tay, ngón trỏ đỡ dưới, ngón cái tựa trên. Cách 1: ngón giữa + áp út ở ngoài, ngón út ở trong. Cách 2: chỉ ngón giữa ở ngoài, áp út + út ở trong. Ngón trong đẩy mở, ngón ngoài bấm đóng.
+- Từ Day 6, câu giới thiệu chủ kênh viết: "Day X of 30 days of learning nails. I'm Theresa, this is Luna."
 
 **Chưa chốt:** Day 15–30 (đề xuất: tuần 3 móng tròn, cắt giữa, cắt khóe, sơn cong, sơn khóe, oval/squoval, kiểm tra; tuần 4 làm sạch mặt móng, almond, đèn, tháo gel, đọc lỗi, nâng cấp đồ, 2 bộ hoàn chỉnh, so ảnh) · tên series · tập cắt da trên gì.
 
