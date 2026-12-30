@@ -51,6 +51,11 @@ Chủ kênh thấy script Day 4–7 của series 30 ngày ngày càng máy móc,
 - Câu kết hé lộ điều cụ thể của tập sau, không chỉ "Follow us for Day X".
 - Giữ nguyên kỹ thuật, số liệu và thứ tự ý chủ kênh đã sửa.
 
+## Khi chủ kênh đã sửa script (chủ kênh, 30/12/2026)
+- **Giữ nguyên mọi thứ trong bản chủ kênh gửi**, chỉ sửa cho đúng ngữ pháp, chính tả tiếng Anh và dịch phần tiếng Việt.
+- **Không tự đưa câu cũ trở lại**, không tự thêm, bớt, đổi thứ tự hay thay cách nói. Kể cả khi chủ kênh bỏ mất hook.
+- Thấy chỗ đáng bàn thì hỏi riêng, bên dưới bản đã sửa: vì sao sửa như vậy, có muốn để vậy không. Chủ kênh quyết định.
+
 ## Tiêu chuẩn mỗi script (chủ kênh yêu cầu 30/12/2026)
 Mỗi script đều nhắm tới khả năng viral: hook giữ chân ngay, nội dung giá trị cao, kêu gọi hành động mạnh hướng về kênh. Không hứa quá sự thật để câu xem.
 

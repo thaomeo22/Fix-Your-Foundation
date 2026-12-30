@@ -5,6 +5,7 @@ Cập nhật: 29/12/2026. Chủ kênh: Theresa, tiệm nail ở Toronto, Instagr
 ## Quy tắc của chủ kênh (bắt buộc)
 - **Luôn hỏi trước khi chép vào Doc hay Sheet.** Chỉ chép khi chủ kênh đồng ý.
 - **Chỉ ghi lên Google** (Drive, Docs, Sheets). Notion chỉ để đọc ý tưởng cũ, không bao giờ ghi.
+- **Bản script chủ kênh đã sửa: giữ nguyên, chỉ sửa ngữ pháp.** Không tự đưa câu cũ trở lại; thấy chỗ đáng bàn thì hỏi riêng.
 - **Không đổi cấu trúc video** ngoài đúng phần được yêu cầu sửa.
 - **Hook text phải khớp với câu nói mở đầu**, chỉ ngắn hơn ("đừng có hook text một đàng nói một nẻo"). Hook dùng động từ / tính từ mạnh, nhấn bằng CHỮ HOA; đưa 2–3 phương án, dựa trên 218 cách giật tít + 40 concept.
 - Khi đưa hook text hay nhãn bước trong chat: viết thành **2 dòng thật**, không dùng dấu `/`.
