@@ -67,3 +67,4 @@
 | 30/12/2026 | viet-script | style/script-style.md: ghi cách viết hook, nội dung, lời kêu gọi, caption; tách phần chỉ dùng cho Fix Your Foundation |
 | 30/12/2026 | viet-script | Series 30 ngày: Day 10 "Cut the dead skin" + caption Instagram chép vào Sheet, tab "series for beginer" dòng 11, chủ kênh đồng ý |
 | 30/12/2026 | viet-script | Series 30 ngày: caption Instagram Day 1–9 chép vào Sheet, cột J dòng 2–10, chủ kênh đồng ý |
+| 30/12/2026 | viet-script | Series 30 ngày: thay caption Instagram Day 1–10 (cột J, dòng 2–11) bằng bản mở bằng "Follow" + từ khóa SEO, chủ kênh đồng ý |
