@@ -40,3 +40,12 @@ Mỗi script ghi rõ **kiểu mở** và cảnh nào cắt lên đầu, theo b�
 3. **Caption đăng** — 2–4 câu + 1 câu hỏi kéo bình luận + 4–6 hashtag (`caption.hashtag_mac_dinh`).
 4. **Bảng góc quay** — mỗi nhịp ghi góc máy theo `style/quay-style.md` + ảnh/màn hình cần chụp (cho `card`).
 5. Độ dài ước tính, nguồn rút gọn (link video gốc, đã bỏ gì), **Nguồn** (link nghiên cứu kiểm tra được).
+
+## Series dài: không viết theo khuôn (chủ kênh góp ý 30/12/2026)
+Chủ kênh thấy script Day 4–7 của series 30 ngày ngày càng máy móc, khó giữ người xem tới tập 30.
+- Không lặp cùng một khung ở các tập liền nhau: "Today's lesson…", "One / Two / Three", "Do 10 practice tips today".
+- Viết như đang nói chuyện và phản ứng với Luna: câu hỏi ngắn, nhận xét, một chút hài. Không đọc hướng dẫn sử dụng.
+- Mỗi tập có một chuyện nhỏ xảy ra với Luna (thử, hỏng, sửa, kết quả), kỹ thuật nằm trong chuyện đó.
+- Đổi dạng tập: thử thách, đoán đúng sai, chạy đồng hồ, bắt lỗi, Luna làm Theresa chấm.
+- Câu kết hé lộ điều cụ thể của tập sau, không chỉ "Follow us for Day X".
+- Giữ nguyên kỹ thuật, số liệu và thứ tự ý chủ kênh đã sửa.
