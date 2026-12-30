@@ -84,9 +84,16 @@ Mỗi script đều nhắm tới khả năng viral: hook giữ chân ngay, nội
 - Đặt ở **cuối**, không đưa người xem đi chỗ khác khi video mới bắt đầu.
 - Có lý do để làm ngay ("Save this before you pick up your nipper."), chỉ rõ xem tập nào trên trang, rồi mời follow bằng điều cụ thể sẽ học ở tập sau.
 
-### Caption
-**Tập nào cũng phải có caption**, gửi cùng script trong chat và chép cùng lúc vào cột J "Caption Instagram" (chủ kênh nhắc 30/12/2026).
-Viết khác voiceover: thêm một ý mới, 1 câu hỏi kéo bình luận, 4–6 hashtag.
+### Caption (quy tắc chủ kênh, 30/12/2026)
+**Tập nào cũng phải có caption**, gửi cùng script trong chat và chép cùng lúc vào cột J "Caption Instagram".
+1. **CTA đặt ở dòng đầu tiên**, có lý do để làm ngay, hướng về kênh (lưu, follow, gửi bạn). Đổi loại CTA giữa các tập.
+2. **Tối ưu SEO, không viết cho xong:**
+   - Mỗi tập 1 cụm từ khóa chính + 2–3 cụm phụ, là cụm người ta thật sự gõ khi tìm. Tra gợi ý tìm kiếm (Google Suggest: `suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=ca&q=…`), không đoán.
+   - Cụm chính nằm ngay dòng đầu, chung với CTA. Cụm phụ nằm tự nhiên trong thân bài, không nhồi.
+   - Thân bài tóm tắt giá trị cụ thể của tập (số, bước), để người đọc và công cụ tìm kiếm hiểu video nói gì.
+   - Tối đa 5 hashtag, đặt trong caption (không đặt ở bình luận): luôn có #30daynailchallenge cho series 30 ngày.
+3. Viết khác voiceover, kết bằng 1 câu hỏi kéo bình luận.
+4. Gửi chủ kênh kèm cụm từ khóa đã nhắm.
 
 ## Series 30 ngày
 - Câu giới thiệu: "Day X of our 30-day nail challenge. I'm Theresa, this is Luna." Đứng sau hook. Có tập được mở thẳng bằng câu này theo dạng thử thách / hành trình (concept 24, 37), như Day 10; khi đó hình đầu video phải tự gây tò mò. Hook nghe gượng, xếp chữ máy móc thì bỏ (chủ kênh, 30/12/2026).
