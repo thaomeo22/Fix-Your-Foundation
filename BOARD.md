@@ -69,3 +69,4 @@
 | 30/12/2026 | viet-script | Series 30 ngày: caption Instagram Day 1–9 chép vào Sheet, cột J dòng 2–10, chủ kênh đồng ý |
 | 30/12/2026 | viet-script | Series 30 ngày: thay caption Instagram Day 1–10 (cột J, dòng 2–11) bằng bản mở bằng "Follow" + từ khóa SEO, chủ kênh đồng ý |
 | 31/12/2026 | viet-script | Series 30 ngày: Day 11 "Hold the finger firmly" + caption chép vào Sheet, tab "series for beginer" dòng 12, chủ kênh đồng ý. Day 12 = vuông tròn |
+| 31/12/2026 | viet-script | Series 30 ngày: Day 12 "File a squoval nail" + caption chép vào Sheet, tab "series for beginer" dòng 13, chủ kênh đồng ý. Day 13 = almond |
